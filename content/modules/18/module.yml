@@ -1,0 +1,245 @@
+number: 18
+part: 5
+title: Vendors, Overlays, and Audits
+subtitle: What to buy, what to skip, and what to ask.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Explain why overlay products can't make a website accessible, including the privacy concern for therapy practices.
+  - Distinguish automated testing, manual review, and testing with disabled users, and what each can and can't show.
+  - Describe the five steps of a careful WCAG evaluation and what a useful audit report contains.
+  - Check an accessibility professional's credentials and ask six questions before hiring.
+  - Recognize red flags in accessibility sales pitches.
+  - Respond to a demand letter by calling an attorney and checking the barriers it describes.
+
+opening: |
+  Renee, from Module 2, has fixed her contact form and added alt text to her photos. Now she wants someone to check the rest.
+
+  She has two quotes. The first is $4,000 for an “ADA audit.” It promises a scan of her whole site within 48 hours, a “Certified ADA Compliant” badge for her footer, and a guarantee that she'll be “lawsuit-proof.” The offer expires Friday.
+
+  The second is from a consultant who wants to know which pages clients use most, asks whether her intake forms come from her portal, and says the report will list each problem with a suggested fix. The consultant works with two blind screen reader users who test every site. She can't start until next month.
+
+lessons:
+  - slug: lesson-1
+    title: The pitch
+    summary: What overlays promise, why they can't deliver it, and a privacy concern that matters for therapists.
+    check:
+      prompt: What does the Overlay Fact Sheet say about overlays?
+      options:
+        - text: Full compliance can't be achieved with one
+          feedback: Right. More than a thousand accessibility professionals and organizations have signed it.
+          correct: true
+        - text: They're fine for small sites
+          feedback: The statement doesn't make an exception for small sites.
+        - text: They work if you pay for the premium plan
+          feedback: The problem is where overlays sit, on top of the code. Price doesn't change that.
+  - slug: lesson-2
+    title: What an audit is
+    summary: Automated tools, manual review, and user testing; the W3C's evaluation method; and what a good report contains.
+    check:
+      prompt: What does the W3C say automated evaluation tools can do?
+      options:
+        - text: Assist in evaluating accessibility, with human judgment still required
+          feedback: Right. Tools can't determine accessibility on their own.
+          correct: true
+        - text: Determine whether a site is accessible
+          feedback: The W3C says tools can only assist.
+        - text: Replace testing with disabled users
+          feedback: User testing finds problems that tools and conformance checks miss.
+  - slug: lesson-3
+    title: Who to hire
+    summary: Credentials you can check, six questions to ask, and red flags in a sales pitch.
+    check:
+      prompt: Which is a red flag in Renee's first quote?
+      options:
+        - text: The promise that she'll be “lawsuit-proof”
+          feedback: Right. No audit can guarantee that.
+          correct: true
+        - text: That it names a price
+          feedback: A clear price is fine.
+        - text: That it includes her whole site
+          feedback: Testing the whole site is good. The guarantee and the deadline are the problems.
+  - slug: lesson-4
+    title: Demand letters and other tools
+    summary: What to do if a demand letter arrives, and how to vet the other tools your clients use.
+    check:
+      prompt: A demand letter says your site's contact form can't be used with a keyboard. What's the best first step?
+      options:
+        - text: Call an attorney, and test the form with a keyboard yourself
+          feedback: Right. Get legal advice, and check the barrier, because it matters to clients either way.
+          correct: true
+        - text: Install an overlay right away
+          feedback: An overlay leaves the barrier in the form.
+        - text: Ignore it
+          feedback: Take it to an attorney before you decide anything.
+  - slug: lesson-5
+    title: Keeping it up
+    summary: Checking after changes and on a schedule, keeping a log, and this module's homework.
+    check:
+      prompt: When should you rerun your accessibility checks?
+      options:
+        - text: After any change clients will see, and every three to six months
+          feedback: Right. Sites change, and barriers come back.
+          correct: true
+        - text: Once, after the first audit
+          feedback: A site that passed last year may not pass today.
+        - text: Only if someone complains
+          feedback: By then, someone has already hit the barrier.
+
+practice:
+  intro: Each scenario shows a decision about vendors or audits and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: Renee's two quotes
+      setup: Renee has the $4,000 “lawsuit-proof” audit offer and the consultant who can start next month.
+      options:
+        - text: Ask the consultant for a sample report and their credentials, and book them if those check out.
+          feedback: The second quote has none of the red flags, and she can check the rest.
+          best: true
+        - text: Take the first quote because it's faster.
+          feedback: Speed and a badge won't tell her what to fix.
+        - text: Skip both and run WAVE once.
+          feedback: WAVE is a good start, and it can't find everything.
+    - title: The Facebook group
+      setup: A colleague in a therapist Facebook group recommends an overlay. “I put it on my site and I haven't been sued.”
+      options:
+        - text: Share what the FTC order and the Overlay Fact Sheet say, and suggest testing the site with the overlay off.
+          feedback: Not being sued doesn't mean the site works for disabled clients.
+          best: true
+        - text: Install it too.
+          feedback: That adds a tool without fixing the barriers.
+        - text: Say nothing.
+          feedback: A short, kind reply could help everyone reading.
+    - title: The credential
+      setup: A consultant says they're IAAP certified.
+      options:
+        - text: Ask for the Credly badge link and check it.
+          feedback: IAAP issues its badges through Credly, so you can confirm it yourself.
+          best: true
+        - text: Take their word for it.
+          feedback: Checking takes a minute.
+        - text: Ask for their exam scores.
+          feedback: The badge is enough.
+    - title: The demand letter
+      setup: A letter says your site violates the ADA and asks for $8,000 within 14 days.
+      options:
+        - text: Call an attorney today and test the barriers the letter names.
+          feedback: Legal advice first, and fixes either way.
+          best: true
+        - text: Pay it to make it go away.
+          feedback: Talk to an attorney first.
+        - text: Buy an overlay and send proof.
+          feedback: An overlay leaves the barriers in place.
+    - title: The new booking tool
+      setup: You're about to switch to a new online booking tool.
+      options:
+        - text: Ask for its Accessibility Conformance Report and test the client side with a keyboard during the free trial.
+          feedback: A free trial is a free accessibility test.
+          best: true
+        - text: Assume it's accessible because it's popular.
+          feedback: Popular tools can still have barriers.
+        - text: Switch and wait for complaints.
+          feedback: Clients who can't use it may simply leave.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Where does an overlay sit?
+      options:
+        - {text: "On top of the site, leaving the code underneath unchanged", correct: true}
+        - {text: "Inside the site's code, fixing it"}
+        - {text: "On the visitor's computer"}
+        - {text: "In the site's hosting account"}
+      explanation: The unlabeled form underneath is still unlabeled.
+    - prompt: Why might an overlay raise a privacy concern for a therapy practice?
+      options:
+        - {text: "Some try to detect assistive technology, which is disability information", correct: true}
+        - {text: "They share session notes"}
+        - {text: "They record phone calls"}
+        - {text: "They don't raise any concern"}
+      explanation: The Overlay Fact Sheet calls disability sensitive personal information.
+    - prompt: What can testing with disabled users do that a conformance check can't?
+      options:
+        - {text: "Find usability problems that a conformance check alone misses", correct: true}
+        - {text: "Prove the site conforms to WCAG"}
+        - {text: "Replace the need for any other testing"}
+        - {text: "Certify the site under the ADA"}
+      explanation: The W3C recommends combining user testing with conformance evaluation.
+    - prompt: What does the Department of Justice say about a clean automated report?
+      options:
+        - {text: "It doesn't necessarily mean everything is accessible", correct: true}
+        - {text: "It proves compliance"}
+        - {text: "It's required by law"}
+        - {text: "It must be filed with the Department"}
+      explanation: Pair manual checks with automated ones.
+    - prompt: What's the first step in the W3C's WCAG-EM method?
+      options:
+        - {text: "Define the evaluation scope", correct: true}
+        - {text: "Report the findings"}
+        - {text: "Run an automated scan"}
+        - {text: "Install an overlay"}
+      explanation: Scope, explore, sample, evaluate, report.
+    - prompt: Does a small therapy website need to be sampled?
+      options:
+        - {text: "Usually not. Small sites can be tested in full", correct: true}
+        - {text: "Yes, always"}
+        - {text: "Only the home page needs testing"}
+        - {text: "Only pages with images"}
+      explanation: Include your forms and booking flow.
+    - prompt: Which IAAP credential goes to people who hold both CPACC and WAS?
+      options:
+        - {text: "CPWA", correct: true}
+        - {text: "CPACC"}
+        - {text: "VPAT"}
+        - {text: "WCAG"}
+      explanation: You can check IAAP badges on Credly.
+    - prompt: Which WCAG version and level does the HHS Section 504 rule name?
+      options:
+        - {text: "WCAG 2.1 Level AA", correct: true}
+        - {text: "WCAG 2.2 Level AAA"}
+        - {text: "WCAG 2.0 Level A"}
+        - {text: "It doesn't name one"}
+      explanation: See 45 C.F.R. § 84.84.
+    - prompt: Which is a red flag in an accessibility sales pitch?
+      options:
+        - {text: "A guarantee that you'll be lawsuit-proof", correct: true}
+        - {text: "A sample report"}
+        - {text: "Testing by disabled people"}
+        - {text: "A clear list of pages to be tested"}
+      explanation: No audit can guarantee that.
+    - prompt: What's the best response to a demand letter?
+      options:
+        - {text: "Call an attorney and check the barriers it describes", correct: true}
+        - {text: "Install an overlay"}
+        - {text: "Ignore it"}
+        - {text: "Delete your website"}
+      explanation: The barriers matter to clients whatever happens with the letter.
+
+case_return:
+  intro: Renee has two quotes, one fast and full of promises, one slower and full of questions.
+  questions:
+    - Which red flags from Lesson 3 does the first quote show?
+    - What would Renee want to see before booking the consultant?
+    - What can Renee check herself while she waits a month?
+
+takeaways:
+  - Overlays sit on top of a site and leave its barriers in place. Some raise privacy concerns too.
+  - A good audit combines automated tools, manual review, and testing with disabled people.
+  - Look for a report that names the standard, version, and level, and lists each problem with a fix.
+  - Check credentials, ask for a sample report, and get the standard in writing.
+  - Treat guarantees, badges, and deadlines as red flags.
+  - If a demand letter arrives, call an attorney and check the barriers it names. Then keep checking on a schedule.
+
+closing: |
+  You don't need to become an auditor. You need to know enough to spot a bad pitch, ask good questions, and keep your site from slipping. The last module brings everything in this course together into a written access plan and an accessibility statement you can stand behind.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - What made the last accessibility sales email you got feel convincing, or not?
+    - How do you usually decide whether to trust an expert outside your field?
+    - Which parts of your site have never been tested with a screen reader?
+    - Who do you know who could help test, and how would you pay them for their time?
+    - What would it take to make accessibility checks a routine part of running your practice?
