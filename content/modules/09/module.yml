@@ -1,0 +1,247 @@
+number: 9
+part: 3
+title: Forms, PDFs, and Intake
+subtitle: Paperwork people can finish, in formats that work with the tools they use.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Explain how intake paperwork can block disabled clients before the first session.
+  - Identify which ADA and HHS Section 504 rules reach a practice's forms and documents.
+  - Apply WCAG requirements for labels, errors, time limits, and logins to an intake form.
+  - Tell a scanned, untagged, and tagged PDF apart, and decide when to replace a PDF with a web page.
+  - Offer alternative ways to complete paperwork without requiring disclosure.
+  - Write specific accessibility questions for a portal or form vendor.
+
+opening: |
+  Denise is 58. Diabetic retinopathy has taken most of the detail out of her vision, and she reads her phone with the text zoomed way up and VoiceOver on for anything long. After her husband died in the spring, her doctor gave her the names of three therapists.
+
+  The first one emails back within a day. Warm note. Attached: a 14-page intake packet. "Please print, complete, and bring to your first session."
+
+  Denise opens it. VoiceOver says nothing at all. She zooms in and the letters dissolve into gray blocks. She doesn't have a printer. Her daughter lives two hours away, and Denise doesn't want her daughter reading her answers about grief, sleep, and whether she's had thoughts of dying.
+
+  She closes the email and doesn't answer it.
+
+lessons:
+  - slug: lesson-1
+    title: What intake asks of a client
+    summary: Paperwork before trust, what the ADA and the HHS rule say about your documents, and cutting what you don't need.
+    check:
+      prompt: Your practice takes Medicaid and posted its intake PDF years ago. Does the HHS rule's exception for older documents cover it?
+      options:
+        - text: No. The exception doesn't cover documents clients still use to apply for or take part in your services.
+          feedback: Right. Intake forms are exactly what clients use to start care.
+          correct: true
+        - text: Yes. It was posted before the compliance date.
+          feedback: The exception has a condition. Documents still used to access your services aren't covered by it.
+        - text: Only if the practice has fewer than 15 employees
+          feedback: Practice size changes the compliance date. It doesn't change what the exception covers.
+  - slug: lesson-2
+    title: Web forms that work
+    summary: Labels, required fields, autofill, errors, time limits, logins, and choosing a form tool.
+    check:
+      prompt: Your portal logs clients out after 15 minutes without warning. Which WCAG requirement is that most likely to fail?
+      options:
+        - text: Timing Adjustable
+          feedback: Right. Clients need a way to turn off, adjust, or extend the time limit.
+          correct: true
+        - text: Redundant Entry
+          feedback: That one's about asking for the same information twice.
+        - text: Error Suggestion
+          feedback: That one's about suggesting corrections for mistakes.
+  - slug: lesson-3
+    title: PDFs
+    summary: Scanned, untagged, and tagged PDFs, how to check one, and when to make it a web page.
+    check:
+      prompt: You can't highlight any text in your intake PDF. What does that tell you?
+      options:
+        - text: It's probably a scan, so a screen reader will find nothing to read
+          feedback: Right. A scanned PDF is a picture of text.
+          correct: true
+        - text: It's tagged, so it's accessible
+          feedback: Tagged PDFs have real text you can select.
+        - text: It just needs alt text added
+          feedback: Alt text describes images. A whole form needs real text, tags, and labeled fields.
+  - slug: lesson-4
+    title: Consent, signatures, and other formats
+    summary: Readable consent, e-signatures, and offering alternatives to everyone up front.
+    check:
+      prompt: What's the best way to offer paperwork alternatives?
+      options:
+        - text: Mention them to every client, where intake starts
+          feedback: Right. No one has to disclose a disability to get what they need.
+          correct: true
+        - text: Wait until a client asks
+          feedback: Many clients won't ask. Module 3 covered why.
+        - text: Offer them only to clients who list a disability
+          feedback: That makes disclosure the price of access.
+  - slug: lesson-5
+    title: Rebuilding your intake
+    summary: Testing your own forms, cutting, fixing, offering alternatives, and questions for your vendors.
+    check:
+      prompt: What's the first step in rebuilding your intake?
+      options:
+        - text: Fill out your own forms the way a client would, on a phone and by keyboard
+          feedback: Right. You'll find most of the barriers yourself.
+          correct: true
+        - text: Buy a new portal
+          feedback: You may not need one. Test what you have first.
+        - text: Run an automated checker and stop there
+          feedback: Checkers miss a lot. Try it yourself, too.
+
+practice:
+  intro: Each scenario shows a paperwork decision and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: Denise's packet
+      setup: You're the therapist in the opening case. You realize Denise never replied after you sent the packet.
+      options:
+        - text: Email her again with a short note offering to go through the forms by phone or in the first session, and replace the scanned PDF with a web form this week.
+          feedback: You open a door for Denise and fix the barrier for the next client.
+          best: true
+        - text: Assume she found someone else.
+          feedback: She might have. She also might have been stopped by your packet.
+        - text: Email the same PDF again, in case she missed it.
+          feedback: The PDF is the problem. Sending it twice doesn't change what VoiceOver finds.
+    - title: The required field
+      setup: Your intake form marks required fields only by turning their labels red.
+      options:
+        - text: Add an asterisk to each required field and a note at the top explaining what it means.
+          feedback: Now the meaning doesn't depend on seeing red.
+          best: true
+        - text: Make the red darker.
+          feedback: Some clients still won't perceive it, and screen readers won't announce it.
+        - text: Make every field required so it doesn't matter.
+          feedback: That makes the form longer and harder for everyone.
+    - title: The vendor reply
+      setup: You ask your portal vendor whether clients can sign with a screen reader. They reply, “We take accessibility seriously.”
+      options:
+        - text: Thank them and ask again for a direct answer and their Accessibility Conformance Report.
+          feedback: A specific question deserves a specific answer. The report will tell you more than a slogan.
+          best: true
+        - text: Take that as a yes.
+          feedback: It's a statement of values. It doesn't tell you whether signing works.
+        - text: Cancel the portal immediately.
+          feedback: You don't know yet whether there's a problem. Ask again, and test it yourself.
+    - title: The history questionnaire
+      setup: Your intake includes a four-page history questionnaire you rarely look at before the first session.
+      options:
+        - text: Remove it from intake and cover the history in early sessions, where you can explain why you're asking.
+          feedback: Shorter intake, and better answers in context.
+          best: true
+        - text: Keep it, since more information is always better.
+          feedback: Every question costs the client energy before they've met you.
+        - text: Keep it but make it optional without saying so.
+          feedback: Clients won't know they can skip it.
+    - title: The large-print request
+      setup: A new client asks for intake forms in large print. You've never made any.
+      options:
+        - text: Say yes, ask what size works best, and send them within a day or two without charging for it.
+          feedback: You consult the client, deliver on time, and treat the cost as part of running the practice.
+          best: true
+        - text: Tell them to zoom in on the PDF.
+          feedback: They've told you what works for them. Zooming may not.
+        - text: Charge a small fee for the printing.
+          feedback: Clients can't be charged for an aid the ADA requires.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Under the ADA, what does effective communication include?
+      options:
+        - {text: "Written materials, like forms, in formats that work for the client", correct: true}
+        - {text: "Spoken conversation only"}
+        - {text: "Only materials on your website"}
+        - {text: "Only materials for Deaf clients"}
+      explanation: The regulation lists methods of making visually delivered materials available to blind and low-vision people.
+    - prompt: When does the HHS web rule apply to a practice with 6 employees that takes Medicare?
+      options:
+        - {text: "May 10, 2028", correct: true}
+        - {text: "May 11, 2027"}
+        - {text: "It already applies"}
+        - {text: "Never, because it's under 15 employees"}
+      explanation: Recipients with fewer than 15 employees have until May 10, 2028.
+    - prompt: What's wrong with placeholder text as the only label?
+      options:
+        - {text: "It disappears once the client starts typing", correct: true}
+        - {text: "It's too large"}
+        - {text: "Screen readers read it twice"}
+        - {text: "Nothing, it's fine"}
+      explanation: Labels need to stay visible.
+    - prompt: An intake form asks for the client's address on page one and again on page four. Which WCAG 2.2 criterion is that?
+      options:
+        - {text: "Redundant Entry", correct: true}
+        - {text: "Timing Adjustable"}
+        - {text: "Accessible Authentication"}
+        - {text: "Identify Input Purpose"}
+      explanation: Information already given in the same process should be filled in or available to select.
+    - prompt: Why can a login screen that blocks pasting be a barrier?
+      options:
+        - {text: "Clients with memory or motor disabilities may need to paste passwords or codes", correct: true}
+        - {text: "Pasting is a security risk for clients"}
+        - {text: "Screen readers can't read login screens"}
+        - {text: "It slows down the portal"}
+      explanation: Accessible Authentication allows pasting and browser autofill as ways around memory tests.
+    - prompt: What does a consent form with legal weight need under WCAG AA?
+      options:
+        - {text: "A way to undo, check, or review and confirm the submission", correct: true}
+        - {text: "A drawn signature"}
+        - {text: "A PDF version"}
+        - {text: "A time limit"}
+      explanation: Error Prevention asks for at least one of those safeguards.
+    - prompt: What does a tagged PDF have that an untagged one lacks?
+      options:
+        - {text: "Structure, such as headings, reading order, and labeled fields", correct: true}
+        - {text: "Real text"}
+        - {text: "Color"}
+        - {text: "A password"}
+      explanation: Untagged PDFs can have real text without the structure assistive technology needs.
+    - prompt: When does HIPAA usually require a business associate agreement with a form vendor?
+      options:
+        - {text: "When the vendor stores or handles client health information for you", correct: true}
+        - {text: "Never, for online forms"}
+        - {text: "Only when the vendor is in another state"}
+        - {text: "Only for paper forms"}
+      explanation: HHS lists cloud services that store electronic health information as an example of a business associate.
+    - prompt: What does the ADA say to do when choosing an aid, whenever possible?
+      options:
+        - {text: "Consult with the person", correct: true}
+        - {text: "Choose the cheapest option"}
+        - {text: "Ask their family"}
+        - {text: "Use whatever you already have"}
+      explanation: The regulation says to consult with individuals with disabilities whenever possible.
+    - prompt: A client asks for large-print forms. Can you charge for printing them?
+      options:
+        - {text: "No. Clients can't be charged for an aid the ADA requires", correct: true}
+        - {text: "Yes, at cost"}
+        - {text: "Yes, if you tell them first"}
+        - {text: "Only if they're self-pay"}
+      explanation: The ADA prohibits surcharges for required aids.
+
+case_return:
+  intro: Denise never answered the email with the 14-page packet.
+  questions:
+    - What would Denise have needed to get through intake without asking her daughter?
+    - Which parts of the packet could have waited for the first session?
+    - What would you write to Denise if you were that therapist, a week later?
+
+takeaways:
+  - Intake paperwork is often the first test of whether your practice works for a client, and many who fail it won't tell you.
+  - The ADA's effective communication duty covers written materials. The HHS rule covers intake documents however old they are.
+  - Web forms need visible labels, clear required markers, text error messages, adjustable time limits, and logins that allow pasting.
+  - Scanned PDFs can't be read by screen readers. Many PDFs are better as web pages.
+  - Offer other ways to complete paperwork to everyone, up front, and don't charge for them.
+  - Ask your vendors specific questions in writing, and keep the answers.
+
+closing: |
+  Paperwork rarely feels like part of therapy, and it's often the first thing a client does for you. Making it finishable tells a client something true about how you'll work together. The next module turns to the rules around the paperwork: scheduling, cancellations, and fees.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - How long does your intake take to complete? How did you find out?
+    - Which question on your intake would you least like to answer yourself, on a hard day?
+    - Have you ever lost a client between the first contact and the first session? What might have happened?
+    - What would it take for you to offer large print or phone intake this month?
+    - Which vendor do you know least about, and what would you ask them first?

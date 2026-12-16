@@ -26,7 +26,7 @@ parts:
     title: Getting in the Door
     blurb: Everything between finding you and sitting down with you.
     modules:
-      - {number: 9, title: "Forms, PDFs, and Intake", subtitle: "Paperwork that people can finish"}
+      - {number: 9, title: "Forms, PDFs, and Intake", subtitle: "Paperwork that people can finish", live: true}
       - {number: 10, title: "Scheduling, Policies, and Fees", subtitle: "Cancellation rules for bodies that don't run on schedule"}
       - {number: 11, title: The Physical and Sensory Office, subtitle: "Parking, doors, light, sound, and scent"}
   - number: 4
