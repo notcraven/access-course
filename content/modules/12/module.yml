@@ -1,0 +1,249 @@
+number: 12
+part: 4
+title: Communication Access
+subtitle: Interpreters, captions, AAC, and alternative formats in the therapy room.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Describe the range of ways Deaf, hard-of-hearing, and DeafBlind clients communicate.
+  - Explain what makes an interpreter qualified and how to work with one in session.
+  - State the ADA's rules on family members interpreting and on video remote interpreting.
+  - Compare live captioning (CART) with automatic captions for therapy.
+  - Adjust pace and turn-taking for clients who use AAC.
+  - Provide session materials in formats that work for blind and low-vision clients.
+
+opening: |
+  Malik is 38 and Deaf. ASL is his first language. He's been having panic attacks since a car crash in the spring, and his doctor referred him to a therapist who said yes, she'd arrange an interpreter.
+
+  On the day, the therapist sets a laptop on the coffee table and connects to a video interpreting service. The picture freezes every few seconds. When it moves, the interpreter is a small square, and she keeps asking Malik to repeat himself because she can't see his hands.
+
+  Twenty minutes in, Malik is trying to describe the moment the other car hit his. The screen freezes again. The therapist slides a legal pad across the table and says, slowly and loudly, "Let's just write."
+
+  Malik writes, "I'm fine," and checks the time.
+
+content_note: This module mentions a car crash and panic attacks.
+
+lessons:
+  - slug: lesson-1
+    title: Who comes through the door
+    summary: Deaf, hard of hearing, late-deafened, and DeafBlind clients, ASL as a language, and asking well.
+    check:
+      prompt: Why might writing notes back and forth fall short for a Deaf client whose first language is ASL?
+      options:
+        - text: Written English may be a second language for them
+          feedback: Right. ASL has its own grammar, and English is a different language.
+          correct: true
+        - text: Deaf people can't read
+          feedback: That's false. Reading in a second language under stress is a different matter.
+        - text: Notes are always fine for therapy
+          feedback: Notes can work for logistics. Therapy needs more.
+  - slug: lesson-2
+    title: Working with interpreters
+    summary: Qualified interpreters, certification, Deaf interpreters, session habits, family members, and VRI standards.
+    check:
+      prompt: What did the VRI setup in Malik's session fail to provide?
+      options:
+        - text: Real-time video with an image large enough to show the interpreter's face, arms, hands, and fingers
+          feedback: Right. Those are part of the ADA's VRI standards.
+          correct: true
+        - text: A written transcript
+          feedback: That's a different service.
+        - text: A family member to back it up
+          feedback: Relying on family members is limited, and a poor fit for therapy.
+  - slug: lesson-3
+    title: Captioning
+    summary: CART, automatic captions and their limits, and planning access for groups.
+    check:
+      prompt: When are automatic captions most likely to cause a clinical problem?
+      options:
+        - text: When they mis-caption something important, like a disclosure about medication or suicide
+          feedback: Right. Errors in high-stakes moments matter most.
+          correct: true
+        - text: Never, since they're accurate
+          feedback: They still make mistakes, especially with names and specialized words.
+        - text: Only in groups
+          feedback: Groups make errors more likely, and they can happen one-on-one too.
+  - slug: lesson-4
+    title: AAC and speech disabilities
+    summary: What AAC is, time and turn-taking, support people, relay, and text options.
+    check:
+      prompt: A client using a speech-generating device pauses mid-sentence. What should you do?
+      options:
+        - text: Wait, unless you've agreed together that guessing is OK
+          feedback: Right. Guessing wrong makes them start over.
+          correct: true
+        - text: Finish the sentence for them to save time
+          feedback: That can derail what they were going to say.
+        - text: Ask their support person what they meant
+          feedback: Talk to the client.
+  - slug: lesson-5
+    title: Blind and low-vision clients, and your homework
+    summary: Session materials in other formats, narrating what you do, and preparing before the first request.
+    check:
+      prompt: You use a feeling wheel in session. A client is blind. What's the best approach?
+      options:
+        - text: Read the options aloud or send it as accessible text, after asking what works
+          feedback: Right. The tool still works in another format.
+          correct: true
+        - text: Skip the exercise
+          feedback: It can still be useful. Change the format.
+        - text: Describe it as "a colorful wheel" and move on
+          feedback: The value is in the words on it.
+
+practice:
+  intro: Each scenario shows a communication decision and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: Malik's session
+      setup: You're Malik's therapist. The VRI keeps freezing.
+      options:
+        - text: Pause, apologize, reschedule with an in-person interpreter as soon as possible, and don't charge for the session.
+          feedback: You stop a session that isn't working and fix the access before going on.
+          best: true
+        - text: Keep going in writing.
+          feedback: Malik is describing a trauma in his second language. That's a lot to ask.
+        - text: Ask Malik to bring his sister next time to interpret.
+          feedback: You can't require that, and it would change what he can say.
+    - title: The certification question
+      setup: An agency offers you an interpreter who “knows a lot of sign” and costs less.
+      options:
+        - text: Ask whether they're certified and have mental health experience, and choose a qualified interpreter.
+          feedback: The ADA requires qualified interpreters, and therapy needs the skill.
+          best: true
+        - text: Take the cheaper one.
+          feedback: Knowing some sign isn't the same as interpreting effectively and accurately.
+        - text: Learn some sign yourself and skip the interpreter.
+          feedback: Learning some ASL is a kind gesture. It won't replace a qualified interpreter.
+    - title: The auto captions
+      setup: A hard-of-hearing client says auto captions on video are fine for most sessions, but she's about to talk about her abuse history.
+      options:
+        - text: Offer to book CART for those sessions, and keep auto captions for the rest.
+          feedback: You follow her lead and match the tool to the stakes.
+          best: true
+        - text: Tell her auto captions are good enough.
+          feedback: She's told you they might not be for this.
+        - text: Suggest she write it down instead.
+          feedback: That changes how she can tell her story.
+    - title: The support person
+      setup: A client who uses AAC comes with a support worker. You notice you keep making eye contact with the worker.
+      options:
+        - text: Turn to the client, ask them directly, and wait for their answer.
+          feedback: The session is with your client.
+          best: true
+        - text: Keep going. The worker knows the client well.
+          feedback: Talking past someone tells them who matters in the room.
+        - text: Ask the worker to leave.
+          feedback: The client may need help with the device. Ask the client what they want.
+    - title: The worksheet
+      setup: A low-vision client says your thought record worksheet is too small to read, even zoomed.
+      options:
+        - text: Ask what format works, and send an accessible digital version or large print before the next session.
+          feedback: You consult the client and deliver in a usable format.
+          best: true
+        - text: Tell her to try harder to read it.
+          feedback: Zoom isn't working. Effort won't change that.
+        - text: Do the worksheet aloud in session from now on, without asking.
+          feedback: That might work, and she might prefer a version she can use at home. Ask.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: How does NIDCD describe ASL?
+      options:
+        - {text: "A complete, natural language with grammar that differs from English", correct: true}
+        - {text: "A signed version of English"}
+        - {text: "A set of gestures"}
+        - {text: "A temporary communication aid"}
+      explanation: ASL has the same linguistic properties as spoken languages.
+    - prompt: What does the HHS Section 504 rule say about choosing an aid?
+      options:
+        - {text: "Give primary consideration to the person's request", correct: true}
+        - {text: "Choose the least expensive option"}
+        - {text: "Let the provider decide alone"}
+        - {text: "Use whatever the last client used"}
+      explanation: Primary consideration goes to the requests of individuals with disabilities.
+    - prompt: What makes an interpreter qualified, according to DOJ?
+      options:
+        - {text: "Interpreting effectively, accurately, and impartially, both ways", correct: true}
+        - {text: "Knowing some sign language"}
+        - {text: "Being related to the client"}
+        - {text: "Working for free"}
+      explanation: Skill and impartiality are both part of it.
+    - prompt: Who holds RID's CDI certification?
+      options:
+        - {text: "Interpreters who are deaf or hard of hearing", correct: true}
+        - {text: "Hearing interpreters only"}
+        - {text: "Speech-language pathologists"}
+        - {text: "CART providers"}
+      explanation: Certified Deaf Interpreters are deaf or hard of hearing.
+    - prompt: When can you rely on a client's minor child to interpret?
+      options:
+        - {text: "Only in an emergency", correct: true}
+        - {text: "Whenever the client agrees"}
+        - {text: "For routine sessions"}
+        - {text: "Whenever an interpreter is too expensive"}
+      explanation: The ADA limits it to emergencies.
+    - prompt: Which is one of the ADA's VRI performance standards?
+      options:
+        - {text: "An image large enough to show the interpreter's face, arms, hands, and fingers", correct: true}
+        - {text: "A connection over a phone line"}
+        - {text: "Audio only"}
+        - {text: "A recording of the session"}
+      explanation: Clear video and audio, the right image size, and training are all required.
+    - prompt: What is CART?
+      options:
+        - {text: "Real-time captioning by a trained transcriber", correct: true}
+        - {text: "An automatic caption app"}
+        - {text: "A type of sign language"}
+        - {text: "A hearing aid"}
+      explanation: DOJ describes a transcriber typing what's said onto a screen.
+    - prompt: How does ASHA define AAC?
+      options:
+        - {text: "All of the ways someone communicates besides talking", correct: true}
+        - {text: "Only speech-generating devices"}
+        - {text: "Sign language only"}
+        - {text: "A type of hearing aid"}
+      explanation: It ranges from gestures and writing to apps and devices.
+    - prompt: In speech-to-speech relay, what does the communications assistant do?
+      options:
+        - {text: "Repeats the caller's words for the other person", correct: true}
+        - {text: "Types captions"}
+        - {text: "Signs in ASL"}
+        - {text: "Translates to Spanish"}
+      explanation: It helps people whose speech is hard for others to understand.
+    - prompt: What should you do when drawing a diagram for a blind client?
+      options:
+        - {text: "Narrate what you're drawing, and offer an accessible version", correct: true}
+        - {text: "Skip it"}
+        - {text: "Hand them the paper"}
+        - {text: "Describe it as a picture"}
+      explanation: Say what you're doing and what it shows.
+
+case_return:
+  intro: Malik wrote “I'm fine” on a legal pad and checked the time.
+  questions:
+    - What went wrong before the session even started?
+    - What would you need to have in place to give Malik an effective session?
+    - How would you repair things with Malik if you were his therapist?
+
+takeaways:
+  - Deaf, hard-of-hearing, and DeafBlind clients communicate in many ways. Ask each one, and treat their answer as expertise.
+  - ASL is a complete language. Written notes aren't enough for therapy with a Deaf client who signs.
+  - Use qualified interpreters, brief them, keep them consistent, and talk to your client.
+  - Don't rely on family members to interpret. VRI has to meet real standards or it doesn't count.
+  - Offer CART when captions matter, and let clients decide when auto captions are enough.
+  - Give AAC users time, and provide session materials in formats blind and low-vision clients can use.
+
+closing: |
+  Therapy is made of communication, so communication access is the whole session. Getting it right takes preparation, and the preparation is mostly a few phone calls you can make this week. The next module takes the session online.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - How do you react to silence or slow pacing in session? How might that affect an AAC user?
+    - Have you ever worked with an interpreter? What surprised you?
+    - Which of your therapy tools are visual? How could you adapt them?
+    - What would it take for you to say yes to an interpreter request tomorrow?
+    - How might a small Deaf community change how you think about confidentiality?
