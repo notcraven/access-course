@@ -28,7 +28,7 @@ parts:
     modules:
       - {number: 9, title: "Forms, PDFs, and Intake", subtitle: "Paperwork that people can finish", live: true}
       - {number: 10, title: "Scheduling, Policies, and Fees", subtitle: "Cancellation rules for bodies that don't run on schedule", live: true}
-      - {number: 11, title: The Physical and Sensory Office, subtitle: "Parking, doors, light, sound, and scent"}
+      - {number: 11, title: The Physical and Sensory Office, subtitle: "Parking, doors, light, sound, and scent", live: true}
   - number: 4
     title: In the Session
     blurb: Adapting the hour itself to how a client communicates, thinks, and feels that day.
