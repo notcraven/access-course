@@ -1,0 +1,247 @@
+number: 10
+part: 3
+title: Scheduling, Policies, and Fees
+subtitle: Cancellation rules, booking, and fees that work for bodies that don't run on schedule.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Explain how a neutral attendance policy can fall harder on clients with fluctuating conditions.
+  - Describe the ADA and HHS Section 504 duty to make reasonable modifications to policies.
+  - Write a cancellation policy that offers options before a fee.
+  - Document disability-related changes to policy clearly and briefly.
+  - Offer more than one accessible way to book and be reminded of sessions.
+  - Present fees and sliding scales in a way that doesn't require disclosure.
+
+opening: |
+  Aisha is 33 and has sickle cell disease. She's been seeing her therapist every Thursday at 10 for five months, and it's helping. She's finally talking about the year she spent in and out of the hospital in her twenties.
+
+  In October she had a pain crisis at 4 a.m. and spent two days in the emergency department. She texted her therapist from a hospital bed at 9:40. Two weeks later, another crisis. Then a bad morning when she couldn't get out of bed until noon.
+
+  Her therapist's policy is clear: less than 24 hours' notice means the full fee, and three late cancellations in 90 days means discharge. Aisha gets an invoice for $420 and a letter saying her spot will be given to someone on the waitlist.
+
+  She reads the letter twice. Then she puts it in the drawer with the hospital bills.
+
+lessons:
+  - slug: lesson-1
+    title: One policy, different bodies
+    summary: Why the same attendance rule costs some clients far more, and what missed sessions can mean.
+    check:
+      prompt: Aisha cancels with two hours' notice because of a pain crisis. What does that most likely tell you?
+      options:
+        - text: Her health was unpredictable that morning
+          feedback: Right. A pain crisis doesn't arrive on a schedule.
+          correct: true
+        - text: She isn't committed to therapy
+          feedback: She texted from a hospital bed. That's a client trying hard.
+        - text: She's testing your boundaries
+          feedback: Nothing in the situation suggests that. Ask before you interpret.
+  - slug: lesson-2
+    title: What the law says about policies
+    summary: Reasonable modifications, fundamental alteration, and why you can't charge extra for access.
+    check:
+      prompt: Under the ADA, which is true about a practice's policies?
+      options:
+        - text: A practice may need to make reasonable changes to them for a client with a disability
+          feedback: Right. Policies are covered, unless a change would fundamentally alter the service.
+          correct: true
+        - text: Policies are exempt as long as they apply to everyone
+          feedback: A neutral rule can still need adjusting for a particular client.
+        - text: A practice must waive every fee for disabled clients
+          feedback: The duty is to make reasonable modifications when they're necessary. It isn't a blanket waiver.
+  - slug: lesson-3
+    title: Writing a policy with options
+    summary: A sample cancellation policy, consistency, records, and planning ahead for hard weeks.
+    check:
+      prompt: Why put options like switching to video before the late fee in your policy?
+      options:
+        - text: Clients see a way to keep their session before they see a charge
+          feedback: Right. Many will take the option, and you keep your schedule full.
+          correct: true
+        - text: It hides the fee
+          feedback: The fee is still there. It just isn't the first thing a client reads.
+        - text: The law requires that order
+          feedback: The order is a writing choice. It isn't a legal rule.
+  - slug: lesson-4
+    title: Booking and reminders
+    summary: Accessible online booking, more than one way to schedule, relay calls, reminders, and time of day.
+    check:
+      prompt: A caller says, “This is a relay call,” and a communications assistant starts speaking. What should you do?
+      options:
+        - text: Stay on the line and talk to the caller as you would to anyone else
+          feedback: Right. The assistant relays what you and the caller say.
+          correct: true
+        - text: Hang up, since it's probably a telemarketer
+          feedback: The FCC notes this is a common mistake. It cuts off a client.
+        - text: Ask the caller to email instead
+          feedback: They've chosen a way to reach you. Use it.
+  - slug: lesson-5
+    title: Fees and your homework
+    summary: Fee pages, sliding scales without disclosure, access costs, and rewriting your own policy.
+    check:
+      prompt: What should a sliding scale be based on?
+      options:
+        - text: Income or ability to pay
+          feedback: Right. No one should have to prove a disability to get a lower fee.
+          correct: true
+        - text: Diagnosis
+          feedback: That turns a fee into a disclosure requirement.
+        - text: How much you like the client
+          feedback: Fees should be consistent and fair.
+
+practice:
+  intro: Each scenario shows a decision about policies or scheduling and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: Aisha's invoice
+      setup: You're Aisha's therapist. You've just sent the invoice and discharge letter when you remember she texted from the emergency department.
+      options:
+        - text: Call or message her, withdraw the discharge, waive the fees tied to her hospital stays, and offer to work out a plan for future flares.
+          feedback: You repair the harm and keep a client who was doing the work.
+          best: true
+        - text: Keep the invoice but waive the discharge.
+          feedback: Better, but she's still paying for being in the hospital.
+        - text: Leave it. Policies only work if you enforce them.
+          feedback: A policy that charges someone for a pain crisis isn't doing the job you wrote it for.
+    - title: The morning-only schedule
+      setup: You only see clients from 8 to 1. A prospective client with chronic fatigue says mornings are her worst time.
+      options:
+        - text: Ask what times work, and see whether you can offer one afternoon slot or a video session at a later hour.
+          feedback: You consult the client and look for a real option.
+          best: true
+        - text: Tell her you only have mornings.
+          feedback: That may be true for now. It's worth asking whether it has to be.
+        - text: Suggest she push through, since mornings get easier with routine.
+          feedback: That treats a symptom as a habit. Module 3 covered why that lands badly.
+    - title: The relay call
+      setup: Your front desk staff member tells you she hung up on a call that started with “This is a relay operator.”
+      options:
+        - text: Explain what relay calls are, ask her to stay on the line next time, and check whether the caller left a message.
+          feedback: You fix the habit and try to reach the person who was cut off.
+          best: true
+        - text: Tell her it's fine, since relay calls are rare.
+          feedback: That one was someone trying to reach your practice.
+        - text: Turn off your phone line and use only email.
+          feedback: That removes an option for many other clients.
+    - title: The fee waiver request
+      setup: A client with lupus asks whether you'll waive late fees when she cancels because of a flare.
+      options:
+        - text: Say yes, agree on how she'll let you know, and note the arrangement briefly in her record.
+          feedback: Simple, clear, and documented. You both know the plan.
+          best: true
+        - text: Ask her for a doctor's note every time.
+          feedback: That adds a medical task to every bad day. Consider whether you need it.
+        - text: Say no, because it wouldn't be fair to other clients.
+          feedback: Fairness can mean adjusting a rule. Talk with an attorney before you refuse a request like this.
+    - title: The interpreter cost
+      setup: A Deaf client needs an ASL interpreter. The interpreter costs more than your session fee.
+      options:
+        - text: Book and pay for the interpreter, and treat it as a cost of running your practice.
+          feedback: That's what the law requires, and it's the right thing to do.
+          best: true
+        - text: Add the interpreter fee to the client's invoice.
+          feedback: Surcharges for required aids aren't allowed.
+        - text: Suggest the client bring a family member to interpret.
+          feedback: The ADA says you can't require that, and it affects confidentiality.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: About how many people in the United States have sickle cell disease, according to CDC?
+      options:
+        - {text: "About 100,000", correct: true}
+        - {text: "About 10,000"}
+        - {text: "About 1 million"}
+        - {text: "About 5 million"}
+      explanation: CDC cites an estimate of about 100,000.
+    - prompt: What does the ADA require of a practice's policies?
+      options:
+        - {text: "Reasonable modifications when needed for a client with a disability, unless they'd fundamentally alter the service", correct: true}
+        - {text: "Nothing, since policies aren't covered"}
+        - {text: "Identical treatment for every client in every case"}
+        - {text: "Written approval from a doctor before any change"}
+      explanation: Policies, practices, and procedures are all covered.
+    - prompt: Which rule covers reasonable modifications for practices that receive HHS funding?
+      options:
+        - {text: "45 C.F.R. § 84.68(b)(7)", correct: true}
+        - {text: "45 C.F.R. § 164.504"}
+        - {text: "28 C.F.R. § 36.104"}
+        - {text: "There isn't one"}
+      explanation: The HHS Section 504 rule uses almost the same words as the ADA.
+    - prompt: Can a practice charge a disabled client extra to cover the cost of a required access measure?
+      options:
+        - {text: "No", correct: true}
+        - {text: "Yes, at cost"}
+        - {text: "Yes, if the client agrees"}
+        - {text: "Only for interpreters"}
+      explanation: Both the ADA and the HHS rule prohibit surcharges.
+    - prompt: In the sample policy, what comes before the late fee?
+      options:
+        - {text: "Options like switching to video, a shorter session, or rescheduling", correct: true}
+        - {text: "A request for a doctor's note"}
+        - {text: "A warning about discharge"}
+        - {text: "Nothing"}
+      explanation: Options first, fee last.
+    - prompt: Why offer the policy's options to every client?
+      options:
+        - {text: "No one has to disclose a disability to use them", correct: true}
+        - {text: "It's required by HIPAA"}
+        - {text: "It reduces your income"}
+        - {text: "It means you never have to make individual changes"}
+      explanation: Universal options reduce the need for disclosure. Individual requests can still come up.
+    - prompt: What should you record when you agree to a disability-related change?
+      options:
+        - {text: "What was asked, what you agreed to, and when", correct: true}
+        - {text: "The client's full diagnosis history"}
+        - {text: "Nothing"}
+        - {text: "Your opinion of whether the request was reasonable"}
+      explanation: Brief and factual.
+    - prompt: Who pays for telecommunications relay services?
+      options:
+        - {text: "There's no cost to the user", correct: true}
+        - {text: "The therapist"}
+        - {text: "The caller, per minute"}
+        - {text: "The client's insurance"}
+      explanation: The FCC says there's no cost to the TRS user.
+    - prompt: Why might morning-only appointments be a barrier?
+      options:
+        - {text: "Some clients with pain, fatigue, or medication schedules can't reliably function early", correct: true}
+        - {text: "Mornings are always busier"}
+        - {text: "Insurance doesn't cover morning sessions"}
+        - {text: "They aren't a barrier"}
+      explanation: Time of day is part of access.
+    - prompt: What's a disclosure-free basis for a sliding scale?
+      options:
+        - {text: "Income or ability to pay", correct: true}
+        - {text: "Proof of disability"}
+        - {text: "Diagnosis"}
+        - {text: "Number of sessions missed"}
+      explanation: Leave diagnosis out of fees.
+
+case_return:
+  intro: Aisha's invoice and discharge letter are in the drawer with her hospital bills.
+  questions:
+    - What would have needed to be in the policy for Aisha to keep her Thursday slot?
+    - What would you say to Aisha if you were her therapist and realized what had happened?
+    - How would you plan with her for the next pain crisis?
+
+takeaways:
+  - Attendance policies can fall hardest on clients whose bodies change without warning.
+  - The ADA and the HHS rule require reasonable modifications to policies, unless they'd fundamentally alter the service.
+  - You can't charge disabled clients extra for what the law requires.
+  - Write options into your cancellation policy, before the fee, and offer them to everyone.
+  - Offer more than one way to book, stay on the line for relay calls, and offer a range of times.
+  - Make fees clear, and base sliding scales on income without asking for a diagnosis.
+
+closing: |
+  A policy is a promise about how you'll treat people when things go wrong. Writing flexibility into it means clients with unpredictable bodies don't have to negotiate on their worst days. The next module leaves the paperwork behind and walks into the office itself.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - What was your cancellation policy designed to protect? Is it doing that?
+    - Have you ever discharged or charged a client for missed sessions that might have been related to a disability?
+    - What feelings come up when a client cancels at the last minute? Where do they come from?
+    - How many ways can a client book with you today?
+    - What access cost would worry you most, and how could you plan for it?
