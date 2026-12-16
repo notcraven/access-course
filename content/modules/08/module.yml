@@ -1,0 +1,246 @@
+number: 8
+part: 2
+title: Writing People Can Use
+subtitle: Plain language, structure, and less to wade through, so tired and stressed readers can find what they need.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+
+objectives:
+  - Define plain language and explain who it helps, using current data on adult literacy.
+  - Organize a web page so the most important information comes first.
+  - Replace or explain therapy jargon so clients understand what sessions involve.
+  - Explain what readability formulas measure and why they can't confirm understanding.
+  - Write fees, policies, and “what to expect” information that clients can follow.
+  - Rewrite the opening of your About page in plain language and test it with a reader.
+
+opening: |
+  Jordan, from Module 3, didn't go back to the therapist who told her to push through. A few weeks later she's looking again, on a bad day, lying down with her phone.
+
+  The first profile she opens says: "My therapeutic orientation is grounded in psychodynamic theory with an emphasis on attachment-informed practice. I integrate evidence-based modalities to provide individualized, client-centered treatment for a range of presenting concerns." It goes on for six more paragraphs. She scrolls to the bottom looking for a fee and finds "Please inquire."
+
+  She reads the first paragraph twice and still isn't sure what this therapist does. Her eyes hurt. She puts the phone face down.
+
+  The therapist who wrote that profile is warm, skilled, and good with chronic illness. Jordan will never find that out.
+
+lessons:
+  - slug: lesson-1
+    title: Plain language and who it helps
+    summary: What plain language is, adult literacy data, cognitive accessibility, and who reads a therapist's website.
+    check:
+      prompt: A colleague says plain language would make her site sound unprofessional. What's the best response?
+      options:
+        - text: Plain language means clear writing for your audience. It can still sound professional and warm.
+          feedback: Right. Federal guidance says writing for your audience doesn't mean dumbing down.
+          correct: true
+        - text: She's right, so she should keep the clinical language
+          feedback: Clinical language keeps out the readers who most need clarity.
+        - text: Professional sites should be written at a first-grade level
+          feedback: Plain language means writing for your actual readers. Neither extreme helps.
+  - slug: lesson-2
+    title: Structure
+    summary: Putting the answer first, headings, short paragraphs, lists, active voice, and talking to your reader.
+    check:
+      prompt: Which sentence works best for a stressed reader?
+      options:
+        - text: “You'll pay at the end of each session.”
+          feedback: Active voice says who does what and when.
+          correct: true
+        - text: “Payment is expected at the time of service.”
+          feedback: It's passive, so the reader has to work out who pays and when.
+        - text: “Remittance of fees shall occur contemporaneously with services rendered.”
+          feedback: That reads like a contract. Most readers will skim right past it.
+  - slug: lesson-3
+    title: Jargon and readability
+    summary: Therapy jargon, what readability scores measure, and testing with a real reader.
+    check:
+      prompt: A readability tool says your services page is at an eighth-grade level. What can you conclude?
+      options:
+        - text: The sentences and words are fairly short, and you still need a person to confirm it's understood
+          feedback: Right. Formulas count sentence and word length. They can't measure understanding.
+          correct: true
+        - text: Every reader will understand it
+          feedback: Short words can still be confusing. “Portal” and “intake” are both short.
+        - text: The page meets WCAG AA
+          feedback: The reading level criterion is AAA, and a score alone doesn't confirm it.
+  - slug: lesson-4
+    title: Fees, policies, and what to expect
+    summary: Fee tables, plain policies, and answering the questions clients are afraid to ask.
+    check:
+      prompt: Your site says “Please inquire” about fees. What's the main problem?
+      options:
+        - text: Clients have to contact you before they know whether they can afford you, and some won't
+          feedback: Right. A simple fee table answers the question before it becomes a barrier.
+          correct: true
+        - text: It's too short
+          feedback: Length isn't the issue. The reader still doesn't know the fee.
+        - text: There's no problem, since it invites contact
+          feedback: For clients who find calls or emails hard, it's a closed door.
+  - slug: lesson-5
+    title: Rewriting your About page
+    summary: A before-and-after About page, blog posts and documents, and this module's homework.
+    check:
+      prompt: What should usually come first on a therapist's About page?
+      options:
+        - text: Who you help and how sessions work
+          feedback: Right. Credentials and theory can follow.
+          correct: true
+        - text: Your theoretical orientation
+          feedback: It matters to some clients. Most first want to know whether you work with people like them.
+        - text: A list of every training you've completed
+          feedback: Useful later on the page. It's rarely what a client looks for first.
+
+practice:
+  intro: Each scenario shows a writing decision and three possible responses. Choose one to see how it holds up.
+  scenarios:
+    - title: The six-paragraph profile
+      setup: You're the therapist in the opening case. A colleague tells you your profile is hard to read.
+      options:
+        - text: Rewrite the first paragraph to say who you help and how, add headings, and put your fees on the page
+          feedback: Jordan would know in ten seconds that you work with chronic illness, and what it costs.
+          best: true
+        - text: Add a summary at the very bottom
+          feedback: Readers who give up early won't reach it. Put the summary first.
+        - text: Leave it, since clients who are a good fit will read it all
+          feedback: Clients on a hard day may not be able to, and they may be the best fit of all.
+    - title: The EMDR question
+      setup: Your services page says “EMDR.” A client asks in a consultation what that means.
+      options:
+        - text: Keep the term for people searching for it, and add a sentence explaining what EMDR sessions involve
+          feedback: You keep the search term and help everyone else understand it.
+          best: true
+        - text: Remove the term entirely
+          feedback: Some clients search for EMDR by name. Explaining it serves both groups.
+        - text: Link to the Wikipedia article
+          feedback: That sends clients away from your site to read more jargon. A sentence of your own is better.
+    - title: The cancellation policy
+      setup: Your cancellation policy is a paragraph from a template. It says clients who “fail to provide adequate notice” will be “responsible for the full fee.”
+      options:
+        - text: Rewrite it to say what happens, when, and what the client can do, including options like switching to video
+          feedback: Clients can follow it, and those with fluctuating conditions can see you've thought about them.
+          best: true
+        - text: Bold the important parts
+          feedback: Bold helps people find it. The wording is still hard to follow.
+        - text: Remove the policy from the website
+          feedback: Then clients find out about it the hard way.
+    - title: The readability score
+      setup: Your writing app says your homepage is at a fifth-grade level. You're pleased, and you're about to move on.
+      options:
+        - text: Ask a friend outside the field to read it and tell you what you do and how to start
+          feedback: A score measures word and sentence length. A real reader tells you whether it works.
+          best: true
+        - text: Move on, since the score is good
+          feedback: Short words can still confuse. “Portal intake link” scores well and loses people.
+        - text: Make it even shorter to get a lower score
+          feedback: Chasing the number can strip out information people need.
+    - title: The welcome letter PDF
+      setup: Your welcome letter for new clients is a two-page PDF that you email after booking.
+      options:
+        - text: Put the same information on a web page, in plain language with headings, and link to it in the email
+          feedback: Everyone can read it on any device, and you can update it in one place.
+          best: true
+        - text: Make the PDF font bigger
+          feedback: That helps some readers. A web page helps more, and works with screen readers and phones.
+        - text: Stop sending it
+          feedback: The information helps clients know what to expect. Change the format.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: In the 2023 Survey of Adult Skills, what share of U.S. adults ages 16 to 65 scored at Level 1 or below in literacy?
+      options:
+        - {text: About 28%, correct: true}
+        - {text: About 5%}
+        - {text: About 50%}
+        - {text: About 75%}
+      explanation: It was 28%, up from 19% in 2017.
+    - prompt: What does federal plain language guidance say about “dumbing down”?
+      options:
+        - {text: Writing for your audience doesn't mean dumbing down your content, correct: true}
+        - {text: Plain language requires a third-grade reading level}
+        - {text: Plain language is only for children}
+        - {text: It doesn't address it}
+      explanation: Plain language is about your reader. It can still be precise and professional.
+    - prompt: Which is a design pattern in the W3C guidance for cognitive and learning disabilities?
+      options:
+        - {text: Separate Each Instruction, correct: true}
+        - {text: Use Technical Terms}
+        - {text: Combine Steps to Save Space}
+        - {text: Hide Summaries}
+      explanation: Other patterns include Use Clear Words and Keep Text Succinct.
+    - prompt: Where should the main point of a section go?
+      options:
+        - {text: At the start, correct: true}
+        - {text: At the end}
+        - {text: In a footnote}
+        - {text: In a separate PDF}
+      explanation: Readers scan. Put the answer where they look first.
+    - prompt: Which sentence uses active voice?
+      options:
+        - {text: “I'll send you a reminder the day before.”, correct: true}
+        - {text: “A reminder will be sent the day before.”}
+        - {text: “Reminders are sent prior to appointments.”}
+        - {text: “Appointment reminders are provided.”}
+      explanation: Active voice says who does what.
+    - prompt: What do most readability formulas count?
+      options:
+        - {text: Words per sentence and letters or syllables per word, correct: true}
+        - {text: How many people understood the text}
+        - {text: The number of headings}
+        - {text: The number of links}
+      explanation: That's why they can't confirm understanding.
+    - prompt: At what WCAG level is the reading level criterion?
+      options:
+        - {text: AAA, correct: true}
+        - {text: A}
+        - {text: AA}
+        - {text: It isn't in WCAG}
+      explanation: It isn't required at AA, and it's a useful goal.
+    - prompt: What's the best way to present session fees?
+      options:
+        - {text: A simple table in real text, correct: true}
+        - {text: An image of a price list}
+        - {text: “Please inquire”}
+        - {text: A downloadable PDF}
+      explanation: A table in real text works with screen readers and on phones.
+    - prompt: Why can a “What to expect” page be an accessibility tool?
+      options:
+        - {text: "Uncertainty itself is a barrier for many clients, especially anxious and autistic ones", correct: true}
+        - {text: It's required by law}
+        - {text: It replaces intake forms}
+        - {text: It improves contrast}
+      explanation: Every question you answer on the page is one a client doesn't have to ask out loud.
+    - prompt: What's the best test of whether your About page is clear?
+      options:
+        - {text: Ask someone outside the field to read it and explain what you do, correct: true}
+        - {text: Run a readability formula}
+        - {text: Count the words}
+        - {text: Ask another therapist}
+      explanation: Where a real reader hesitates is where to revise.
+
+case_return:
+  intro: Return to Jordan, lying down with her phone.
+  questions:
+    - What would Jordan need to see in the first ten seconds to keep reading?
+    - Rewrite the first two sentences of the profile she read.
+    - What would “Please inquire” become in your version, and why?
+
+takeaways:
+  - Plain language is clear writing your reader can use the first time. It isn't dumbing down.
+  - More than a quarter of U.S. adults read at Level 1 or below, and many clients read your site on hard days.
+  - Put the answer first, use real headings, keep paragraphs short, and use lists and tables.
+  - Explain or replace jargon. Say what sessions involve.
+  - Readability scores measure length. Only a person can tell you whether they understood.
+  - Put fees, policies, and what to expect on the page in plain words.
+
+closing: |
+  This ends Part 2, Your Website. You've learned the guidelines behind accessible sites, the barriers clients hit first, how to describe images and choose them, where the settings live on your platform, and how to write so people can use what you've written. Part 3 follows the client past the website, into forms, scheduling, and the office itself.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - Which page on your site would be hardest to read on a bad day? What makes it hard?
+    - Which clinical terms do you use without thinking? Which ones would a client need explained?
+    - What questions do new clients ask you that your website could answer?
+    - How did it feel to rewrite your About page in plainer words? What did you want to keep?
+    - Who could read your site for you and tell you honestly what they understood?
