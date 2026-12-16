@@ -29,7 +29,7 @@ Here's a cancellation policy that builds flexibility in. You'll want to adjust i
     - When you make a disability-related change for someone, write it down.
     - Keep records factual and brief.
 
-Offer the policy's options to everyone, not only to clients you know are disabled. That avoids requiring disclosure, and it keeps your decisions consistent.
+Offer the policy's options to every client, including the ones you don't know are disabled. That avoids requiring disclosure, and it keeps your decisions consistent.
 
 When a client asks for something beyond the written policy because of a disability, note what they asked for, what you agreed to, and when. Keep it brief and factual. **A record helps you follow through and shows you took the request seriously.**
 
