@@ -12,7 +12,7 @@ parts:
     modules:
       - {number: 1, title: Who Gets In, subtitle: "Your practice starts before the first session", live: true}
       - {number: 2, title: What the Law Asks of a Private Practice, subtitle: "The ADA, Section 504, and Section 1557 in plain language", live: true}
-      - {number: 3, title: "Language, Bias, and the Lens You Bring", subtitle: "How we talk about disability, and what it tells clients"}
+      - {number: 3, title: "Language, Bias, and the Lens You Bring", subtitle: "How we talk about disability, and what it tells clients", live: true}
   - number: 2
     title: Your Website
     blurb: The front door most clients reach first, in plain language and without code.
