@@ -1,0 +1,245 @@
+number: 17
+part: 5
+title: Talking About Accommodations
+subtitle: Asking well, and answering well.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Explain why access conversations feel risky for clients and for therapists.
+  - Respond to an access request by meeting the need before exploring its meaning.
+  - Ask every client about access needs at several points in treatment, with concrete examples.
+  - Use a five-step sequence to answer a request and follow through.
+  - Respond honestly when a request isn't possible yet, or isn't possible at all, and offer alternatives.
+  - Repair an access mistake using the same skills you use for any rupture.
+
+opening: |
+  Kai is 29 and autistic, and has been seeing Mark for three sessions. At the end of the third, Kai says, quickly and without looking up, “Could we keep the overhead light off next time? And sometimes it would be easier if I could type instead of talk. On my phone, in a chat.”
+
+  Mark hesitates. He's never had a client type in session. He wonders whether it would make the work less real, whether it's avoidance, and whether he should ask what it means.
+
+  He says, “Let's talk about that next week.” Kai nods. The next week, Kai cancels.
+
+lessons:
+  - slug: lesson-1
+    title: Why it feels hard
+    summary: What asking risks for clients, what it stirs up for therapists, and why meeting the need comes before exploring it.
+    check:
+      prompt: What would have helped most in Mark's first response to Kai?
+      options:
+        - text: “Sure. Let's try both next week, and you tell me how it goes.”
+          feedback: Right. Saying yes right away tells Kai the request was safe to make.
+          correct: true
+        - text: “What do you think it means that you'd rather type?”
+          feedback: That can feel like a test Kai has to pass before getting what helps.
+        - text: “Let's talk about that next week.”
+          feedback: Delay with no answer can sound like no.
+  - slug: lesson-2
+    title: Asking about access
+    summary: When to ask every client about access needs, and wording that makes it easy to answer.
+    check:
+      prompt: Why include examples when you ask about access needs?
+      options:
+        - text: Many clients don't know what they're allowed to ask for
+          feedback: Right. Examples show what's possible and signal that requests are normal.
+          correct: true
+        - text: So clients pick from a fixed list
+          feedback: Examples open the door. The client can ask for anything.
+        - text: To screen for diagnoses
+          feedback: Ask what would help. Diagnoses aren't the point.
+  - slug: lesson-3
+    title: When a client asks
+    summary: A five-step sequence for answering requests, writing arrangements down, and the law in the background.
+    check:
+      prompt: Which step in the sequence builds the most trust?
+      options:
+        - text: Following through next session without being reminded
+          feedback: Right. A client who has to ask twice learns that asking doesn't work.
+          correct: true
+        - text: Asking for documentation
+          feedback: That isn't one of the steps, and it's rarely needed for small requests.
+        - text: Explaining your policies
+          feedback: Policies can bend. Following through is what clients remember.
+  - slug: lesson-4
+    title: When you can't say yes
+    summary: Honest refusals with alternatives, requests that take time, and referrals that help.
+    check:
+      prompt: A client asks for evening sessions, and you don't work evenings. What's the best response?
+      options:
+        - text: Say you can't do evenings, explain briefly, and offer another option, like a late-afternoon video session
+          feedback: Right. A “no” followed by an alternative keeps the relationship.
+          correct: true
+        - text: Say no and move on
+          feedback: A “no” followed by silence often ends the relationship.
+        - text: Say yes and cancel later if it doesn't work
+          feedback: A promise you can't keep is worse than an honest no.
+  - slug: lesson-5
+    title: Getting it wrong
+    summary: Repairing access mistakes, hearing feedback from clients, and this module's homework.
+    check:
+      prompt: You forgot a client's lighting arrangement last week. What's the best repair?
+      options:
+        - text: Name it briefly, apologize, and say what you've changed so it won't happen again
+          feedback: Right. The apology is for the client, and the change shows you mean it.
+          correct: true
+        - text: Explain at length how busy the week was
+          feedback: A long explanation shifts the focus to you.
+        - text: Say nothing and get it right this time
+          feedback: The client noticed. Naming it shows you did too.
+
+practice:
+  intro: Each scenario shows a moment in a session and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: The lights
+      setup: A new client asks, partway through the first session, whether you could turn off the overhead light.
+      options:
+        - text: Turn it off now and ask whether that's better.
+          feedback: It takes two seconds and tells the client you believe them.
+          best: true
+        - text: Ask what it is about the light that bothers them.
+          feedback: You can learn more later. Right now, the light is still on.
+        - text: Explain that you need the light to see their face.
+          feedback: That puts your preference first. If you need some light, offer a lamp.
+    - title: The chat request
+      setup: A client asks whether they can type some of their answers in a chat during video sessions.
+      options:
+        - text: Agree, set it up, and check in after a session or two about how it's working.
+          feedback: You meet the need and build in a check-in.
+          best: true
+        - text: Say therapy needs to happen out loud.
+          feedback: Typed communication is still communication, and for some clients it's the clearest.
+        - text: Agree, but only for the last ten minutes.
+          feedback: That limit isn't based on what the client needs.
+    - title: The interpreter delay
+      setup: A Deaf client asks for an ASL interpreter. The agency can't send one until next week.
+      options:
+        - text: Tell the client the date, and offer to meet by video with captions this week or reschedule.
+          feedback: You say what's happening, by when, and offer something in the meantime.
+          best: true
+        - text: Suggest writing notes back and forth for now and leave it there.
+          feedback: Notes may work for a short exchange. Ask the client, and keep the interpreter booked.
+        - text: Ask whether a family member could interpret.
+          feedback: The ADA limits using companions as interpreters, and it compromises confidentiality.
+    - title: The mistake
+      setup: You realize you've been addressing a client's interpreter instead of the client for the last few sessions.
+      options:
+        - text: Name it, apologize briefly, and look at the client when you speak.
+          feedback: That's a clean repair.
+          best: true
+        - text: Say nothing and quietly change.
+          feedback: Changing helps. Naming it shows the client you noticed.
+        - text: Explain that you were taught to do it that way.
+          feedback: The client doesn't need your history. A short apology does more.
+    - title: The referral
+      setup: A client needs an office with an elevator, and your office is on the second floor of a walk-up.
+      options:
+        - text: Offer telehealth if they want it, and if they'd prefer in-person, call a colleague with an accessible office and help with the transition.
+          feedback: You offer what you can and help with the handoff.
+          best: true
+        - text: Give them a list of other therapists.
+          feedback: A list leaves all the work to the client.
+        - text: Suggest they try the stairs.
+          feedback: That ignores what they told you.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: When a client makes an access request, what should usually come first?
+      options:
+        - {text: "Meeting the need", correct: true}
+        - {text: "Exploring what the request means"}
+        - {text: "Asking for documentation"}
+        - {text: "Checking your policies"}
+      explanation: If there's meaning worth exploring, it'll still be there next week.
+    - prompt: How often should you ask clients about access needs?
+      options:
+        - {text: "At several points, including intake, early sessions, and when something changes", correct: true}
+        - {text: "Once, on the intake form"}
+        - {text: "Only when a client brings it up"}
+        - {text: "Only for clients with a known disability"}
+      explanation: Needs change, and trust builds over time.
+    - prompt: What makes an access check-in easier to answer?
+      options:
+        - {text: "Concrete examples of things people ask for", correct: true}
+        - {text: "Asking about diagnoses first"}
+        - {text: "Asking only once"}
+        - {text: "A formal written request form"}
+      explanation: Examples show what's possible.
+    - prompt: In the five-step sequence, what comes right after thanking the client?
+      options:
+        - {text: "Clarifying what would help, and when", correct: true}
+        - {text: "Checking in"}
+        - {text: "Following through"}
+        - {text: "Writing a policy"}
+      explanation: Thank, clarify, decide, follow through, check in.
+    - prompt: What should a note about access arrangements look like?
+      options:
+        - {text: "Short and practical, where you'll see it before each session", correct: true}
+        - {text: "A full description of the client's diagnosis"}
+        - {text: "Kept only in your memory"}
+        - {text: "Shared with the front desk in detail"}
+      explanation: The goal is that the client never has to re-explain.
+    - prompt: For practices that receive HHS funding, whose choice of communication aid gets primary consideration?
+      options:
+        - {text: "The client's", correct: true}
+        - {text: "The therapist's"}
+        - {text: "The insurer's"}
+        - {text: "The interpreter agency's"}
+      explanation: See 45 C.F.R. § 84.77(b)(2).
+    - prompt: You're inclined to refuse an interpreter request. What should you do first?
+      options:
+        - {text: "Talk with an attorney", correct: true}
+        - {text: "Refuse and offer written notes"}
+        - {text: "Ask the client to bring a friend"}
+        - {text: "Wait to see if they ask again"}
+      explanation: The legal limits on refusing are narrower than many people assume.
+    - prompt: A request will take time to arrange. What should you tell the client?
+      options:
+        - {text: "What you'll do, by when, and what you can offer in the meantime", correct: true}
+        - {text: "That you'll see what you can do"}
+        - {text: "Nothing until it's ready"}
+        - {text: "That they should find another provider"}
+      explanation: Then do it by when you said.
+    - prompt: Before you refer a client elsewhere because of an access need, what should you ask yourself?
+      options:
+        - {text: "Whether the barrier is the request or my own discomfort", correct: true}
+        - {text: "Whether the client will complain"}
+        - {text: "Whether the referral pays"}
+        - {text: "Whether the other therapist is busy"}
+      explanation: Sometimes a referral is right. Sometimes it's avoidance.
+    - prompt: What belongs in a repair after an access mistake?
+      options:
+        - {text: "Naming it, a brief apology, and the change you made", correct: true}
+        - {text: "A long explanation of why it happened"}
+        - {text: "Asking the client to reassure you"}
+        - {text: "Saying nothing"}
+      explanation: The apology is for the client.
+
+case_return:
+  intro: Kai asked for the light off and the option to type, and then canceled the next session.
+  questions:
+    - What might Kai have heard in “Let's talk about that next week”?
+    - What could Mark say if Kai comes back, or if he reaches out?
+    - What would have made it easier for Kai to ask sooner?
+
+takeaways:
+  - Access conversations can feel risky to both people. Saying so out loud helps.
+  - Meet the need first. You can explore meaning later.
+  - Ask every client about access at several points, with concrete examples.
+  - Thank, clarify, decide, follow through, and check in. Write arrangements where you'll see them.
+  - When you can't say yes, be honest and offer another way. When it takes time, say by when.
+  - You'll get some of it wrong. Repair it the way you'd repair any rupture.
+
+closing: |
+  Most of what makes a practice accessible happens before anyone asks. The rest happens in conversations like these, one request at a time. The next module turns to the people who'll try to sell you accessibility: vendors, overlay products, and auditors.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - When has a request from a client made you uncomfortable? What was underneath that?
+    - Have you ever had to ask for something you needed? How did the answer feel?
+    - Which of your policies would you find hardest to bend, and why?
+    - What would your access check-in sound like in your own words?
+    - How do you usually repair a rupture? What would change for an access mistake?
