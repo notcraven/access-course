@@ -19,7 +19,7 @@ Here's a typical opening, and a rewrite.
 
     **How sessions work:** 50 minutes, in person or by video. We can adjust the pace, take breaks, or follow up in writing.
 
-The rewrite keeps the substance. It drops the jargon, puts the client first, and adds an access line that costs nothing. **The words "including disabled and chronically ill clients" tell someone like Jordan, from Module 3, that she doesn't have to wonder.**
+The rewrite keeps the substance. It drops the jargon, puts the client first, and adds an access line that costs nothing. Jordan met a profile like the first one in Module 3. **The words "including disabled and chronically ill clients" tell someone like her that she doesn't have to wonder.**
 
 ### Blog Posts and Documents
 
