@@ -44,4 +44,4 @@ parts:
       - {number: 16, title: "When the Therapist Is Disabled", subtitle: "Accommodating clinicians in a group practice", live: true}
       - {number: 17, title: Talking About Accommodations, subtitle: "Asking well, and answering well", live: true}
       - {number: 18, title: "Vendors, Overlays, and Audits", subtitle: "What to buy, what to skip, and what to ask", live: true}
-      - {number: 19, title: Your Access Plan, subtitle: "An accessibility statement you can stand behind"}
+      - {number: 19, title: Your Access Plan, subtitle: "An accessibility statement you can stand behind", live: true}

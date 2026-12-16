@@ -46,7 +46,7 @@
 <section class="band curriculum" id="curriculum" aria-labelledby="curr-h">
   <div class="wrap">
     <h2 id="curr-h">Curriculum</h2>
-    <p class="muted">Start with Part 1. Later parts assume the foundation it builds. Modules marked “In development” are being built now.</p>
+    <p class="muted">Start with Part 1. Later parts assume the foundation it builds.{% if parts | map(attribute="modules") | sum(start=[]) | rejectattr("live") | list %} Modules marked “In development” are being built now.{% endif %}</p>
     {% for part in parts %}
     <div class="part part-{{ part.number }}">
       <div class="part-head">

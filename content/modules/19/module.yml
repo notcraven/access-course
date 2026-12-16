@@ -1,0 +1,245 @@
+number: 19
+part: 5
+title: Your Access Plan
+subtitle: An accessibility statement you can stand behind.
+time: About 50 to 75 minutes (15 to 20 reading, 35 to 55 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Explain the four parts of an access plan and what each does.
+  - Inventory every point where clients meet your practice, using this course's modules as a guide.
+  - Prioritize barriers, starting with those that keep people from reaching you.
+  - Check and record any legal dates that apply to your practice.
+  - Write an accessibility statement that follows W3C guidance and claims only what you've checked.
+  - Set up a way to receive barrier reports and a schedule for reviewing your plan.
+
+opening: |
+  Grace runs a three-person group practice. Last spring she found an accessibility statement template online and pasted it into her footer. It says her website “fully conforms to WCAG 2.1 Level AA” and gives an email address.
+
+  Nobody has ever tested the site. The email address goes to an inbox she checks about once a month.
+
+  This morning she finds a message there, five weeks old. A prospective client who uses a screen reader couldn't get through the online booking calendar. They wrote, “Your statement says your site is accessible. It isn't. I found another therapist.”
+
+lessons:
+  - slug: lesson-1
+    title: Why write it down
+    summary: The four parts of an access plan, and what a written plan does for you.
+    check:
+      prompt: Which of these is one of the four parts of an access plan?
+      options:
+        - text: A schedule for reviewing it
+          feedback: Right. The other three are an inventory, priorities, and a statement.
+          correct: true
+        - text: A certificate from a vendor
+          feedback: Module 18 covered why certificates tell you little.
+        - text: A full rebuild of your website
+          feedback: A rebuild might be on your list. The plan is how you decide.
+  - slug: lesson-2
+    title: Taking inventory
+    summary: Walking through every point where clients meet your practice, and asking others what you've missed.
+    check:
+      prompt: Why write down what you find before you start fixing?
+      options:
+        - text: So you can see the whole picture before deciding what comes first
+          feedback: Right. The first thing you notice may not be the most important.
+          correct: true
+        - text: Because fixing is someone else's job
+          feedback: You may fix many things yourself. The inventory comes first.
+        - text: So you have something to show an auditor
+          feedback: That's a side benefit. The main reason is seeing everything.
+  - slug: lesson-3
+    title: Deciding what comes first
+    summary: Sorting barriers, starting at the front door, and keeping track of legal dates.
+    check:
+      prompt: Which should usually come first in your plan?
+      options:
+        - text: A booking form that screen reader users can't complete
+          feedback: Right. Barriers at the front door keep people from reaching you at all.
+          correct: true
+        - text: Redesigning your logo
+          feedback: That's unlikely to be an access priority.
+        - text: Rewriting your blog archive
+          feedback: Worth doing eventually, after the front door works.
+  - slug: lesson-4
+    title: Your accessibility statement
+    summary: What W3C guidance says a statement includes, claiming only what you've checked, and a sample.
+    check:
+      prompt: What's wrong with Grace's statement?
+      options:
+        - text: It claims full conformance without any testing
+          feedback: Right. A conformance claim needs testing against every criterion at that level.
+          correct: true
+        - text: It names a WCAG version
+          feedback: Naming the version and level is good.
+        - text: It gives contact information
+          feedback: Contact information is part of the minimum. The problem is the inbox nobody checks.
+  - slug: lesson-5
+    title: Listening and reviewing
+    summary: Responding to barrier reports, reviewing the plan on a schedule, and the course's final homework.
+    check:
+      prompt: When should you change the “last reviewed” date on your statement?
+      options:
+        - text: Only when you've actually reviewed it
+          feedback: Right. An honest old date tells visitors something true.
+          correct: true
+        - text: Every January, automatically
+          feedback: A date that changes without a review is misleading.
+        - text: Never
+          feedback: Update it each time you review.
+
+practice:
+  intro: Each scenario shows a decision about an access plan or statement and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: Grace's statement
+      setup: Grace has just read the five-week-old message.
+      options:
+        - text: Reply to apologize and thank the person, remove the conformance claim, offer booking by phone or text, and start testing the calendar.
+          feedback: She repairs what she can and stops claiming what isn't true.
+          best: true
+        - text: Delete the statement.
+          feedback: That hides the problem and removes the way people reach her.
+        - text: Leave it up and plan to test the site someday.
+          feedback: The claim is still untrue, and the next client will hit the same barrier.
+    - title: Where to start
+      setup: Your inventory has 40 items. You have about two hours a month.
+      options:
+        - text: Start with the contact form, booking, and intake, then add one quick fix each month.
+          feedback: Front door first, with steady progress.
+          best: true
+        - text: Start with the item that sounds most interesting.
+          feedback: Interest helps you keep going, and the front door still comes first.
+        - text: Wait until you have time to do it all at once.
+          feedback: That time rarely comes.
+    - title: The legal date
+      setup: You read an article from 2025 listing a May 2026 deadline for HHS-funded practices.
+      options:
+        - text: Check the current rule and the Federal Register, note the date you checked, and ask an attorney how it applies.
+          feedback: The dates changed in 2026, and could change again.
+          best: true
+        - text: Use the date in the article.
+          feedback: That date is out of date.
+        - text: Ignore all dates since they keep changing.
+          feedback: The rule still applies. Check the current dates.
+    - title: The statement template
+      setup: A template says your site “meets all WCAG 2.2 AA requirements.” You've run one automated checker.
+      options:
+        - text: Rewrite it to say you aim for WCAG 2.2 AA, describe the testing you've done, and list known problems.
+          feedback: Claim only what you've checked.
+          best: true
+        - text: Keep it, since the checker found no errors.
+          feedback: Automated tools can't determine conformance.
+        - text: Leave the standard out entirely.
+          feedback: The W3C lists the standard as part of the minimum. Name it as a goal.
+    - title: The yearly review
+      setup: It's been a year since you wrote your plan. Nothing has been reported.
+      options:
+        - text: Go through the inventory, priorities, legal dates, vendors, and statement, and update the review date.
+          feedback: No reports doesn't always mean no barriers.
+          best: true
+        - text: Update the review date and move on.
+          feedback: The date should mean a review happened.
+        - text: Skip it this year.
+          feedback: A year is long enough for new tools and forms to bring new barriers.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Which list names the four parts of an access plan?
+      options:
+        - {text: "Inventory, priorities, statement, review schedule", correct: true}
+        - {text: "Audit, certificate, overlay, statement"}
+        - {text: "Budget, vendor, lawyer, badge"}
+        - {text: "Website, office, telehealth, forms"}
+      explanation: The last option lists parts of the inventory.
+    - prompt: What should you do while taking inventory?
+      options:
+        - {text: "Write down what you find before you start fixing", correct: true}
+        - {text: "Fix each problem as you find it"}
+        - {text: "Check only your website"}
+        - {text: "Wait for a client to complain"}
+      explanation: Seeing the whole picture helps you choose what comes first.
+    - prompt: When you ask a disabled person to test your site or office, what should you offer?
+      options:
+        - {text: "Payment, as you would any consultant", correct: true}
+        - {text: "A thank-you note only"}
+        - {text: "A free session"}
+        - {text: "Nothing, since it helps them too"}
+      explanation: Testing is real work.
+    - prompt: Which barriers should usually come first?
+      options:
+        - {text: "Those that keep people from reaching you, like contact and booking", correct: true}
+        - {text: "The cheapest ones"}
+        - {text: "The ones on your blog"}
+        - {text: "The ones staff mention most"}
+      explanation: If someone can't reach you, nothing else matters.
+    - prompt: For a solo practice that receives HHS funding, what's the current HHS Section 504 web compliance date?
+      options:
+        - {text: "May 10, 2028", correct: true}
+        - {text: "May 11, 2026"}
+        - {text: "May 10, 2027"}
+        - {text: "There isn't one"}
+      explanation: HHS extended the dates in 2026. Check the current rule before relying on any date.
+    - prompt: According to the W3C, what's the minimum content of an accessibility statement?
+      options:
+        - {text: "A commitment, the standard applied, and contact information", correct: true}
+        - {text: "A certificate and a badge"}
+        - {text: "A full audit report"}
+        - {text: "A legal disclaimer only"}
+      explanation: Known limitations and testing details are recommended additions.
+    - prompt: What does WCAG Level AA conformance mean for a page?
+      options:
+        - {text: "It meets every Level A and Level AA success criterion", correct: true}
+        - {text: "It meets most Level AA criteria"}
+        - {text: "It passed an automated checker"}
+        - {text: "It has an accessibility statement"}
+      explanation: Only claim conformance after testing against every criterion.
+    - prompt: How does the W3C suggest describing problems in a statement?
+      options:
+        - {text: "In plain language, like “videos do not have captions”", correct: true}
+        - {text: "By WCAG success criterion number only"}
+        - {text: "Not at all"}
+        - {text: "In a separate technical appendix only"}
+      explanation: Visitors shouldn't need to look up WCAG.
+    - prompt: Someone reports a barrier. What should you do first?
+      options:
+        - {text: "Thank them and offer another way to get what they need right away", correct: true}
+        - {text: "Ask them to prove it"}
+        - {text: "Wait until the next review"}
+        - {text: "Remove your statement"}
+      explanation: Then fix what you can, tell them, and log it.
+    - prompt: How often should you review the whole access plan?
+      options:
+        - {text: "At least once a year, with website checks more often", correct: true}
+        - {text: "Once, when you write it"}
+        - {text: "Only when the law changes"}
+        - {text: "Every ten years"}
+      explanation: Check the website every three to six months and after changes.
+
+case_return:
+  intro: Grace's statement claimed full conformance, and a client who uses a screen reader couldn't book.
+  questions:
+    - What would an honest version of Grace's statement say today?
+    - What could she offer while the booking calendar is being fixed?
+    - How would a plan have changed what happened?
+
+takeaways:
+  - An access plan has four parts, an inventory, priorities, a statement, and a review schedule, and it can be short.
+  - Take inventory of every point where clients meet your practice, and ask others what you've missed.
+  - Fix the front door first, and give every item a name and a date.
+  - Check any legal dates that apply to you, and write down when you checked.
+  - Write a statement that names your goal, what you've tested, what isn't working, and how to reach you. Claim only what you've checked.
+  - Respond to every barrier report, and review the whole plan at least once a year.
+
+closing: |
+  This is the last module. You started with what disability is and why access is an ethical question, and you've worked through every part of a practice: the website, the forms, the office, the session, the staff, and the conversations. None of it has to be finished this month. Start with the front door, write down what you did, and keep going. Thank you for doing this work.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - What surprised you most in your inventory?
+    - Which barrier in your practice do you most want gone, and why?
+    - What would make it hard for you to keep a review schedule, and what would help?
+    - Who in your life could help you see what you can't?
+    - How has this course changed the way you think about your practice?
