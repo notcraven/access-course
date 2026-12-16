@@ -48,7 +48,8 @@ SAY_AS_WORD = {
     "DEAR": "dear", "MAN": "man", "MAP": "Map", "GIVE": "give", "FAST": "fast", "TIPP": "tip", "JAMA": "Jama", "SAGE": "Sage", "SAIGE": "Sage", "GLAAD": "Glad", "XIV": "fourteen", "II": "two", "ZIP": "zip",
     "PFLAG": "P-flag", "SAMHSA": "Samsa", "WPATH": "W-path",
     "WCAG": "W-cag", "AA": "double A", "AAA": "triple A", "WAVE": "wave", "COVID": "Covid", "POUR": "pour",
-    "VPAT": "V-pat", "PIAAC": "pee-ack", "HIPAA": "hippa", "POTS": "pots",
+    "VPAT": "V-pat", "PIAAC": "pee-ack", "HIPAA": "hippa", "POTS": "pots", "CART": "cart", "PAC": "pack", "COGA": "co-ga",
+    "JAWS": "jaws", "ASHA": "asha", "OK": "okay", "III": "three", "MM": "month", "DD": "day", "YYYY": "year",
 }
 
 
