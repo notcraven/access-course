@@ -34,7 +34,7 @@ parts:
     blurb: Adapting the hour itself to how a client communicates, thinks, and feels that day.
     modules:
       - {number: 12, title: Communication Access, subtitle: "Interpreters, captions, and AAC", live: true}
-      - {number: 13, title: Accessible Telehealth, subtitle: "What video opens up, and who it leaves out"}
+      - {number: 13, title: Accessible Telehealth, subtitle: "What video opens up, and who it leaves out", live: true}
       - {number: 14, title: Cognitive Access, subtitle: "Pacing, memory, and homework"}
       - {number: 15, title: Fluctuating Capacity, subtitle: "Pain, fatigue, and chronic illness"}
   - number: 5

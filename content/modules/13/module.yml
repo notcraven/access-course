@@ -1,0 +1,245 @@
+number: 13
+part: 4
+title: Accessible Telehealth
+subtitle: What video opens up for disabled clients, and the barriers it brings with it.
+time: About 40 to 60 minutes (15 to 20 reading, 25 to 40 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Describe the access benefits and new barriers that telehealth brings.
+  - Summarize what HHS and DOJ have said about disability law and telehealth.
+  - Evaluate a telehealth platform and its join process for accessibility.
+  - Set up interpreters and captions on video so clients can use them.
+  - Offer phone, camera-off, and text options, and plan for privacy.
+  - Test your own telehealth setup by keyboard and with a screen reader.
+
+opening: |
+  Theo is 52 and blind. He's used the JAWS screen reader for twenty years and is faster with it than most people are with a mouse. His therapist switched to telehealth last month and emailed him a link.
+
+  The link opens a page with a button JAWS reads as "button, graphic 47." He tabs around and finds nothing else useful. After a few minutes the page says the session link has expired. He calls the office and leaves a message.
+
+  His therapist calls back an hour later, apologetic and a little puzzled. "Just click the green button," she says. "It's right in the middle."
+
+lessons:
+  - slug: lesson-1
+    title: What video opens up
+    summary: The barriers telehealth removes, the ones it adds, and what HHS and DOJ have said about the law online.
+    check:
+      prompt: According to the 2022 HHS and DOJ guidance, what would a blanket policy refusing telehealth to patients with intellectual disabilities be?
+      options:
+        - text: A violation of disability law
+          feedback: Right. The guidance uses that example.
+          correct: true
+        - text: A reasonable safety precaution
+          feedback: The guidance says otherwise. Individual needs call for individual answers.
+        - text: Required by HIPAA
+          feedback: HIPAA has no such rule.
+  - slug: lesson-2
+    title: Platforms and joining
+    summary: What to look for in a platform, asking for accessibility reports, and making the join process short and clear.
+    check:
+      prompt: What went wrong for Theo?
+      options:
+        - text: The join button had no useful name for his screen reader, and the link timed out
+          feedback: Right. Both are platform and process barriers.
+          correct: true
+        - text: He didn't try hard enough
+          feedback: He's an expert screen reader user. The page didn't give him what he needed.
+        - text: Blind clients can't use telehealth
+          feedback: They can, when the platform works with screen readers.
+  - slug: lesson-3
+    title: Interpreters and captions on video
+    summary: Letting interpreters join, giving them a large view, testing ahead, and captions on calls.
+    check:
+      prompt: What should you do before an interpreted video session?
+      options:
+        - text: Run a short test call with the interpreter
+          feedback: Right. Check camera, lighting, connection, and a backup plan.
+          correct: true
+        - text: Ask the client to find an interpreter
+          feedback: Providers can't require clients to bring their own.
+        - text: Nothing, it'll work out
+          feedback: Video interpreting fails in predictable ways. Test it.
+  - slug: lesson-4
+    title: Phone, camera off, text, and privacy
+    summary: Phone sessions, camera-off options, secure chat, and privacy at home.
+    check:
+      prompt: A client with chronic migraine asks to do sessions by phone. What's the best response?
+      options:
+        - text: Agree, treat it as a full session, and check how your payer covers it
+          feedback: Right. Phone can be the most accessible option.
+          correct: true
+        - text: Insist on video so you can see her
+          feedback: Video may be the barrier.
+        - text: Refuse, since phone isn't real therapy
+          feedback: For some clients, phone is what makes therapy possible.
+  - slug: lesson-5
+    title: Your end of the call, and your homework
+    summary: Lighting, sound, describing shared screens, and testing your own setup.
+    check:
+      prompt: Why light your face from the front?
+      options:
+        - text: So clients who lipread or follow expressions can see you clearly
+          feedback: Right. Backlighting turns your face into a shadow.
+          correct: true
+        - text: It looks more professional
+          feedback: Maybe, and access is the main reason.
+        - text: It improves internet speed
+          feedback: Lighting doesn't affect the connection.
+
+practice:
+  intro: Each scenario shows a telehealth decision and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: Theo's callback
+      setup: You're Theo's therapist. He's just told you the button is unlabeled and the link expired.
+      options:
+        - text: Apologize, hold today's session by phone, and test the platform with a screen reader before your next video session.
+          feedback: You keep the session and fix the barrier.
+          best: true
+        - text: Tell him where the green button is.
+          feedback: He can't see it, and his screen reader can't name it.
+        - text: Suggest he ask someone sighted to help him join.
+          feedback: That puts the fix on him and brings another person into his therapy.
+    - title: The platform choice
+      setup: You're choosing between two telehealth platforms. One is cheaper. The other has a current accessibility report and built-in captions.
+      options:
+        - text: Ask the cheaper one for its accessibility report and test both before deciding.
+          feedback: You base the choice on evidence and test what clients will use.
+          best: true
+        - text: Choose the cheaper one.
+          feedback: You may end up paying for it in lost clients or workarounds.
+        - text: Choose whichever looks nicer.
+          feedback: Looks don't tell you whether it works with a screen reader.
+    - title: The interpreter square
+      setup: In an interpreted video session, the interpreter's video is a tiny tile in the corner.
+      options:
+        - text: Pause and pin, spotlight, or move the interpreter's video so the client can see it clearly.
+          feedback: The interpreter has to be readable for the session to work.
+          best: true
+        - text: Keep going, since the interpreter is there.
+          feedback: Being present isn't the same as being visible.
+        - text: Switch to typing in the chat.
+          feedback: That changes the language of the session. Fix the view.
+    - title: The camera
+      setup: A client with fibromyalgia keeps apologizing for looking tired on camera.
+      options:
+        - text: Tell her she's welcome to turn her camera off anytime, and ask how she'd like to check in when she does.
+          feedback: You remove a demand and keep a way to stay connected.
+          best: true
+        - text: Reassure her that she looks fine.
+          feedback: Kind, and it doesn't remove the effort of being on camera.
+        - text: Ask her to keep it on so you can read her body language.
+          feedback: That may be useful to you. It costs her.
+    - title: The shared house
+      setup: A client who lives in a group home keeps whispering during video sessions.
+      options:
+        - text: Ask whether she can be overheard, and work out options like headphones, chat, or a different time.
+          feedback: You treat privacy as an access need.
+          best: true
+        - text: Ask her to speak up.
+          feedback: She may be whispering for a reason.
+        - text: Ask the staff to give her privacy without asking her first.
+          feedback: Ask her what she wants before you involve anyone.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Which laws did HHS and DOJ say apply to telehealth?
+      options:
+        - {text: "The ADA, Section 504, and Section 1557, among others", correct: true}
+        - {text: "Only HIPAA"}
+        - {text: "None, since telehealth is new"}
+        - {text: "Only state law"}
+      explanation: The 2022 guidance lists those and other federal laws.
+    - prompt: What did the guidance say about a blind patient's telehealth platform?
+      options:
+        - {text: "It must work with a screen reader", correct: true}
+        - {text: "Blind patients should use the phone only"}
+        - {text: "A family member should help them join"}
+        - {text: "Nothing"}
+      explanation: It used screen reader compatibility as an example.
+    - prompt: Which can be a reasonable modification in telehealth, according to the guidance?
+      options:
+        - {text: "Extra time or letting a support person join", correct: true}
+        - {text: "Charging for an interpreter"}
+        - {text: "Refusing telehealth to certain groups"}
+        - {text: "Requiring video for everyone"}
+      explanation: The guidance lists extra time, longer appointments, and support persons.
+    - prompt: What does a VPAT or accessibility conformance report tell you?
+      options:
+        - {text: "What the vendor says about how its product meets accessibility standards", correct: true}
+        - {text: "That the product is legally compliant"}
+        - {text: "How much the product costs"}
+        - {text: "Nothing useful"}
+      explanation: It's a claim worth reading and testing.
+    - prompt: What's the most important line in join instructions?
+      options:
+        - {text: "What to do if something doesn't work", correct: true}
+        - {text: "Your credentials"}
+        - {text: "The platform's name"}
+        - {text: "Your cancellation policy"}
+      explanation: A backup plan keeps clients from giving up.
+    - prompt: Can a provider require a Deaf patient to bring their own interpreter to a video session?
+      options:
+        - {text: "No", correct: true}
+        - {text: "Yes"}
+        - {text: "Only for new patients"}
+        - {text: "Only if the platform is free"}
+      explanation: The guidance says providers can't require that.
+    - prompt: What does Zoom's sign language interpretation view let participants do?
+      options:
+        - {text: "Resize and move the interpreter's video on their own", correct: true}
+        - {text: "Turn off captions"}
+        - {text: "Record the interpreter"}
+        - {text: "Replace the interpreter with AI"}
+      explanation: It gives interpreters a separate panel.
+    - prompt: Who might benefit from phone sessions instead of video?
+      options:
+        - {text: "Some blind clients and clients with migraine or photosensitivity", correct: true}
+        - {text: "No one"}
+        - {text: "Only clients without internet"}
+        - {text: "Only new clients"}
+      explanation: Video isn't always the most accessible option.
+    - prompt: Before using platform chat for clinical content, what should you check?
+      options:
+        - {text: "That it's covered by your business associate agreement", correct: true}
+        - {text: "That it has emojis"}
+        - {text: "Nothing"}
+        - {text: "That the client has a printer"}
+      explanation: Clinical content needs HIPAA protections.
+    - prompt: What should you do when you share your screen?
+      options:
+        - {text: "Describe what's on it and send an accessible version afterward", correct: true}
+        - {text: "Share it silently"}
+        - {text: "Make it as colorful as possible"}
+        - {text: "Avoid it entirely"}
+      explanation: Describe it, then follow up.
+
+case_return:
+  intro: Theo's therapist told him to click the green button.
+  questions:
+    - What should the therapist have tested before sending Theo the link?
+    - What could Theo's join instructions have said?
+    - What would you ask Theo's platform vendor?
+
+takeaways:
+  - Telehealth removes some barriers and adds others. The same disability laws apply.
+  - Choose platforms that work by keyboard, with screen readers, and with captions. Ask for accessibility reports, and test.
+  - Keep the join process short, send plain instructions, and always include a backup.
+  - Let interpreters join, make them easy to see, and test before the first session.
+  - Phone, camera-off, and chat options can make therapy possible for some clients. Plan for privacy together.
+  - Light your face, use a good microphone, and describe what you share.
+
+closing: |
+  Telehealth can be one of the most accessible ways to offer therapy, when the platform and the process work. The next module turns from the technology to the mind, and to clients whose access needs are about memory, attention, and processing.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - How did you choose your telehealth platform? Did accessibility come up?
+    - What happened when you tried to join your own session by keyboard?
+    - How do you feel about camera-off sessions? Where does that feeling come from?
+    - Which clients might have trouble finding privacy for video sessions?
+    - What would you do if a session's technology failed halfway through a hard conversation?
