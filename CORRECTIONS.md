@@ -17,9 +17,11 @@ Checked December 16, 2026. "Where" says where the corrected version lives.
 | WordPress: Yoast SEO and Disable Comments listed as accessibility plugins | Removed; they're for search ranking and comment control | Website First Steps |
 | Funkify listed as a way to test a site | Removed; it simulates disabilities | Website First Steps |
 | PAC 2021 | Version dropped; described as a PDF accessibility checker until Module 9 is written | Website First Steps |
+| Alt text should be under 125 characters | WebAIM sets no character limit; a few words to a sentence or two is usually enough | Module 6, lesson 2 |
+| WCAG AA is the standard therapists are expected to meet under the ADA and Section 1557 (Module 2 video) | Same correction as above; noted again where WCAG is taught | Module 4, lesson 1 |
 
 ## Still to check when later modules are written
 
-- Inclusive stock photo links (Module 6), including the Gender Spectrum Collection address
+- Inclusive stock photo links: Module 6 uses only Disabled And Here and Nappy, checked December 16, 2026. The Gender Spectrum Collection, TONL, POC Stock, and Jopwell couldn't be confirmed current, so they were left out.
 - Jotform plan names and BAA terms, and Typeform's accessibility (Module 9)
 - "Auto captions are only about 60% accurate" from the Module 4 video: no source yet, so it isn't used (Module 13)

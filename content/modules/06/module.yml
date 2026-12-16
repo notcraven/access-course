@@ -1,0 +1,244 @@
+number: 6
+part: 2
+title: "Alt Text, Images, and Who Gets Pictured"
+subtitle: How to describe images for people who can't see them, and how to choose images that tell every client they belong.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+
+objectives:
+  - Explain what alt text does and why every meaningful image needs it.
+  - Sort images into informative, decorative, and functional, and write the right kind of alt text for each.
+  - Write concise alt text that describes what's pictured without adding meaning that isn't there.
+  - Recognize bias in image descriptions and describe identity consistently and respectfully.
+  - Evaluate a set of website images for representation, using common red flags.
+  - Make complex images, logos, icons, and pictures of text accessible.
+
+opening: |
+  Northside Counseling is a group practice with six therapists. Their "Meet the Team" page has a headshot of each one.
+
+  The practice manager added alt text last spring after a workshop. Five of the headshots say the therapist's name and "headshot." The sixth says "Dr. Monique Hall, a Black woman with natural hair, smiling." The homepage has a rotating banner of stock photos: a white woman looking out a window, a young couple on a couch, a man in a wheelchair in what looks like a hospital hallway, and a sunrise. Their alt text reads "woman," "couple," "disabled man," and "sunrise."
+
+  Dr. Hall noticed. She hasn't said anything yet. She's also the only therapist in the practice who gets referrals from disabled clients, and she isn't sure why.
+
+lessons:
+  - slug: lesson-1
+    title: What alt text is for
+    summary: What alt text does, who uses it, and informative, decorative, and functional images.
+    check:
+      prompt: A decorative swirl sits between two sections of your homepage. What should its alt text be?
+      options:
+        - text: Empty, so screen readers skip it
+          feedback: Right. If you'd put nothing in its place, it's decorative. Most site builders have a decorative setting.
+          correct: true
+        - text: “Decorative swirl”
+          feedback: That makes screen reader users listen to something that adds nothing.
+        - text: “Image”
+          feedback: Screen readers already announce images. This tells the listener nothing.
+  - slug: lesson-2
+    title: Writing alt text
+    summary: Length, purpose, describing what's pictured, and text inside images.
+    check:
+      prompt: Which alt text is best for a photo of a quiet beach at sunset on your anxiety page?
+      options:
+        - text: “Empty beach at sunset with gentle waves”
+          feedback: It describes what's pictured, including the calm feel a sighted person would notice.
+          correct: true
+        - text: “Image of a beach that will help you feel calm and relaxed”
+          feedback: “Image of” is redundant, and you can't know how it will make someone feel.
+        - text: “beach.jpg”
+          feedback: A file name tells the listener almost nothing.
+  - slug: lesson-3
+    title: Identity in descriptions
+    summary: Bias in alt text, when identity belongs, and therapist headshots.
+    check:
+      prompt: On one page, you've described one person as “a Latina woman reading” and another as “a man cooking.” The man is white. What's the issue?
+      options:
+        - text: Identity is named for one person and not the other, which treats white as the default
+          feedback: Right. Either describe identity for both, if it matters to the page, or for neither.
+          correct: true
+        - text: You shouldn't ever mention ethnicity in alt text
+          feedback: Sometimes it matters, as with therapist headshots. Consistency is the issue.
+        - text: There's no issue, since both descriptions are accurate
+          feedback: Both are accurate. Together, they show a pattern of who gets described.
+  - slug: lesson-4
+    title: Who gets pictured
+    summary: Images as a signal of belonging, red flags in stock photos, and where to find better ones.
+    check:
+      prompt: Your site's only photo of a disabled person shows a man in a hospital bed. What's the main concern?
+      options:
+        - text: It shows disability only as illness and care, and it's the only image of a disabled person
+          feedback: That's both over-medicalization and tokenism. Add images of disabled people in everyday life.
+          correct: true
+        - text: Hospital photos are too sad for a therapy site
+          feedback: Mood is part of it. The bigger concern is that it's the only way disability appears.
+        - text: You need the man's written consent
+          feedback: Licensing matters for any photo. It doesn't address what the image communicates.
+  - slug: lesson-5
+    title: Logos, icons, and complex images
+    summary: Logos, functional icons, infographics, charts, quote graphics, and social posts.
+    check:
+      prompt: Your logo links to your homepage. What's the best alt text?
+      options:
+        - text: Your practice name, such as “Calm Harbor Counseling”
+          feedback: Right. The name is usually enough, and adding “home page” isn't needed.
+          correct: true
+        - text: “Logo”
+          feedback: It doesn't say whose logo or where it goes.
+        - text: “Blue circle with a wave and the words Calm Harbor Counseling, link to home page”
+          feedback: The details aren't needed for a logo, and it's long to listen to on every page.
+
+practice:
+  intro: Each scenario shows an image decision and three possible responses. Choose one to see how it holds up.
+  scenarios:
+    - title: The team page
+      setup: You're the practice manager in the opening case. You realize that only Dr. Hall's alt text mentions anything about who she is.
+      options:
+        - text: Ask each therapist how they'd like to be described, and write all six the same way
+          feedback: You fix the pattern and let each person decide how they're introduced to clients who can't see their photo.
+          best: true
+        - text: Remove the description from Dr. Hall's alt text so it matches the others
+          feedback: It's consistent, and it removes information clients may be looking for. Adding to the others is better.
+        - text: Leave it, since Dr. Hall's description is accurate
+          feedback: It's accurate. The pattern tells readers who counts as the default.
+    - title: The banner photo
+      setup: The homepage banner includes a photo of a man in a wheelchair in a hospital hallway, with the alt text “disabled man.”
+      options:
+        - text: Replace it with an image of a disabled person in everyday life, and write alt text that describes what's happening
+          feedback: You fix both the image and the description. A disability-led collection is a good place to look.
+          best: true
+        - text: Change the alt text to “wheelchair-bound man”
+          feedback: That adds a phrase most wheelchair users dislike. The image itself is the bigger issue.
+        - text: Remove the image without replacing it
+          feedback: Now the site has no images of disabled people at all.
+    - title: The quote graphic
+      setup: You want to post a graphic with a quote about self-compassion on your blog and Instagram.
+      options:
+        - text: Post it with the full quote in the alt text, and put the quote in the post text too
+          feedback: Everyone gets the words, including people who use screen readers or enlarge text.
+          best: true
+        - text: Post it with alt text that says “Inspirational quote”
+          feedback: A screen reader user learns there's a quote and nothing more.
+        - text: Skip alt text, since it's just social media
+          feedback: Social posts are part of how clients find you, and most platforms make alt text easy to add.
+    - title: The fee chart
+      setup: Your fees page is a single image of a table showing session types and prices.
+      options:
+        - text: Rebuild it as a real table on the page
+          feedback: Screen readers can read it, people can zoom it, and you can update it without a designer.
+          best: true
+        - text: Add alt text that says “Fee chart”
+          feedback: That tells people a chart exists. It doesn't tell them what anything costs.
+        - text: Add a note asking people to call for fees
+          feedback: That sends people to the phone, which isn't an option for some clients.
+    - title: Your own headshot
+      setup: You're writing alt text for your own headshot. You're a disabled therapist who uses a cane, and some of your clients come to you because of that.
+      options:
+        - text: Describe yourself the way you'd want clients to know you, including the cane if you choose
+          feedback: Your headshot alt text is a chance to share who you are with clients who can't see the photo. It's your choice.
+          best: true
+        - text: Leave out the cane, since disability doesn't belong in alt text
+          feedback: Identity belongs when it's relevant. Here, it may be why clients choose you.
+        - text: Write only your name and credentials
+          feedback: That's accurate and safe. Blind clients will miss what sighted clients see.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: In WebAIM's 2026 scan, about what share of home pages had images missing alt text?
+      options:
+        - {text: About half, correct: true}
+        - {text: About one in ten}
+        - {text: Almost all}
+        - {text: None}
+      explanation: Missing alt text was found on 53.1% of home pages, the second most common error.
+    - prompt: What does WebAIM suggest asking to decide whether an image is decorative?
+      options:
+        - {text: "“If I couldn't use this image, what would I put in its place?”", correct: true}
+        - {text: "“Is the image smaller than 100 pixels?”"}
+        - {text: "“Is the image in color?”"}
+        - {text: "“Did I take this photo myself?”"}
+      explanation: If the answer is “nothing,” the image is decorative.
+    - prompt: What should alt text for a functional image describe?
+      options:
+        - {text: What happens when someone uses it, correct: true}
+        - {text: The colors in the image}
+        - {text: The file name}
+        - {text: The size of the image}
+      explanation: A search icon should say “Search.”
+    - prompt: Why leave out “image of” at the start of alt text?
+      options:
+        - {text: Screen readers already announce that it's an image, correct: true}
+        - {text: It's against WCAG}
+        - {text: It makes the alt text too short}
+        - {text: Search engines penalize it}
+      explanation: Mention the image type only when it matters, such as a screenshot.
+    - prompt: What does WebAIM say about a character limit for alt text?
+      options:
+        - {text: It doesn't set one. A few words to a sentence or two is usually enough., correct: true}
+        - {text: It must be under 125 characters}
+        - {text: It must be at least 50 characters}
+        - {text: It must be exactly one sentence}
+      explanation: The 2025 version of this course gave a 125-character limit. That's common advice, and it isn't a rule.
+    - prompt: Which description adds meaning that isn't in the image?
+      options:
+        - {text: "“A peaceful forest path that will ease your anxiety”", correct: true}
+        - {text: "“A forest path in autumn light”"}
+        - {text: "“A narrow dirt path through tall pine trees”"}
+        - {text: "“A quiet, empty forest path”"}
+      explanation: You can't know how an image will make someone feel.
+    - prompt: When is it appropriate to include identity, such as race or disability, in alt text?
+      options:
+        - {text: "When it's relevant to why the image is there, and consistently across comparable images", correct: true}
+        - {text: Only when the person isn't white}
+        - {text: Never}
+        - {text: Only for disabled people}
+      explanation: Naming identity for some people and not others treats one group as the default.
+    - prompt: Which is a red flag in a set of website images?
+      options:
+        - {text: One image of a disabled person on one page and nowhere else, correct: true}
+        - {text: Photos of your real office}
+        - {text: Images of people of different ages}
+        - {text: Photos of people doing everyday things}
+      explanation: That's tokenism. Look at your images as a set.
+    - prompt: What does WCAG ask about pictures of text?
+      options:
+        - {text: "Use real text instead whenever possible, with an exception for logos", correct: true}
+        - {text: Pictures of text are always fine}
+        - {text: Pictures of text are banned}
+        - {text: Only use them in black and white}
+      explanation: Real text can be resized, reflowed, and read by screen readers.
+    - prompt: What's the best way to make an infographic accessible?
+      options:
+        - {text: A short alt text plus the full information nearby as real text, correct: true}
+        - {text: A very long alt text with every detail}
+        - {text: "No alt text, since it's too complex"}
+        - {text: A link to download the image}
+      explanation: If it's mostly words, consider turning it into real text on the page.
+
+case_return:
+  intro: Return to Northside Counseling's website.
+  questions:
+    - What patterns do you notice in how the practice described its therapists and its banner photos?
+    - Why might disabled clients be choosing Dr. Hall in particular?
+    - If you were the practice manager, what would you change first, and how would you involve the therapists?
+
+takeaways:
+  - Every meaningful image needs alt text. Decorative images need empty alt text so screen readers skip them.
+  - Functional images, like linked logos and icons, should say what they do.
+  - Describe what's pictured, concisely, without adding meaning that isn't there.
+  - Name identity when it's relevant, and do it consistently for everyone.
+  - Your images tell clients who belongs. Look at them as a set.
+  - Put words on the page as real text instead of inside images.
+
+closing: |
+  Images are where accessibility and representation meet. The same habit that leaves alt text off an image can leave whole groups of people out of the pictures. The next module gets practical: where these settings live in WordPress, Squarespace, and Wix, and how to make changes without hiring a developer.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - Look at every image on your website together. Who's there? Who's missing?
+    - How would you describe yourself in your headshot's alt text? What did you choose to include, and why?
+    - Have you ever described someone's identity only because they were different from you? What did you notice?
+    - Which images on your site are decorative? Which are doing real work?
+    - What image would you add to tell a client you hadn't pictured that they belong?
