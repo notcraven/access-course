@@ -1,0 +1,246 @@
+number: 5
+part: 2
+title: The Barriers Clients Hit First
+subtitle: The most common accessibility mistakes on therapy websites, why they happen, and how to fix them without code.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+
+objectives:
+  - Name the six most common accessibility errors found on home pages, and explain why most come from lack of training.
+  - Check text and background colors with a contrast tool and explain the WCAG AA contrast ratios.
+  - Rewrite vague link and button text, and label icon-only links, so their purpose is clear.
+  - Identify moving, flashing, and pop-up content that creates barriers, and choose a fix for each.
+  - Evaluate a contact form for labels, required-field marking, and alternative ways to get in touch.
+  - Break a dense web page into shorter, plainer sections.
+
+opening: |
+  It's a Tuesday evening, and Taylor from Module 1 is trying again. This time she has a list of three therapists from her insurance directory.
+
+  The first site opens with a video of ocean waves and a soft piano track she can't find a way to stop. She mutes her laptop and keeps going. The text is light gray. A pop-up asks her to join a newsletter, and she can't find the X with her keyboard. She gives up.
+
+  The second site is easier to read. Every link says "Learn more." When she lists the links with her screen reader, she hears "Learn more" eleven times. She finds the contact page by guessing. The form's boxes say "Name" and "Email" in pale gray, and the words disappear as soon as she starts typing.
+
+  The third site is plain. Dark text, short sections, a heading that says "How to reach me," and an email address she can copy. She sends a message and closes the laptop. Two of the three therapists will never know she was there.
+
+lessons:
+  - slug: lesson-1
+    title: Contrast and text size
+    summary: Why so many sites fail, the beige abomination, contrast ratios, and text size and weight.
+    check:
+      prompt: Your web designer picked a thin tan font on cream. It measures 4.6:1 in a contrast checker. What's the best next step?
+      options:
+        - text: Look at it on your phone outside. If it's hard to read, darken the text or use a heavier font.
+          feedback: It technically passes, and thin fonts can still be hard to read. The numbers are a floor.
+          correct: true
+        - text: Leave it, since it passes
+          feedback: It passes for regular text. A very thin font may still be hard for many readers.
+        - text: Switch to pure black on pure white
+          feedback: That fixes contrast, and some readers find it glaring. Dark gray on off-white is a gentler option.
+  - slug: lesson-2
+    title: Links, buttons, and headings
+    summary: Link text that makes sense on its own, icons without labels, and headings that work as a table of contents.
+    check:
+      prompt: Your homepage has three links that all say “Learn more.” What's the best fix?
+      options:
+        - text: Rewrite each one to say where it goes, such as “Learn about couples therapy”
+          feedback: Right. Each link now makes sense on its own, including in a screen reader's list of links.
+          correct: true
+        - text: Make them bold so they stand out
+          feedback: Bold helps them stand out visually. A screen reader still hears “Learn more” three times.
+        - text: Remove them and let people use the menu
+          feedback: The links help people. They just need to say where they go.
+  - slug: lesson-3
+    title: Motion, pop-ups, and chat boxes
+    summary: Autoplay, carousels, flashing, pop-ups, and floating widgets.
+    check:
+      prompt: Your homepage carousel changes slides every four seconds and has no pause button. What does WCAG ask for?
+      options:
+        - text: A way to pause, stop, or hide it, since it moves for more than five seconds in total
+          feedback: Right. Many people find it easier to turn autoplay off entirely.
+          correct: true
+        - text: Nothing, since each slide shows for less than five seconds
+          feedback: The rule looks at how long the motion continues overall. A carousel that keeps cycling needs a way to stop it.
+        - text: That the carousel be removed
+          feedback: WCAG doesn't ban carousels. It asks for a way to pause them.
+  - slug: lesson-4
+    title: Forms and contact paths
+    summary: Labels, placeholder text, required fields, and offering more than one way to reach you.
+    check:
+      prompt: Your contact form uses gray text inside each box, like “Your email,” and no other labels. What's the main problem?
+      options:
+        - text: The text disappears when someone types, so the field loses its label
+          feedback: Right. Use a visible label above each field.
+          correct: true
+        - text: The gray text is too long
+          feedback: Length isn't the issue. It's what happens to the text once someone starts typing.
+        - text: There's no problem, since the hint is visible before typing
+          feedback: It's visible until the field is used. Anyone who loses their place can't check the question without deleting their answer.
+  - slug: lesson-5
+    title: Too much to wade through
+    summary: Dense pages, cognitive load, plain language, and this module's homework.
+    check:
+      prompt: Which rewrite of “My therapeutic orientation is grounded in psychodynamic theory” works best for a homepage?
+      options:
+        - text: “I help clients explore how early relationships affect how they feel and connect with others today.”
+          feedback: It says what you do, in words a stressed reader can take in quickly.
+          correct: true
+        - text: “My orientation is psychodynamic.”
+          feedback: It's shorter, and it still asks the reader to know what “psychodynamic” means.
+        - text: “I use evidence-based, attachment-informed, psychodynamic interventions.”
+          feedback: More jargon, not less. Most readers won't know what this means for them.
+
+practice:
+  intro: Each scenario shows a website decision and three possible responses. Choose one to see how it holds up.
+  scenarios:
+    - title: The brand colors
+      setup: Your branding uses a soft sage green. Your designer has used it for all body text, at 3.2:1 contrast on white.
+      options:
+        - text: Keep sage for backgrounds, borders, and accents, and use a dark color for text
+          feedback: You keep your brand and fix the contrast. Brand colors rarely need to be text colors.
+          best: true
+        - text: Make the sage text bigger
+          feedback: At large sizes, 3:1 passes. Body text isn't large, so this only fixes headings.
+        - text: Keep it, since the brand matters
+          feedback: Your brand is meant to welcome people. Many of them can't read it.
+    - title: The social icons
+      setup: Your footer has three icons, for Instagram, Facebook, and LinkedIn, with no text. WAVE flags them as empty links.
+      options:
+        - text: Add a label to each, such as “Instagram,” in your site builder's link or alt text field
+          feedback: Right. Sighted users see the same icons, and screen reader users hear where each link goes.
+          best: true
+        - text: Delete the icons
+          feedback: That works, if you don't need them. Labeling them is usually a two-minute fix.
+        - text: Ignore it, since everyone knows those logos
+          feedback: Sighted users do. A screen reader announces “link, link, link.”
+    - title: The newsletter pop-up
+      setup: Your marketing coach says a newsletter pop-up on page load will double your sign-ups.
+      options:
+        - text: Put a sign-up box at the bottom of the page instead, or make sure the pop-up closes with Escape and has a clear close button
+          feedback: You can grow your list without trapping anyone. If you keep the pop-up, keyboard users need a way out.
+          best: true
+        - text: Add the pop-up as suggested
+          feedback: Some visitors, especially keyboard users, may not be able to close it. They'll leave instead.
+        - text: Make the pop-up appear after 30 seconds instead
+          feedback: Timing helps a little. The close button and keyboard access are what matter most.
+    - title: The phone-only practice
+      setup: A colleague's contact page lists only a phone number. “I like talking to people before they book,” she says.
+      options:
+        - text: Suggest adding an email address or form, and keeping the phone for anyone who prefers it
+          feedback: She can still talk to people. Deaf clients, and anyone for whom calls are hard, now have a way in.
+          best: true
+        - text: Agree that phone calls are more personal
+          feedback: They are, for some people. For others, a phone-only practice is closed.
+        - text: Suggest she drop the phone number to avoid the issue
+          feedback: Some clients prefer calling. More options help more people.
+    - title: The long About page
+      setup: Your About page is 1,400 words in eight paragraphs, with no headings.
+      options:
+        - text: Add headings like “Who I work with” and “What sessions are like,” break up long paragraphs, and move details to other pages
+          feedback: Readers can now skim to what they need, and screen reader users can jump between sections.
+          best: true
+        - text: Leave it, since people who care will read it all
+          feedback: Some will. Many tired and stressed readers will leave first.
+        - text: Cut it to one paragraph
+          feedback: Shorter can help, and you might lose things clients need. Structure often does more than cutting.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: In WebAIM's 2026 scan, what was the most common accessibility error on home pages?
+      options:
+        - {text: Low-contrast text, correct: true}
+        - {text: Missing alt text}
+        - {text: Empty buttons}
+        - {text: Missing page language}
+      explanation: Low-contrast text was found on 83.9% of the home pages scanned.
+    - prompt: What contrast ratio does WCAG AA require for large text?
+      options:
+        - {text: "At least 3:1", correct: true}
+        - {text: "At least 4.5:1"}
+        - {text: "At least 7:1"}
+        - {text: There's no requirement for large text}
+      explanation: Regular text needs 4.5:1, and large text needs 3:1.
+    - prompt: What does WCAG say about minimum font size?
+      options:
+        - {text: It doesn't set one. It asks that text can be enlarged to 200% without breaking the page., correct: true}
+        - {text: It requires at least 16 pixels}
+        - {text: It requires at least 12 points}
+        - {text: It requires at least 18 pixels for body text}
+      explanation: A body size of at least 16 pixels is a good rule of thumb, and 18 is better.
+    - prompt: Why is “Click here” a problem for screen reader users?
+      options:
+        - {text: "Screen readers can list all the links on a page, and “Click here” doesn't say where it goes", correct: true}
+        - {text: Screen readers can't read the word “click”}
+        - {text: It's too short to be a link}
+        - {text: It isn't a problem}
+      explanation: Each link should make sense on its own, or with the sentence around it.
+    - prompt: An icon link with no text is announced by a screen reader as what?
+      options:
+        - {text: "Just “link,” with no information about where it goes", correct: true}
+        - {text: The name of the website it links to}
+        - {text: A description of the icon}
+        - {text: Nothing at all}
+      explanation: Icons need a text label that says what they do.
+    - prompt: How long can audio play on its own before WCAG requires a way to stop it or turn it down?
+      options:
+        - {text: Three seconds, correct: true}
+        - {text: Five seconds}
+        - {text: Thirty seconds}
+        - {text: Audio can never play on its own}
+      explanation: The simplest fix is not to autoplay audio at all.
+    - prompt: What WCAG 2.2 criterion can a floating chat bubble fail?
+      options:
+        - {text: "Focus Not Obscured, if it completely hides the element a keyboard user has reached", correct: true}
+        - {text: Language of Page}
+        - {text: Captions (Prerecorded)}
+        - {text: Reading Level}
+      explanation: Floating widgets often cover content in the corner of the screen.
+    - prompt: Why isn't placeholder text inside a form field a good substitute for a label?
+      options:
+        - {text: It disappears when the person starts typing, correct: true}
+        - {text: It makes the form too long}
+        - {text: Screen readers always skip it}
+        - {text: It's against HIPAA}
+      explanation: A visible label above the field stays put.
+    - prompt: Your form marks required fields only by turning their borders red. What's the problem?
+      options:
+        - {text: Color alone can't be the only signal, correct: true}
+        - {text: Red is too bright}
+        - {text: Required fields aren't allowed}
+        - {text: There's no problem}
+      explanation: Add a word or an asterisk, and explain the asterisk.
+    - prompt: What's a quick way to reduce cognitive load on a long page?
+      options:
+        - {text: Break it into short sections with clear headings and lists where they fit, correct: true}
+        - {text: Make the font smaller so it fits on one screen}
+        - {text: Add more images}
+        - {text: Put it all in one long paragraph}
+      explanation: Structure helps everyone skim to what they need.
+
+case_return:
+  intro: Return to Taylor's Tuesday evening.
+  questions:
+    - For each of the first two sites, which single change would have kept Taylor there longest?
+    - The first two therapists will never know Taylor visited. How could they find out what's driving people away?
+    - What did the third site do that the others didn't, and what did it cost that therapist?
+
+takeaways:
+  - Most barriers come from never being taught, and the same few repeat across most sites.
+  - Low-contrast text is the most common failure. Check yours with a free contrast tool.
+  - Every link and button should say where it goes, and every icon needs a label.
+  - Don't autoplay anything. Make sure pop-ups and chat boxes can be closed with a keyboard.
+  - Label every form field, and offer more than one way to reach you.
+  - Short sections and plain language help tired and stressed readers, which is most people looking for therapy.
+
+closing: |
+  Every barrier in this module has a fix you can make yourself in an afternoon. None of them requires code. Many of them involve an image, and images raise questions of their own: what to say about them, and who appears in them at all. That's the next module.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - Which of these barriers did you find on your own site? How did it feel to find it?
+    - Imagine a potential client meeting that barrier. What do you think they'd conclude about you?
+    - Which design choices on your site did you make for how they look? Would you make them again?
+    - Who could you ask to try your site with a keyboard or screen reader and tell you what they found?
+    - What's the one fix you'll make this week?
