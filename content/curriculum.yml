@@ -1,0 +1,46 @@
+# Curriculum map. One entry per module; "live: true" once the module folder is built.
+site:
+  title: Access Is Ethical
+  subtitle: Building a therapy practice disabled clients can use
+  author: Cort Craven
+  year: 2026
+
+parts:
+  - number: 1
+    title: Foundations
+    blurb: Who gets shut out, what the ethics codes and the law ask, and the assumptions clinicians bring.
+    modules:
+      - {number: 1, title: Who Gets In, subtitle: "Your practice starts before the first session", live: true}
+      - {number: 2, title: What the Law Asks of a Private Practice, subtitle: "The ADA, Section 504, and Section 1557 in plain language", live: true}
+      - {number: 3, title: "Language, Bias, and the Lens You Bring", subtitle: "How we talk about disability, and what it tells clients"}
+  - number: 2
+    title: Your Website
+    blurb: The front door most clients reach first, in plain language and without code.
+    modules:
+      - {number: 4, title: WCAG Without Wanting to Cry, subtitle: "Four principles that make the guidelines usable"}
+      - {number: 5, title: The Barriers Clients Hit First, subtitle: "Common mistakes on therapy websites, and how to fix them"}
+      - {number: 6, title: "Alt Text, Images, and Who Gets Pictured", subtitle: "Describing people with care and consistency"}
+      - {number: 7, title: "Fixing Your Site, Platform by Platform", subtitle: "WordPress, Squarespace, and Wix"}
+      - {number: 8, title: Writing People Can Use, subtitle: "Plain language, structure, and less to wade through"}
+  - number: 3
+    title: Getting in the Door
+    blurb: Everything between finding you and sitting down with you.
+    modules:
+      - {number: 9, title: "Forms, PDFs, and Intake", subtitle: "Paperwork that people can finish"}
+      - {number: 10, title: "Scheduling, Policies, and Fees", subtitle: "Cancellation rules for bodies that don't run on schedule"}
+      - {number: 11, title: The Physical and Sensory Office, subtitle: "Parking, doors, light, sound, and scent"}
+  - number: 4
+    title: In the Session
+    blurb: Adapting the hour itself to how a client communicates, thinks, and feels that day.
+    modules:
+      - {number: 12, title: Communication Access, subtitle: "Interpreters, captions, and AAC"}
+      - {number: 13, title: Accessible Telehealth, subtitle: "What video opens up, and who it leaves out"}
+      - {number: 14, title: Cognitive Access, subtitle: "Pacing, memory, and homework"}
+      - {number: 15, title: Fluctuating Capacity, subtitle: "Pain, fatigue, and chronic illness"}
+  - number: 5
+    title: Keeping It Going
+    blurb: Conversations, vendors, and a plan that lasts longer than one good week.
+    modules:
+      - {number: 16, title: Talking About Accommodations, subtitle: "Asking well, and answering well"}
+      - {number: 17, title: "Vendors, Overlays, and Audits", subtitle: "What to buy, what to skip, and what to ask"}
+      - {number: 18, title: Your Access Plan, subtitle: "An accessibility statement you can stand behind"}

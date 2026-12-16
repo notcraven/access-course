@@ -1,0 +1,99 @@
+{
+ "intro": [
+  "Definitions for key terms used in this course, with notes on how each one shows up in practice.",
+  "Terms are linked to the modules that cover them."
+ ],
+ "note": "This glossary grows as modules are added. Legal terms are explained in general language, and they aren't legal advice.",
+ "entries": [
+  {
+   "term": "Access barrier",
+   "definition": "Anything in a space, document, website, policy, or interaction that keeps someone from taking part.",
+   "context": "Module 1 maps seven points where clients run into them."
+  },
+  {
+   "term": "Accommodation",
+   "definition": "A change to the usual way of doing something so that a person with a disability can take part.",
+   "context": "The ADA's rules for private businesses use the terms \"auxiliary aids and services\" and \"reasonable modifications.\" See Module 2."
+  },
+  {
+   "term": "Alt text",
+   "definition": "A short written description of an image that a screen reader can read aloud. It also appears when the image doesn't load.",
+   "context": "Your headshot needs it. Module 6 will cover how to write it."
+  },
+  {
+   "term": "Americans with Disabilities Act (ADA)",
+   "definition": "A U.S. civil rights law that bars discrimination based on disability. Title III covers businesses open to the public, including health care providers' offices.",
+   "context": "It covers private practices of any size. See Module 2."
+  },
+  {
+   "term": "Assistive technology",
+   "definition": "Devices or software that help a person do something, such as screen readers, magnifiers, voice control, or switches.",
+   "context": "Clients bring their own. Your job is to make sure your materials work with it."
+  },
+  {
+   "term": "Auxiliary aids and services",
+   "definition": "The ADA's term for tools and supports that make communication effective, such as qualified interpreters, real-time captioning, or large print.",
+   "context": "You can't charge the client extra for aids the ADA requires. See Module 2."
+  },
+  {
+   "term": "Contrast ratio",
+   "definition": "A number that compares the brightness of text with its background. WCAG AA asks for at least 4.5:1 for regular text and 3:1 for large text.",
+   "context": "Pale gray on white usually fails. Website First Steps shows how to check yours."
+  },
+  {
+   "term": "Effective communication",
+   "definition": "The ADA's standard for communicating with people with disabilities: it has to work as well as it does for other people.",
+   "context": "A notepad might work for rescheduling and fail for therapy. See Module 2."
+  },
+  {
+   "term": "Focus indicator",
+   "definition": "The outline or highlight that shows which link, button, or field the keyboard is on.",
+   "context": "Without one, a person using a keyboard can't tell where they are on your site."
+  },
+  {
+   "term": "Impairment",
+   "definition": "In the social model, a physical, sensory, intellectual, or mental health difference, considered apart from the barriers around it.",
+   "context": "See Module 1 for the model and for criticism of it."
+  },
+  {
+   "term": "Overlay",
+   "definition": "An add-on that places accessibility options, such as text size or contrast buttons, on top of an existing website.",
+   "context": "It doesn't repair the site underneath. See Module 2."
+  },
+  {
+   "term": "Screen reader",
+   "definition": "Software that reads what's on a screen aloud or sends it to a braille display.",
+   "context": "Taylor, in Module 1, turns hers on to rest her eyes during a migraine. Not everyone who uses one is blind."
+  },
+  {
+   "term": "Section 1557",
+   "definition": "The nondiscrimination section of the Affordable Care Act, covering health programs that receive federal funding.",
+   "context": "It says health programs delivered through technology must be accessible, within limits. See Module 2."
+  },
+  {
+   "term": "Section 504",
+   "definition": "Part of the Rehabilitation Act of 1973 that bars disability discrimination in programs receiving federal funding.",
+   "context": "The HHS version includes a website standard with deadlines. See Module 2."
+  },
+  {
+   "term": "Situational limitation",
+   "definition": "A limit created by a passing circumstance, such as holding a baby or watching a video on a noisy train.",
+   "context": "It shows how far a fix can reach. Keep disabled people at the center of the decision. See Module 1."
+  },
+  {
+   "term": "Social model of disability",
+   "definition": "A way of understanding disability that places it in society's barriers instead of in a person's body or mind.",
+   "context": "It's useful for finding barriers, and it can overlook pain and fatigue. See Module 1."
+  },
+  {
+   "term": "Undue burden",
+   "definition": "A legal limit on what a practice has to provide, based on real difficulty or expense in light of its resources.",
+   "context": "It calls for a careful, documented decision and usually an attorney. See Module 2."
+  },
+  {
+   "term": "Web Content Accessibility Guidelines (WCAG)",
+   "definition": "The international standard for accessible websites, published by the World Wide Web Consortium. It has three levels: A, AA, and AAA.",
+   "context": "AA is the usual target. The HHS rule names version 2.1. See Module 2; Module 4 will cover the guidelines themselves."
+  }
+ ]
+}

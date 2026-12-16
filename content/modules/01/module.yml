@@ -1,0 +1,248 @@
+number: 1
+part: 1
+title: Who Gets In
+subtitle: Your practice starts before the first session. This module looks at who can reach it.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+
+objectives:
+  - Describe how common disability is among U.S. adults and which type is most common.
+  - Tell permanent, temporary, and situational access needs apart, and say why the difference matters.
+  - Explain the social model of disability and one major criticism of it.
+  - Summarize what research suggests about clinicians' assumptions and disabled clients' experiences of mental health care.
+  - Connect website accessibility, informed consent, and nondiscrimination to standards in the ACA Code of Ethics.
+  - Map the path a client takes to reach you and choose one barrier to remove first.
+
+opening: |
+  Taylor is thirty-four and autistic, with anxiety and chronic migraines. It's been a bad month. On a Sunday night she decides to find a therapist.
+
+  The first website belongs to Renee, who has a warm reputation and an opening on Thursdays. The text is pale gray on white, and within a minute Taylor's head is pounding. She turns on her computer's screen reader to rest her eyes and switches to the keyboard. The menu won't open with the Tab key. A carousel of stock photos slides by before the screen reader can finish a sentence. On the contact form, all she hears is, "Edit. Edit. Button. Submit." The intake packet is a scanned PDF to print and sign. Taylor doesn't own a printer.
+
+  She closes the tab.
+
+  The second website is plainer. The text is large and dark. The keyboard works. The form asks for her name, her pronouns, and how she'd like to be contacted. Ten minutes later she has a consultation booked.
+
+  On Monday, Renee tells her consultation group that she'd love to work with more autistic adults, and that they just don't seem to be reaching out.
+
+lessons:
+  - slug: lesson-1
+    title: Who's out there
+    summary: How common disability is, why you may not know who on your caseload is disabled, and the people you never meet.
+    check:
+      prompt: A colleague says, “I don't have any disabled clients, so this isn't urgent for me.” What's the strongest response?
+      options:
+        - text: “More than one in four adults has a disability, and many won't say so. Some may have tried to reach you and couldn't.”
+          feedback: It covers both gaps. Some disabled clients haven't told your colleague, and others never made it in.
+          correct: true
+        - text: “You're probably right, since disabled clients usually see specialists.”
+          feedback: Disabled adults look for therapy for the same reasons anyone does, and most will land on a general practice like your colleague's.
+        - text: “You'd know if you did, because most disabilities are visible.”
+          feedback: The most common type in CDC data is cognitive, which you can't see across a waiting room.
+  - slug: lesson-2
+    title: What disability means here
+    summary: Permanent, temporary, and situational needs, the social model, and what the social model leaves out.
+    check:
+      prompt: A client with fibromyalgia says, “People tell me it's society that disables me. Society isn't what hurts.” Which idea from this lesson fits best?
+      options:
+        - text: The criticism that the social model can set aside pain, fatigue, and other effects of impairment
+          feedback: Shakespeare and Watson made this argument, and your client is making it from experience. You can remove barriers and take her pain seriously at the same time.
+          correct: true
+        - text: She hasn't accepted the social model yet
+          feedback: The model is a tool for finding barriers. She doesn't need to accept it, and correcting her would cost you trust.
+        - text: Her disability is situational, so it depends on the setting
+          feedback: Situational limits come from a passing circumstance, like a noisy train. Her pain goes with her.
+  - slug: lesson-3
+    title: What we bring into the room
+    summary: What surveys of clinicians suggest, how far those findings stretch, and what disabled clients describe.
+    check:
+      prompt: What can you fairly conclude from the 2025 survey of German psychotherapists?
+      options:
+        - text: Nearly all of the therapists who answered could name a barrier in their own practice, though the sample may not represent therapists elsewhere
+          feedback: The finding is useful, and so are its limits. The response rate was 14.4%, and the study covered one region of one country.
+          correct: true
+        - text: "96% of therapists everywhere have inaccessible offices"
+          feedback: That stretches one regional survey with a low response rate across the whole profession.
+        - text: Nothing, because the response rate was low
+          feedback: A low response rate limits how far you can generalize. It doesn't erase what 371 therapists reported about their own settings.
+  - slug: lesson-4
+    title: Access as an ethical duty
+    summary: Website accessibility and nondiscrimination in the 2014 and 2027 ACA codes, and how an access problem becomes a consent problem.
+    check:
+      prompt: Your consent form is a scanned PDF. A new client who uses a screen reader signs it and returns it without questions. What's the main ethical problem?
+      options:
+        - text: The client may have signed something they couldn't read, so consent may not be informed
+          feedback: A signature shows that someone signed. Offer the form in a format the client can read, and go over it together.
+          correct: true
+        - text: There's no problem, since the client signed
+          feedback: Consent depends on understanding. A scan gives a screen reader nothing to read.
+        - text: The client should have asked for another format
+          feedback: Some clients will ask. Many are tired of asking. Offering formats up front puts that work on you, where it belongs.
+  - slug: lesson-5
+    title: Map your front door
+    summary: Seven points a client passes through to reach you, and how to choose the first barrier to fix.
+    check:
+      prompt: You have two free hours this week. Which is the best place to start?
+      options:
+        - text: Adding labels to your contact form, because a client who can't use it never reaches the rest
+          feedback: It sits near the front of the path, it's fixable in two hours, and everything else depends on it.
+          correct: true
+        - text: Building a complete accessibility plan for the whole practice before changing anything
+          feedback: A plan helps, and Module 18 will cover one. Two hours of planning leaves the form broken for another week.
+        - text: Adapting your homework handouts for clients you already see
+          feedback: That's worth doing soon. If the front door is locked, though, fewer people will ever need the handouts.
+
+practice:
+  intro: Each scenario shows a moment from practice and three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: The phone number
+      setup: A voicemail greeting and a phone number are the only ways to reach you. You get an email forwarded by a directory site. “Hi, I'm Deaf. Is there a way to set up a consult without calling?”
+      options:
+        - text: “Absolutely. We can set it up by email or text, whichever you like. What would help you most during the consult itself?”
+          feedback: You answer the question, offer choices, and ask about the next door before they reach it. Afterward, add an email address to your contact page so the next person doesn't have to write to a directory.
+          best: true
+        - text: “You can call through a relay service. I'm fine with those!”
+          feedback: You mean this kindly, and relay calls are something you should always accept. They asked for a way that doesn't involve calling, and you've handed the work back.
+        - text: “I don't have training with Deaf clients, so I'd be glad to send you some referrals.”
+          feedback: They asked about scheduling. A referral may turn out to be right, especially if they want a therapist who signs. Offering it first can sound like a closed door.
+    - title: “You don't look disabled”
+      setup: Marcus, 45, tells you in session three that he has multiple sclerosis. He says he waited because his last therapist replied, “Wow, you'd never know.”
+      options:
+        - text: “I'm glad you told me. What would you want me to understand about how it affects you, including in here?”
+          feedback: You thank him, ask rather than assume, and open the door to changes in the session. His answer might be about fatigue, memory, or being believed.
+          best: true
+        - text: “That must be so hard. You're doing amazingly well.”
+          feedback: You've decided what MS means for him before he's told you. Praise for coping can also make it harder to say when he isn't.
+        - text: “I'll read up on MS before we meet again.”
+          feedback: Reading up is good practice, and he shouldn't have to teach you the basics. Said alone, it ends the conversation he just started. Ask first, and read later.
+    - title: The beautiful website
+      setup: A friend who designs websites shows you a draft of yours. It has thin, light gray type over a photo of fog. You tell her it looks hard to read. She says, “It's calming. Therapy sites are supposed to look soft.”
+      options:
+        - text: “I love the calm feeling. Can we keep the palette and darken the text until it passes a contrast check?”
+          feedback: You keep what's working, name a standard that isn't a matter of taste, and give her something specific to do. Soft and readable can live together.
+          best: true
+        - text: “You're the designer. I'll trust you on this.”
+          feedback: She's the expert on design. You're responsible for whether clients can read it, and right now some of them can't.
+        - text: “This is inaccessible, and it could get me sued.”
+          feedback: The first half is true. Leading with a lawsuit will likely make her defensive, and it skips the better reason, which is the person with a migraine trying to find your phone number.
+    - title: The late cancellation
+      setup: Dana, 38, has lupus. She's canceled the morning of her appointment twice in two months because of flares. Your policy charges a full fee under 24 hours. She writes, “I'm so sorry. I understand if you need to drop me.”
+      options:
+        - text: “I don't want to drop you. Let's look at what could work on flare days, like switching to video or a shorter session, and go over how the fee applies.”
+          feedback: You answer the fear first, then treat the pattern as something to plan for. You're also clear that the fee is open for discussion, so nothing is left vague.
+          best: true
+        - text: “No worries at all! Don't even think about it.”
+          feedback: It's generous, and it leaves Dana guessing about what happens the third time. It may also leave you resentful. A plan protects you both.
+        - text: “I understand. My policy does have to apply equally to everyone, though.”
+          feedback: The same rule can land very differently on someone who can't predict her body 24 hours ahead. Module 10 will cover how to write a policy with that in mind.
+    - title: The consultation group
+      setup: Renee, from the opening case, says in consultation, “I'd love to work with more autistic adults. They just don't seem to be reaching out.”
+      options:
+        - text: “I wonder if some of them have tried. Want to go through your website together with just the keyboard and see what happens?”
+          feedback: You raise the possibility without blame and offer to look with her. Ten minutes with the Tab key will show her more than an argument would.
+          best: true
+        - text: “Maybe try advertising in autism groups.”
+          feedback: Outreach might help later. Right now it would send more people to a website they can't use.
+        - text: “Your website is probably full of barriers. Most are.”
+          feedback: It's likely true, and it's likely to sting. Renee isn't careless. No one ever taught her to check.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: About how many U.S. adults have a disability, according to the CDC?
+      options:
+        - {text: More than one in four, correct: true}
+        - {text: About one in ten}
+        - {text: About one in twenty}
+        - {text: More than half}
+      explanation: The CDC reports that more than 1 in 4 U.S. adults have some type of disability.
+    - prompt: Which type of disability is most common among U.S. adults in the CDC's figures?
+      options:
+        - {text: Cognition, correct: true}
+        - {text: Mobility}
+        - {text: Vision}
+        - {text: Hearing}
+      explanation: Serious difficulty concentrating, remembering, or making decisions was reported by 13.9% of adults, ahead of mobility at 12.2%.
+    - prompt: In 2018 CDC survey data, how did frequent mental distress compare between adults with and without disabilities?
+      options:
+        - {text: It was about 4.6 times as common among adults with disabilities, correct: true}
+        - {text: It was about the same in both groups}
+        - {text: It was about twice as common among adults with disabilities}
+        - {text: It was more common among adults without disabilities}
+      explanation: The rates were 32.9% and 7.2%. The survey describes a difference and can't explain what caused it.
+    - prompt: A client broke her wrist and can't type for six weeks. What kind of access need is this?
+      options:
+        - {text: Temporary, correct: true}
+        - {text: Situational}
+        - {text: Permanent}
+        - {text: It isn't an access need}
+      explanation: It lasts for a limited time. Situational needs come from a circumstance, like holding a baby while typing.
+    - prompt: In the social model, what is the difference between impairment and disability?
+      options:
+        - {text: "Impairment is a difference in body or mind, and disability comes from barriers around it", correct: true}
+        - {text: "Impairment is permanent, and disability is temporary"}
+        - {text: "Impairment is mild, and disability is severe"}
+        - {text: "They mean the same thing"}
+      explanation: The model puts disability in the barriers, which shifts attention to what can be changed.
+    - prompt: What is a central criticism of the social model?
+      options:
+        - {text: "It can overlook pain, fatigue, and other effects of impairment that remain after barriers are removed", correct: true}
+        - {text: "It focuses too much on medical treatment"}
+        - {text: "It applies only to people who use wheelchairs"}
+        - {text: "It was written by people with no experience of disability"}
+      explanation: Shakespeare and Watson criticized how the model handles impairment and the divide between impairment and disability.
+    - prompt: In the survey by Iezzoni and colleagues, what did 82.4% of physicians report?
+      options:
+        - {text: That people with significant disability have a worse quality of life than nondisabled people, correct: true}
+        - {text: That they were very confident treating disabled patients}
+        - {text: That their offices were fully accessible}
+        - {text: That they had refused to treat a disabled patient}
+      explanation: Only 40.7% were very confident they could provide the same quality of care to patients with disability.
+    - prompt: What does Standard H.5.d address in both the 2014 and 2027 ACA codes?
+      options:
+        - {text: The accessibility of counselors' websites, correct: true}
+        - {text: The width of office doorways}
+        - {text: Fees for clients with disabilities}
+        - {text: Service animals in session}
+      explanation: The 2014 code asks counselors who maintain websites to provide accessibility. The 2027 code asks them to take steps to ensure it.
+    - prompt: When does the 2027 ACA Code of Ethics take effect?
+      options:
+        - {text: "February 15, 2027", correct: true}
+        - {text: "January 1, 2027"}
+        - {text: "It took effect in November 2026"}
+        - {text: "July 1, 2027"}
+      explanation: ACA adopted it in November 2026. The 2014 code applies until the new one takes effect.
+    - prompt: Why does it make sense to fix barriers near the front of a client's path first?
+      options:
+        - {text: A client who is stopped early never reaches the parts that work, correct: true}
+        - {text: Early barriers are always the cheapest to fix}
+        - {text: The law covers only websites}
+        - {text: Clients don't notice barriers once therapy starts}
+      explanation: The seven doors run in order, so one locked door near the front cancels out the good work behind it.
+
+case_return:
+  intro: Renee has never heard of Taylor. Return to that Sunday night.
+  questions:
+    - Which barrier on Renee's site would you fix first, and why that one?
+    - How could Renee find out that people are leaving, when nobody complains?
+    - What would you say to Renee in consultation, knowing she means well?
+
+takeaways:
+  - More than one in four U.S. adults has a disability, and the most common type is one you can't see.
+  - You only meet the clients who got through. The ones who couldn't leave no trace.
+  - The social model helps you find barriers. Clients' pain and fatigue are still real after the barriers are gone.
+  - Disabled clients describe disbelief and wrong assumptions as barriers, alongside stairs and forms.
+  - Website accessibility is in the ACA Code of Ethics, in both the 2014 version and the one that takes effect February 15, 2027.
+  - Start with one barrier near the front of the path, and fix it this week.
+
+closing: |
+  Access begins long before anyone sits down across from you. It's in the gray text, the unlabeled form, the phone number with no other option. Each of those is small, and each one can be changed. The next module looks at what the law asks of a private practice, including a federal rule with a deadline that many therapists haven't heard about.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - When did you first learn that your website could shut someone out? If it was today, what's your reaction?
+    - Have you ever had a temporary or situational limitation that changed how you moved through the world? What did you notice, and what might still be different for someone whose limitation is permanent?
+    - What did your training teach you about disability? What did it leave out?
+    - Think of a client who told you about a disability later than you expected. What might have made it easier to tell you sooner?
+    - Which of the seven doors are you most confident about? Which one have you never checked?

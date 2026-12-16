@@ -1,0 +1,247 @@
+number: 2
+part: 1
+title: What the Law Asks of a Private Practice
+subtitle: The ADA, Section 504, and Section 1557 in plain language, with the current deadlines.
+time: About 45 to 70 minutes (15 to 25 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Identify which of three federal laws are likely to apply to a practice based on how it's paid.
+  - Explain what the ADA does and doesn't say about website standards for private businesses.
+  - State the technical standard and current compliance dates in the HHS Section 504 web rule.
+  - Describe a practice's duty to provide effective communication, and who pays for it.
+  - Recognize misleading claims about accessibility products.
+  - Know when a question needs an attorney.
+
+opening: |
+  Renee opens her laptop between clients and finds an email with a red banner. *FINAL NOTICE: Your website violates the ADA.* For $49 a month, the company will install "one line of code" and certify that she's compliant by tonight.
+
+  Renee is an LPC with her own practice and no employees. About a third of her clients have Medicaid, and the rest pay out of pocket. Last week her consultation group helped her tab through her website, and she still feels a little sick about the contact form. She wants to fix it. She also wants the red banner to go away.
+
+  She texts a colleague, who writes back, "Ignore it. You're too small for any of that to apply."
+
+  Renee's cursor is sitting over the Buy Now button.
+
+lessons:
+  - slug: lesson-1
+    title: Three laws, one practice
+    summary: Which federal laws reach a private practice, how your payers decide it, and why being small doesn't exempt you.
+    check:
+      prompt: A solo therapist is fully self-pay and takes no insurance. Which law most clearly applies to her practice?
+      options:
+        - text: Title III of the ADA
+          feedback: It covers health care providers' offices that serve the public, whatever their size and however they're paid.
+          correct: true
+        - text: Section 504's HHS web rule
+          feedback: That rule follows HHS funding. A practice that receives none generally falls outside it.
+        - text: None, because she has no employees
+          feedback: DOJ has said the number of employees doesn't decide whether a provider's office is covered.
+  - slug: lesson-2
+    title: The ADA and your website
+    summary: What DOJ has said about private businesses' websites, why there's no official technical standard, and why WCAG AA is still the target.
+    check:
+      prompt: A blog post says, “The ADA requires every private practice website to meet WCAG 2.2 AA.” What's wrong with that?
+      options:
+        - text: DOJ hasn't set a technical standard for private businesses, though WCAG AA is a widely used benchmark
+          feedback: The duty to be accessible is real. The specific standard comes from practice and court cases, and no Title III regulation names one.
+          correct: true
+        - text: Nothing, since it's an accurate summary of the law
+          feedback: It's a common claim. DOJ's own guidance says it has no regulation with detailed standards.
+        - text: The ADA doesn't apply to websites at all
+          feedback: DOJ's position is that it applies to what businesses offer the public, including online.
+  - slug: lesson-3
+    title: If you take Medicaid or Medicare
+    summary: The HHS Section 504 web rule, its current deadlines, what it leaves out, and what already applies.
+    check:
+      prompt: A two-person practice that bills Medicaid asks when its website has to meet WCAG 2.1 AA under the HHS rule. What's the current date?
+      options:
+        - text: May 10, 2028
+          feedback: That's the date for recipients with fewer than 15 employees, after the extension published in May 2026.
+          correct: true
+        - text: May 10, 2027
+          feedback: That was the original date for small recipients. HHS moved it back a year.
+        - text: May 11, 2027
+          feedback: That's the current date for recipients with 15 or more employees.
+  - slug: lesson-4
+    title: Interpreters, aids, and who pays
+    summary: Effective communication, why clients can't be charged for it, and where the limits are.
+    check:
+      prompt: A Deaf client needs an ASL interpreter for sessions. How can you handle the cost?
+      options:
+        - text: Pay for it as a cost of running the practice
+          feedback: A practice can't add a surcharge for a required aid. If the cost could be an undue burden, get legal advice before you decide anything.
+          correct: true
+        - text: Add the interpreter's fee to the client's bill
+          feedback: The regulations don't allow a surcharge on a client with a disability for a required aid.
+        - text: Ask the client to bring a family member to interpret
+          feedback: A relative in the room changes what a client can say. They may not be qualified to interpret either.
+  - slug: lesson-5
+    title: What nobody can sell you
+    summary: Overlays, the FTC's 2025 order, and five things to do this month.
+    check:
+      prompt: A company offers a widget that will “guarantee full ADA compliance.” What's the best reason to be skeptical?
+      options:
+        - text: A widget can't repair the problems in your site's own content and code, and the FTC has acted against claims like this
+          feedback: The barriers are in the site itself. No product can promise away your legal responsibility.
+          correct: true
+        - text: Accessibility widgets are illegal
+          feedback: They're legal to sell. The FTC's order was about the claims one company made.
+        - text: Free tools always work better than paid ones
+          feedback: Price isn't the issue. A good paid audit by a person can be well worth it.
+
+practice:
+  intro: Each scenario shows a decision that touches the law and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: The red banner
+      setup: You get Renee's email. “FINAL NOTICE. Your website violates the ADA. Pay $49 a month to be certified compliant tonight.”
+      options:
+        - text: Leave it, run a free check on your own homepage, and fix the first barrier you find.
+          feedback: A sales email isn't a legal notice, however red it is. You've put your hour into the actual problem. If a letter ever comes from a law firm, a court, or an agency, take that one to an attorney.
+          best: true
+        - text: Pay for it. It's cheaper than a lawsuit.
+          feedback: You'd be buying a feeling. The form on your site would still be unlabeled, and no seller can certify away your legal duties.
+        - text: Delete it. A solo practice is too small for the ADA.
+          feedback: You're right to skip the product and wrong about the reason. DOJ has said a provider's office is covered whatever its size.
+    - title: The interpreter request
+      setup: A new client emails, “I'm Deaf and use ASL. I'd need an interpreter for our sessions. Is that something you do?” You've never arranged one.
+      options:
+        - text: “Yes. I'll arrange and pay for a qualified interpreter. Is there anyone you like working with, or anyone you'd rather not have in the room?”
+          feedback: You take on the cost and the logistics, and you ask a question that matters. The Deaf community can be small, and your client may know every interpreter in town.
+          best: true
+        - text: “I'm open to that! You're welcome to bring an interpreter with you.”
+          feedback: It sounds friendly, and it hands the client the job and the bill. Arranging the aid is the practice's responsibility.
+        - text: “Would typing back and forth work instead?”
+          feedback: It might suit some people for some things. Offering it first, after a clear request, suggests you're looking for the cheaper option. English may also not be your client's first language.
+    - title: The 2028 question
+      setup: You bill Medicaid and have no employees. A client who uses a screen reader says your online intake form won't let her past the second page.
+      options:
+        - text: “Thank you for telling me. Let's finish it together by phone today, or I can send it as a Word document. I'll get the form fixed too.”
+          feedback: She gets through intake now, and the next person won't hit the same wall. The 2028 date is about the technical standard for your site. Your other duties to her already apply.
+          best: true
+        - text: “I have until May 2028 to update the website, and it's on my list.”
+          feedback: You know the date, and you've used it to answer a different question. She can't start therapy today, and that can't wait for 2028.
+        - text: “Could someone at home help you fill it out?”
+          feedback: Now someone at home knows everything on your intake form. She should be able to complete it privately.
+    - title: The old PDF
+      setup: Your 2019 intake packet is a scanned PDF that new clients still download. A colleague says old documents are exempt from the HHS rule, so you can leave it.
+      options:
+        - text: “There's an exception for older documents, but it doesn't cover ones people still use to get services. I'm replacing it.”
+          feedback: You've read the exception to the end. The packet's age doesn't matter while new clients depend on it.
+          best: true
+        - text: “Great, one less thing to do.”
+          feedback: The exception leaves out documents people use to apply for, get, or take part in services. Intake paperwork is exactly that.
+        - text: “I'll take it off the website and email it to new clients instead.”
+          feedback: It's the same unreadable scan, now in an inbox. Changing how you deliver it doesn't help the person who can't read it.
+    - title: The group practice meeting
+      setup: You work at a 22-person group practice that accepts Medicaid. At a staff meeting, the owner says, “We've got until 2028 on the website stuff.”
+      options:
+        - text: “I think 2028 is for practices with fewer than 15 employees. Ours may be May 11, 2027. Can we check with our attorney how our staff are counted?”
+          feedback: You correct the date, and you spot the real legal question. Many group practices use contractors, and who counts as an employee is one for an attorney.
+          best: true
+        - text: Say nothing. It's the owner's responsibility.
+          feedback: The decision is the owner's. The information is useful right now, and you may be the only one in the room who has it.
+        - text: “We're already breaking the law.”
+          feedback: That's a conclusion you can't reach from a staff meeting. It's also likely to end the conversation you want to start.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What has DOJ said about solo and small health care offices under Title III of the ADA?
+      options:
+        - {text: "They're covered regardless of size or number of employees", correct: true}
+        - {text: "They're exempt if they have fewer than 15 employees"}
+        - {text: "They're covered only if they accept insurance"}
+        - {text: "They're exempt if they're run from home"}
+      explanation: DOJ has said a health care provider's professional office is covered whatever its size.
+    - prompt: What mainly decides whether Section 504's HHS rule and Section 1557 reach a practice?
+      options:
+        - {text: "Whether it receives HHS funding, such as Medicaid or Medicare payments", correct: true}
+        - {text: "Whether it has a website"}
+        - {text: "Whether it treats clients with disabilities"}
+        - {text: "Whether it's incorporated"}
+      explanation: These rules follow the federal money.
+    - prompt: What technical website standard has DOJ set for private businesses under Title III?
+      options:
+        - {text: "None, though it points to WCAG as helpful guidance", correct: true}
+        - {text: "WCAG 2.2 Level AA"}
+        - {text: "WCAG 2.1 Level AAA"}
+        - {text: "Its own checklist of 50 items"}
+      explanation: DOJ's 2022 guidance says it has no regulation setting out detailed standards. Its 2024 web rule covers state and local governments.
+    - prompt: Which standard does the HHS Section 504 web rule name?
+      options:
+        - {text: "WCAG 2.1, Level A and Level AA", correct: true}
+        - {text: "WCAG 2.2, Level AA"}
+        - {text: "WCAG 2.0, Level A"}
+        - {text: "WCAG 3.0"}
+      explanation: The rule incorporates WCAG 2.1. The 2026 extension changed the dates and left the standard alone.
+    - prompt: What is the current compliance date for an HHS funding recipient with fewer than 15 employees?
+      options:
+        - {text: "May 10, 2028", correct: true}
+        - {text: "May 10, 2027"}
+        - {text: "May 11, 2026"}
+        - {text: "There isn't one for small practices"}
+      explanation: HHS moved the date from May 10, 2027 to May 10, 2028. Larger recipients have until May 11, 2027.
+    - prompt: Which document would the HHS rule's exception for older documents most likely leave out?
+      options:
+        - {text: "A 2019 intake PDF that new clients still fill out", correct: true}
+        - {text: "A 2019 holiday newsletter PDF"}
+        - {text: "A flyer for a workshop held in 2018"}
+        - {text: "A PDF of office hours from a former address"}
+      explanation: The exception doesn't cover documents that people currently use to apply for, get, or take part in services.
+    - prompt: Who pays for an interpreter that's required for effective communication?
+      options:
+        - {text: "The practice, without adding a surcharge for the client", correct: true}
+        - {text: "The client"}
+        - {text: "The practice and the client, split evenly"}
+        - {text: "The client's family"}
+      explanation: ADA regulations bar surcharges on people with disabilities to cover the cost of required aids.
+    - prompt: An aid would be an undue burden for your practice. What does the ADA regulation expect next?
+      options:
+        - {text: "Look for another aid that gets as close as possible to effective communication", correct: true}
+        - {text: "Decline the client"}
+        - {text: "Charge the client the difference"}
+        - {text: "Nothing further"}
+      explanation: Reaching the limit on one option doesn't end the duty. Talk with the client and an attorney.
+    - prompt: Why did the FTC act against the overlay company accessiBe?
+      options:
+        - {text: "It claimed its product could make any website WCAG-compliant", correct: true}
+        - {text: "It charged therapists too much"}
+        - {text: "It sold its product without a license"}
+        - {text: "It refused to serve small businesses"}
+      explanation: The FTC alleged those claims were false, misleading, or unsubstantiated. The final order includes a $1 million payment.
+    - prompt: You receive a demand letter from a law firm about your website. What should you do first?
+      options:
+        - {text: "Contact an attorney before replying", correct: true}
+        - {text: "Reply right away to apologize"}
+        - {text: "Install an overlay and send a screenshot"}
+        - {text: "Ignore it, since it's probably spam"}
+      explanation: Deadlines can be short, and your reply matters. Let your liability insurer know too.
+
+case_return:
+  intro: Renee's cursor is still over the Buy Now button. She has no employees, and about a third of her clients have Medicaid.
+  questions:
+    - Which of the three laws would you tell Renee to read about, and why?
+    - What did her colleague get wrong? What did the email get wrong?
+    - If Renee has one hour today, what would you suggest she do with it?
+
+takeaways:
+  - The ADA covers private therapy practices, including solo ones. DOJ hasn't set a technical website standard for private businesses, and WCAG AA is the benchmark most people use.
+  - "Practices that receive HHS funding, such as Medicaid or Medicare, have a web rule with a standard (WCAG 2.1 AA) and dates: May 11, 2027 for 15 or more employees, and May 10, 2028 for fewer."
+  - The deadline covers the technical standard. A client who can't use your form needs another way in today.
+  - You can't charge clients for interpreters or other aids the ADA requires.
+  - No widget can make you compliant.
+  - I'm not a lawyer. When the question is about your own practice, ask someone who is.
+
+closing: |
+  The law sets a floor. It tells you what a client can insist on, and it's a low bar for a profession built on making people feel safe. Knowing it helps you ignore the red banners and spend your hour on the form. The next module turns from rules to words, and to the assumptions about disability that all of us carry into the room.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - What had you heard about accessibility law before this module? Which parts turned out to be different?
+    - What feelings come up when you think about legal risk? How might they steer you toward quick fixes or away from the topic?
+    - How would you respond today if a Deaf client asked you to arrange an interpreter? What would you need in place to say yes easily?
+    - Which of your vendors (portal, scheduler, forms, website) do you know the least about when it comes to access?
+    - Who would you call with a legal question about your practice? If you don't have anyone, how could you find someone before you need them?
