@@ -20,7 +20,7 @@ Your portal, online scheduler, payment page, and video platform all carry your c
 
 Ask vendors for an **Accessibility Conformance Report**, or ACR. It's a report, written by the vendor, that says how well a product meets accessibility standards, criterion by criterion. The most common template for writing one is called a VPAT, the Voluntary Product Accessibility Template (U.S. General Services Administration, n.d.). Look for anything marked "Partially Supports" or "Does Not Support," and read the remarks.
 
-**An ACR is the vendor describing its own product.** Treat it as a starting point. Then tab through the parts your clients use, like signing in, completing intake, and joining a session. Module 17 goes further into vendors.
+**An ACR is the vendor describing its own product.** Treat it as a starting point. Then tab through the parts your clients use, like signing in, completing intake, and joining a session. Module 18 goes further into vendors.
 
 ### When to Hire Help
 

@@ -23,3 +23,5 @@ Going fragrance-free is mostly removal. Take out the candles, diffusers, and air
 Then tell clients. A line on your "What to expect" page, like "This office is fragrance-free," lets people with chemical sensitivities know they can come in.
 
 **You can't control everything, like a shared hallway or another client's perfume.** If your building isn't fragrance-free, say so honestly and offer video sessions as an option.
+
+If you run a group practice, remember that your clinicians breathe the same air all day. Module 16 covers fragrance-free workspaces for staff.

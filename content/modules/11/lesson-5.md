@@ -26,6 +26,8 @@ Soft, low couches look welcoming. For a client with joint pain, a hip replacemen
 
 Leave space for a wheelchair, walker, or scooter to get in and turn around. Rearranging furniture is one of the ADA's own examples of barrier removal (28 C.F.R. § 36.304(b)). **And check the restroom: a client who can't use it may cut sessions short or skip them.**
 
+Your clinicians sit in your chairs far longer than any client. Module 16 covers seating and other accommodations for disabled therapists.
+
 ### Your Walk-Through
 
 !!! keypoints "Key points"
