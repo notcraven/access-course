@@ -20,7 +20,7 @@ parts:
       - {number: 4, title: WCAG Without Wanting to Cry, subtitle: "Four principles that make the guidelines usable", live: true}
       - {number: 5, title: The Barriers Clients Hit First, subtitle: "Common mistakes on therapy websites, and how to fix them", live: true}
       - {number: 6, title: "Alt Text, Images, and Who Gets Pictured", subtitle: "Describing people with care and consistency", live: true}
-      - {number: 7, title: "Fixing Your Site, Platform by Platform", subtitle: "WordPress, Squarespace, and Wix"}
+      - {number: 7, title: "Fixing Your Site, Platform by Platform", subtitle: "WordPress, Squarespace, and Wix", live: true}
       - {number: 8, title: Writing People Can Use, subtitle: "Plain language, structure, and less to wade through"}
   - number: 3
     title: Getting in the Door
