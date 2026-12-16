@@ -1,0 +1,244 @@
+number: 4
+part: 2
+title: WCAG Without Wanting to Cry
+subtitle: The four principles behind the web's accessibility guidelines, in plain language, and how to check your own site against them.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+
+objectives:
+  - Explain what WCAG is, who publishes it, and how principles, guidelines, and success criteria fit together.
+  - Distinguish Levels A, AA, and AAA, and explain why AA is the usual target.
+  - Describe the four POUR principles and give a therapy-website example of each.
+  - Test a website with the keyboard alone and identify focus, order, and trap problems.
+  - Name at least three success criteria that are new in WCAG 2.2 and explain why they matter for client portals and forms.
+  - Combine an automated checker with a short manual check, and explain what automated tools miss.
+
+opening: |
+  Renee, the therapist from Module 1, has been thinking about Taylor's Sunday night. She doesn't know Taylor exists, but after her consultation group she pasted her website's address into a free checker.
+
+  It reported 61 errors and 112 alerts. Most of the words meant nothing to her: "empty link," "missing form label," "very low contrast," "skipped heading level." She closed the laptop and poured a glass of wine.
+
+  The next morning she opened it again. She still didn't know what most of it meant. She did notice that the same few problems kept repeating, and she wondered whether 61 errors might really be six.
+
+lessons:
+  - slug: lesson-1
+    title: What WCAG is
+    summary: Who writes it, how it's organized, the difference between versions 2.1 and 2.2, and what Levels A, AA, and AAA mean.
+    check:
+      prompt: A colleague says she's aiming for WCAG AAA on her whole site, to be safe. What's the best response?
+      options:
+        - text: W3C doesn't recommend AAA for whole sites, since some content can't meet every AAA criterion. AA is the practical target.
+          feedback: Right. Aiming high is admirable, and AA is what laws and policies point to. Some AAA criteria are worth adopting anyway.
+          correct: true
+        - text: AAA is required for health care websites
+          feedback: No rule requires AAA. The HHS rule names Level AA of version 2.1.
+        - text: AAA is the minimum level, so she's doing the bare minimum
+          feedback: It's the reverse. Level A is the minimum, and AAA is the most demanding.
+  - slug: lesson-2
+    title: Perceivable
+    summary: Text alternatives, captions, built-in structure, contrast, resizing, and reflow.
+    check:
+      prompt: Your homepage has pale gray text on white with a contrast ratio of 2.8:1. Which success criterion does it fail?
+      options:
+        - text: 1.4.3 Contrast (Minimum), which asks for at least 4.5:1 for regular text
+          feedback: Right. Large text needs 3:1, and regular text needs 4.5:1.
+          correct: true
+        - text: 1.1.1 Non-text Content
+          feedback: That one is about text alternatives for images and other non-text content.
+        - text: None, since contrast is a matter of design taste
+          feedback: Contrast is measurable, and it's the most common failure on the web.
+  - slug: lesson-3
+    title: Operable
+    summary: Keyboard access, visible focus, motion and flashing, target size, and the Tab key test.
+    check:
+      prompt: You tab through your site and the outline disappears when you reach the menu. You can't tell where you are. Which criterion is the problem?
+      options:
+        - text: 2.4.7 Focus Visible
+          feedback: Keyboard users need to see where focus is. The outline is often hidden by a design setting, and it can usually be turned back on.
+          correct: true
+        - text: 2.5.8 Target Size (Minimum)
+          feedback: That one is about how big clickable areas are.
+        - text: 2.3.1 Three Flashes
+          feedback: That one is about flashing content that could cause seizures.
+  - slug: lesson-4
+    title: Understandable and Robust
+    summary: Predictable pages, labeled forms, new 2.2 criteria for logins and repeated entry, and why real text matters.
+    check:
+      prompt: Your client portal makes clients retype their address on three different intake pages. Which WCAG 2.2 criterion does that touch?
+      options:
+        - text: 3.3.7 Redundant Entry
+          feedback: Right. Information already entered in the same process should be filled in automatically or available to select.
+          correct: true
+        - text: 1.4.4 Resize Text
+          feedback: That one is about enlarging text to 200%.
+        - text: 3.1.1 Language of Page
+          feedback: That one is about setting the page's language so screen readers pronounce it correctly.
+  - slug: lesson-5
+    title: Checking your own site
+    summary: What automated tools find, what they miss, and a 20-minute manual check.
+    check:
+      prompt: WAVE reports zero errors on your homepage. What can you conclude?
+      options:
+        - text: The tool didn't find the problems it can detect, and a manual check is still needed
+          feedback: Right. In a government test, the best single tool found 41% of known barriers.
+          correct: true
+        - text: The page meets WCAG 2.2 AA
+          feedback: Automated tools can't check many criteria, such as whether alt text is accurate or focus order makes sense.
+        - text: The page is accessible to screen reader users
+          feedback: A clean scan is a good sign. Only testing with a screen reader, ideally by people who use one daily, can tell you that.
+
+practice:
+  intro: Each scenario shows a website decision and three possible responses. Choose one to see how it holds up.
+  scenarios:
+    - title: The 61 errors
+      setup: Renee shows you her WAVE report from the opening case. “Where do I even start?” she asks.
+      options:
+        - text: “Let's group them. I bet a lot of these are the same few problems repeated. Then start with whatever blocks the contact form.”
+          feedback: Grouping turns 61 into something manageable, and starting at the contact form follows the front-door logic from Module 1.
+          best: true
+        - text: “Start at the top of the list and work down.”
+          feedback: The list isn't in order of importance. She could spend an afternoon on decorative images while the contact form stays broken.
+        - text: “Honestly, it might be easier to hire someone.”
+          feedback: Sometimes that's right. Many of these fixes take minutes in her site builder, though, and she'd learn what to watch for.
+    - title: The designer's outline
+      setup: You ask your web designer to bring back the focus outline on links. She says, “It looks messy. Nobody uses the keyboard on a therapy site.”
+      options:
+        - text: “Some of my clients do, and WCAG requires a visible focus indicator at AA. Can we style it to match the site?”
+          feedback: You name the people it helps, the standard, and a solution that respects her design. Focus outlines can be attractive.
+          best: true
+        - text: “You're right, let's leave it off.”
+          feedback: A keyboard user won't be able to tell where they are on your page.
+        - text: “I'll find a plugin that adds it.”
+          feedback: It might work, and it adds a layer to maintain. A line of styling from your designer is simpler.
+    - title: The 2.1 question
+      setup: You take Medicaid. A colleague says, “The HHS rule says 2.1, so 2.2 is just extra work.”
+      options:
+        - text: “2.2 includes almost everything in 2.1, so aiming for 2.2 meets the rule and covers things like target size and login help too.”
+          feedback: Right. You meet the rule's version and get the newer improvements, which matter for client portals.
+          best: true
+        - text: “Then I'll aim for 2.1 only.”
+          feedback: That meets the rule. You'd miss criteria that help clients, such as accessible logins and larger tap targets.
+        - text: “The rule probably requires 2.2 by now.”
+          feedback: Check before assuming. Module 2 covers what the rule names and when its dates apply.
+    - title: The hero video
+      setup: A web designer suggests a silent background video of waves that loops on your homepage, with your tagline over it.
+      options:
+        - text: Ask for a pause button and a still image for people who've set their device to reduce motion, or skip the video
+          feedback: WCAG requires a way to pause moving content that lasts more than five seconds. Motion can also make some people dizzy or nauseated.
+          best: true
+        - text: Accept it, since it's silent and calming
+          feedback: Silent is good. Moving content still needs a way to stop it, and some visitors with vestibular conditions will feel sick.
+        - text: Ask for the video to play faster so it's over sooner
+          feedback: A faster loop doesn't end, and quick motion can be worse.
+    - title: The intake portal login
+      setup: Your new client portal requires clients to type a code from a distorted image before logging in. A client with a brain injury says she's locked out.
+      options:
+        - text: Ask the vendor for another login method and help her in by another route today
+          feedback: WCAG 2.2's Accessible Authentication asks for an alternative to puzzles. You also solve today's problem.
+          best: true
+        - text: Tell her to keep trying
+          feedback: She's told you it doesn't work for her. Trying again won't change that.
+        - text: Give her your own login
+          feedback: That would break confidentiality for every client in your portal.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Who publishes WCAG?
+      options:
+        - {text: The World Wide Web Consortium (W3C), correct: true}
+        - {text: The U.S. Department of Justice}
+        - {text: The American Counseling Association}
+        - {text: Google}
+      explanation: WCAG is a W3C standard. Laws and policies refer to it, but W3C writes it.
+    - prompt: What does Level AA conformance require?
+      options:
+        - {text: "Meeting all Level A and Level AA success criteria", correct: true}
+        - {text: Meeting only the Level AA criteria}
+        - {text: Meeting half of the AAA criteria}
+        - {text: Passing one automated checker}
+      explanation: Each level includes the ones below it.
+    - prompt: Which version of WCAG does the HHS Section 504 web rule name?
+      options:
+        - {text: "2.1", correct: true}
+        - {text: "2.2"}
+        - {text: "2.0"}
+        - {text: "3.0"}
+      explanation: The rule names WCAG 2.1 Level AA. Version 2.2 is newer and includes nearly all of 2.1.
+    - prompt: What does POUR stand for?
+      options:
+        - {text: "Perceivable, Operable, Understandable, Robust", correct: true}
+        - {text: "Predictable, Open, Usable, Readable"}
+        - {text: "Perceivable, Organized, Usable, Responsive"}
+        - {text: "Plain, Operable, Universal, Robust"}
+      explanation: The four principles sit at the top of WCAG.
+    - prompt: What contrast ratio does WCAG 2.2 Level AA require for regular-size text?
+      options:
+        - {text: "At least 4.5:1", correct: true}
+        - {text: "At least 3:1"}
+        - {text: "At least 7:1"}
+        - {text: "At least 2:1"}
+      explanation: Regular text needs 4.5:1. Large text needs 3:1. AAA asks for 7:1.
+    - prompt: Which success criterion is new in WCAG 2.2?
+      options:
+        - {text: 2.5.8 Target Size (Minimum), correct: true}
+        - {text: 1.1.1 Non-text Content}
+        - {text: 2.1.1 Keyboard}
+        - {text: 1.4.3 Contrast (Minimum)}
+      explanation: Target Size, Focus Not Obscured, Redundant Entry, and Accessible Authentication are among the additions.
+    - prompt: What does 2.2.2 Pause, Stop, Hide ask for?
+      options:
+        - {text: A way to pause or hide content that moves on its own for more than five seconds, correct: true}
+        - {text: A pause button on every page}
+        - {text: That videos never play}
+        - {text: That pages load within five seconds}
+      explanation: Carousels and background videos often fail this one.
+    - prompt: Which WCAG level is the reading level criterion?
+      options:
+        - {text: AAA, correct: true}
+        - {text: A}
+        - {text: AA}
+        - {text: It isn't part of WCAG}
+      explanation: Plain language is still worth doing. Module 8 covers it.
+    - prompt: In the 2017 government test of ten automated tools, about what share of known barriers did all the tools find together?
+      options:
+        - {text: About 71%, correct: true}
+        - {text: About 41%}
+        - {text: About 100%}
+        - {text: About 15%}
+      explanation: The best single tool found 41%. Together they found about 71%, which still left many barriers for people to catch.
+    - prompt: Why can't an automated checker confirm that your alt text is good?
+      options:
+        - {text: It can detect whether alt text exists but can't judge whether it describes the image well, correct: true}
+        - {text: It can't read alt text at all}
+        - {text: Alt text isn't part of WCAG}
+        - {text: Checkers only test color}
+      explanation: Judging meaning takes a person. Module 6 covers writing alt text.
+
+case_return:
+  intro: Return to Renee's report with 61 errors.
+  questions:
+    - How would you help Renee sort her errors into a few groups she can understand?
+    - Which of the four principles would you guess most of her errors fall under, based on what you know about her site from Module 1?
+    - What would a 20-minute manual check find that her report missed?
+
+takeaways:
+  - WCAG is a W3C standard organized as four principles, thirteen guidelines, and testable success criteria.
+  - Level AA means meeting every A and AA criterion, and it's the practical target for most sites.
+  - WCAG 2.2 is the newest version. The HHS rule names 2.1, and aiming for 2.2 covers both.
+  - Perceivable, Operable, Understandable, and Robust are four questions you can ask about any page.
+  - The Tab key test takes ten minutes and finds problems that matter.
+  - Automated checkers help, and they miss a lot. Pair them with a short check by hand.
+
+closing: |
+  WCAG can look like a wall of numbers. Underneath, it asks four questions you already know how to ask about your office: can people perceive what's here, use it, understand it, and count on it working? The next module looks at the barriers therapy clients run into most often, and how to fix them without writing any code.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What was it like to use your website with only the keyboard? Where did you get stuck, and how did that feel?
+    - If you tried a screen reader, what surprised you?
+    - Which of the four principles does your site handle best? Which one have you never thought about?
+    - Who built your website, and how will you bring what you've learned to them?
+    - What's one change you can make this week?

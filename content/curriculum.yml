@@ -17,7 +17,7 @@ parts:
     title: Your Website
     blurb: The front door most clients reach first, in plain language and without code.
     modules:
-      - {number: 4, title: WCAG Without Wanting to Cry, subtitle: "Four principles that make the guidelines usable"}
+      - {number: 4, title: WCAG Without Wanting to Cry, subtitle: "Four principles that make the guidelines usable", live: true}
       - {number: 5, title: The Barriers Clients Hit First, subtitle: "Common mistakes on therapy websites, and how to fix them"}
       - {number: 6, title: "Alt Text, Images, and Who Gets Pictured", subtitle: "Describing people with care and consistency"}
       - {number: 7, title: "Fixing Your Site, Platform by Platform", subtitle: "WordPress, Squarespace, and Wix"}
