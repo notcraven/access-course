@@ -9,6 +9,9 @@ Clients don't owe you a disclosure, and many won't make one early. Some have tol
 
 Research on concealable stigmatized identities helps explain why. Quinn and Chaudoir (2009) found that people who expected to be stigmatized for a hidden identity reported more psychological distress. Disclosing, in their framing, is a decision made under that expectation. **When a client says nothing about her chronic pain for six sessions, she may be protecting herself.**
 
+!!! note "A story from Cort"
+    The candle warmers in Anne's apartment made me sick, and I was worried about telling her. Anne is someone I love. If I was that anxious to share it with her, think about how much harder it can be for a client to tell a therapist, given the power dynamics at play.
+
 Therapy adds a power gap. You write the notes, set the fees, and decide when therapy ends. Telling someone with that much say over your care that you need something different is a real risk.
 
 ### Safety Comes First
