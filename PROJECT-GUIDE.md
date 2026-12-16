@@ -38,3 +38,6 @@ A self-paced web course for therapists on accessible practice. It expands Cort C
 
 - HHS compliance dates and rule text (Module 2, Which Laws Apply): HHS has said more changes may come.
 - WebAIM Million figures (Module 1, lesson 5): updated yearly, around March.
+- Disabled access credit and barrier removal deduction amounts (Module 11, lesson 2).
+- Jotform's BAA terms and PAC's current version (Module 9).
+- Payer rules for audio-only and shorter sessions (Modules 13 and 15 point learners to their payers).
