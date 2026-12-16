@@ -9,7 +9,7 @@ Once you have a website and a license, the emails start. *Your site is at risk. 
 
 In April 2025, the Federal Trade Commission (FTC) approved a final order against one overlay company, accessiBe. The company had claimed its product could make any website compliant with WCAG. The FTC alleged those claims were false, misleading, or unsubstantiated. The order requires the company to pay $1 million and bars it from making such claims without evidence (Federal Trade Commission [FTC], 2025).
 
-**An overlay sits on top of your website. The unlabeled form underneath is still unlabeled.** Module 17 will cover vendors and audits, including the questions to ask before you pay for anything.
+**An overlay sits on top of your website. The unlabeled form underneath is still unlabeled.** Module 18 will cover vendors and audits, including the questions to ask before you pay for anything.
 
 ### What to Do This Month
 
