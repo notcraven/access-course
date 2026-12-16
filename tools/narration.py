@@ -47,6 +47,8 @@ SAY_AS_WORD = {
     "ACT": "act", "BIPOC": "bye-pock", "AIDS": "aids", "AND": "and", "SUDS": "suds",
     "DEAR": "dear", "MAN": "man", "MAP": "Map", "GIVE": "give", "FAST": "fast", "TIPP": "tip", "JAMA": "Jama", "SAGE": "Sage", "SAIGE": "Sage", "GLAAD": "Glad", "XIV": "fourteen", "II": "two", "ZIP": "zip",
     "PFLAG": "P-flag", "SAMHSA": "Samsa", "WPATH": "W-path",
+    "WCAG": "W-cag", "AA": "double A", "AAA": "triple A", "WAVE": "wave", "COVID": "Covid", "POUR": "pour",
+    "VPAT": "V-pat", "PIAAC": "pee-ack", "HIPAA": "hippa", "POTS": "pots",
 }
 
 
