@@ -1,0 +1,244 @@
+number: 7
+part: 2
+title: "Fixing Your Site, Platform by Platform"
+subtitle: Where the accessibility settings live in WordPress, Squarespace, and Wix, and what to ask of the tools you don't control.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+
+objectives:
+  - Evaluate a theme or template for accessibility before building on it.
+  - Explain what a theme can and can't do for a site's accessibility.
+  - Add alt text, mark decorative images, and set heading levels in WordPress, Squarespace, or Wix.
+  - Use a platform's built-in checker and complete the manual checks it can't do.
+  - Request and read a vendor's Accessibility Conformance Report for a client portal or scheduling tool.
+  - Decide when a fix needs a developer, and ask a developer how they test for accessibility.
+
+opening: |
+  Priya has a solo practice and a Squarespace site she built herself three years ago, on a weekend, with a template she picked because the photos were pretty. She has no budget for a developer this year.
+
+  After Module 5, she tabbed through her homepage. The focus outline was there, which surprised her. Her headings were a mix of Heading 1 and Heading 3, chosen by size. Her headshot had no alt text, and her office photo was a section background. Her "Book now" button went to a scheduling tool she doesn't control, and she had no idea whether it worked with a keyboard.
+
+  She has one Saturday afternoon. She wants to know what she can fix herself, and what she needs to ask someone else about.
+
+lessons:
+  - slug: lesson-1
+    title: Choosing a theme
+    summary: Why the theme is the foundation, what to look for, and what no theme can do for you.
+    check:
+      prompt: A theme's description says “fully WCAG compliant.” What's the best next step?
+      options:
+        - text: Test the demo with the keyboard and a contrast checker before trusting the claim
+          feedback: Right. A theme can give you a good foundation, and your content still has to be accessible.
+          correct: true
+        - text: Buy it, since it's compliant
+          feedback: WCAG measures content. A theme can't guarantee your finished site will pass.
+        - text: Avoid it, since compliance claims are always false
+          feedback: Some themes are well built. Test it and see.
+  - slug: lesson-2
+    title: WordPress
+    summary: The Accessibility Ready tag, alt text and decorative images, headings, and plugins.
+    check:
+      prompt: You want the same alt text every time you use your headshot in WordPress. Where should you add it?
+      options:
+        - text: In the Media Library, which sets the default whenever you insert the image
+          feedback: Right. Alt text added in a block applies only to that page.
+          correct: true
+        - text: In the image's file name
+          feedback: File names aren't read as alt text.
+        - text: In a caption under the image
+          feedback: A caption is visible text. It's useful, and it isn't the alt text.
+  - slug: lesson-3
+    title: Squarespace
+    summary: Built-in focus and skip links, alt text in image and gallery blocks, background images, and headings.
+    check:
+      prompt: Your office entrance photo is a section background in Squarespace. What's the problem?
+      options:
+        - text: Section backgrounds can't have alt text, so screen reader users miss it
+          feedback: Right. Move it into an image block and describe it.
+          correct: true
+        - text: Background images load too slowly
+          feedback: That might be true, and it isn't the accessibility issue here.
+        - text: There's no problem, since it's decorative
+          feedback: A photo that shows clients what to expect carries information.
+  - slug: lesson-4
+    title: Wix
+    summary: The Accessibility Wizard, what it checks, what it doesn't, and headings and alt text.
+    check:
+      prompt: The Wix Accessibility Wizard finishes with no issues detected. What should you do next?
+      options:
+        - text: Work through its list of manual tasks and do the keyboard check
+          feedback: Right. Wix says the wizard doesn't scan every part of a site.
+          correct: true
+        - text: Add an accessibility statement saying your site is fully compliant
+          feedback: Wix itself says it can't guarantee your site meets accessibility laws.
+        - text: Nothing more
+          feedback: Many real barriers are in the manual tasks the wizard lists for you.
+  - slug: lesson-5
+    title: Beyond your own site
+    summary: Directory profiles, client portals and vendor reports, and when to hire help.
+    check:
+      prompt: A portal vendor sends an Accessibility Conformance Report showing “Supports” for nearly everything. What does that tell you?
+      options:
+        - text: What the vendor says about its own product, which you should check by testing the parts clients use
+          feedback: Right. It's a useful starting point, and it's still the vendor's own claim.
+          correct: true
+        - text: That the portal is certified accessible by the government
+          feedback: An ACR is written by the vendor. It isn't a government certification.
+        - text: Nothing useful
+          feedback: It tells you what the vendor claims and where it admits gaps. Read the remarks.
+
+practice:
+  intro: Each scenario shows a decision about your site or tools and three possible responses. Choose one to see how it holds up.
+  scenarios:
+    - title: Priya's Saturday
+      setup: Priya, from the opening case, has four hours. Which plan makes the best use of them?
+      options:
+        - text: Add alt text to her headshot, move the office photo into an image block, fix her heading levels, and email the scheduling vendor for an ACR
+          feedback: She fixes what she controls and starts the conversation about what she doesn't. That's a full, useful afternoon.
+          best: true
+        - text: Switch to a new template
+          feedback: Her template already has focus outlines. Switching would eat the afternoon and leave the same content problems.
+        - text: Wait until she can afford a developer
+          feedback: Almost everything on her list is fixable without one.
+    - title: The heading sizes
+      setup: Your designer used Heading 4 for your section titles because “Heading 2 is too big.”
+      options:
+        - text: Change them to Heading 2 and adjust the Heading 2 size in the site styles
+          feedback: The outline is right for screen readers, and the page still looks the way you want.
+          best: true
+        - text: Leave them, since it looks right
+          feedback: Screen reader users navigating by heading will find an outline with missing levels.
+        - text: Change them to bold paragraph text
+          feedback: Then they aren't headings at all.
+    - title: The overlay plugin
+      setup: A plugin promises “instant ADA compliance” for $49 a month. A colleague swears by it.
+      options:
+        - text: Skip it and spend the time on your alt text, headings, and contrast
+          feedback: Overlays don't fix what's underneath. Module 2 covers the FTC's action on one company's claims.
+          best: true
+        - text: Install it alongside your other fixes, just in case
+          feedback: Overlays can interfere with the screen readers your clients already use.
+        - text: Install it and skip the other fixes
+          feedback: The barriers would still be there.
+    - title: The directory profile
+      setup: You have 500 characters left on your directory profile.
+      options:
+        - text: Add a sentence that you offer video sessions and forms in other formats, and invite people to say what works for them
+          feedback: You can't change the directory's code. You can tell disabled clients they're welcome to ask.
+          best: true
+        - text: Add more specialties
+          feedback: Specialties help with search. An access sentence helps people decide whether to reach out.
+        - text: Leave it blank
+          feedback: Every word on a profile is a chance to reduce someone's uncertainty.
+    - title: The developer interview
+      setup: You're interviewing a web developer. You ask how they handle accessibility. They say, “I install a plugin that takes care of it.”
+      options:
+        - text: Ask how they test, which WCAG version and level they build to, and whether they test with a keyboard and screen reader
+          feedback: Specific answers show real practice. A plugin alone is a warning sign.
+          best: true
+        - text: Hire them, since they've thought about it
+          feedback: A plugin isn't a testing process.
+        - text: Decide to do it all yourself instead
+          feedback: That may be fine, and some fixes may need a developer later. Keep looking for one who tests.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: According to the WordPress accessibility team, what does WCAG measure?
+      options:
+        - {text: "Content, with the theme acting as a wrapper", correct: true}
+        - {text: Themes only}
+        - {text: Plugins only}
+        - {text: Hosting companies}
+      explanation: A theme gives you a foundation. Your content still has to meet WCAG.
+    - prompt: In the WordPress block editor, what does “Mark as decorative” do?
+      options:
+        - {text: Hides the image from screen readers, correct: true}
+        - {text: Adds a border to the image}
+        - {text: Makes the image a link}
+        - {text: Adds a caption}
+      explanation: Use it only for images that add nothing a reader would miss.
+    - prompt: What does the WP Accessibility plugin's own page say about compliance?
+      options:
+        - {text: It isn't intended to make a site comply with any accessibility guidelines, correct: true}
+        - {text: It guarantees WCAG 2.2 AA}
+        - {text: It guarantees ADA compliance}
+        - {text: It replaces the need for alt text}
+      explanation: It fixes some common problems, and its developer is honest about its limits.
+    - prompt: Which Squarespace feature appears automatically?
+      options:
+        - {text: A keyboard focus outline, correct: true}
+        - {text: Alt text for every image}
+        - {text: Descriptive button text}
+        - {text: Captions for every video}
+      explanation: Squarespace also adds a “Skip to content” link.
+    - prompt: In Squarespace, which images can't have alt text?
+      options:
+        - {text: Section background images, correct: true}
+        - {text: Image blocks}
+        - {text: Gallery block images}
+        - {text: Product images}
+      explanation: Put images that carry information in an image block.
+    - prompt: How do you open the Wix Accessibility Wizard?
+      options:
+        - {text: "Settings, then Accessibility Wizard, then Scan Site", correct: true}
+        - {text: "Pages, then Accessibility"}
+        - {text: It runs automatically when you publish}
+        - {text: It's only available on paid plans}
+      explanation: Then work through its manual tasks too.
+    - prompt: Which is a limit Wix states about its Accessibility Wizard?
+      options:
+        - {text: It doesn't scan every part of a site, correct: true}
+        - {text: It only checks alt text}
+        - {text: It only works on mobile}
+        - {text: It requires a developer}
+      explanation: Custom code and some elements aren't scanned.
+    - prompt: What is an Accessibility Conformance Report?
+      options:
+        - {text: A vendor's own report of how its product meets accessibility standards, correct: true}
+        - {text: A government certification}
+        - {text: A lawsuit filing}
+        - {text: An automated scan of your website}
+      explanation: VPAT is the most common template for writing one.
+    - prompt: What's the best reason to choose a heading level?
+      options:
+        - {text: Its place in the page's outline, correct: true}
+        - {text: The font size you want}
+        - {text: The color you want}
+        - {text: How important the text feels}
+      explanation: Change sizes in your site styles.
+    - prompt: A developer says they handle accessibility by installing a plugin. What does that suggest?
+      options:
+        - {text: They may not have a real testing process, correct: true}
+        - {text: They're an accessibility expert}
+        - {text: Your site will be compliant}
+        - {text: You won't need alt text}
+      explanation: Ask how they test, and which WCAG version and level they build to.
+
+case_return:
+  intro: Return to Priya and her Saturday afternoon.
+  questions:
+    - Which of Priya's problems can she fix in Squarespace herself, and which need someone else?
+    - What would you ask her scheduling vendor, and how would you check the answer?
+    - How should Priya keep her site from drifting back into old habits over the next year?
+
+takeaways:
+  - Your theme is the foundation, and your content is still yours to make accessible.
+  - Test any theme with the keyboard and a contrast checker, whatever its label says.
+  - Each platform puts alt text, decorative settings, and headings in different places, and all three have them.
+  - Built-in checkers help. Finish their manual tasks and do the keyboard check yourself.
+  - Ask vendors for an Accessibility Conformance Report, and test the parts your clients use.
+  - Start where you are, build what you can, and refer out when you need help.
+
+closing: |
+  Most of what makes a site accessible is in your hands, even without code. The last module in this part turns from settings to words: how to write pages that tired, stressed, and neurodivergent readers can take in, and still sound like you.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - What did you learn about your own platform that surprised you?
+    - Which tools in your practice do you rely on but have never tested for accessibility?
+    - Who built your site, and what will you ask them now?
+    - What's a realistic schedule for checking your site again?
+    - How would you know if a client had trouble with your portal or scheduler?

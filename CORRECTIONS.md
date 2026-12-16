@@ -19,6 +19,7 @@ Checked December 16, 2026. "Where" says where the corrected version lives.
 | PAC 2021 | Version dropped; described as a PDF accessibility checker until Module 9 is written | Website First Steps |
 | Alt text should be under 125 characters | WebAIM sets no character limit; a few words to a sentence or two is usually enough | Module 6, lesson 2 |
 | WCAG AA is the standard therapists are expected to meet under the ADA and Section 1557 (Module 2 video) | Same correction as above; noted again where WCAG is taught | Module 4, lesson 1 |
+| Heading levels tell the Tab key where to go next (Module 4 video) | The Tab key moves between links, buttons, and form fields. Headings help screen reader users navigate, and they don't set tab order. | Module 7 leaves the claim out |
 
 ## Still to check when later modules are written
 
