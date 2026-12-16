@@ -1,0 +1,245 @@
+number: 11
+part: 3
+title: The Physical and Sensory Office
+subtitle: Parking, doors, light, sound, scent, and seating, from the client's side of the door.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+legal: true
+
+objectives:
+  - Trace a client's route from arrival to the therapy chair and identify barriers along it.
+  - Explain the ADA's barrier removal duty and how landlords and tenants share it.
+  - Describe the federal tax credit and deduction for access costs.
+  - Adjust light, sound, clutter, and temperature to reduce sensory load.
+  - Make an office fragrance-free and tell clients about it.
+  - Apply the ADA's service animal rules, including the two permitted questions.
+
+opening: |
+  Elena is 46 and autistic, and she gets migraines. It took her three months to book a first appointment, and she's spent the morning rehearsing what she'll say.
+
+  The parking lot is full, so she parks on the street and walks past a loud construction site. The building door is heavy and sticks. The waiting room has a humming fluorescent light, a television tuned to cable news, and a diffuser on the side table puffing lavender into the air.
+
+  By the time the therapist opens the door, Elena's head is pounding and she can barely track the questions. She answers in single words. At the end of the hour, the therapist gently suggests that she may not be ready for therapy yet.
+
+lessons:
+  - slug: lesson-1
+    title: The space before the therapy
+    summary: How the office environment affects clients, walking the route, and showing people what to expect.
+    check:
+      prompt: Why did Elena struggle in her first session?
+      options:
+        - text: The route and waiting room used up her capacity before the session started
+          feedback: Right. Noise, light, and scent were doing their own work on her.
+          correct: true
+        - text: She wasn't ready for therapy
+          feedback: She'd been preparing for months. The environment got in the way.
+        - text: She didn't like the therapist
+          feedback: Nothing suggests that. She never had a fair chance to find out.
+  - slug: lesson-2
+    title: What the ADA asks of an office
+    summary: Readily achievable barrier removal, landlord and tenant responsibilities, and tax help for access costs.
+    check:
+      prompt: Who has ADA responsibilities for a rented therapy office?
+      options:
+        - text: Both the landlord and the tenant, and a lease can divide them
+          feedback: Right. Read your lease.
+          correct: true
+        - text: Only the landlord
+          feedback: Tenants who run a practice there have obligations, too.
+        - text: No one, because it's a private office
+          feedback: A health care provider's office open to the public is covered.
+  - slug: lesson-3
+    title: Light, sound, clutter, and temperature
+    summary: Lamps and dimmers, sound machines and TVs, calmer rooms, and simple comfort options.
+    check:
+      prompt: What's a simple way to make lighting more accessible?
+      options:
+        - text: Use lamps or a dimmer, and ask clients what they'd like
+          feedback: Right. Choice is the accommodation.
+          correct: true
+        - text: Keep the overhead lights on for safety
+          feedback: You can keep enough light to see by and still offer softer options.
+        - text: Turn every light off
+          feedback: Some clients need more light. Ask.
+  - slug: lesson-4
+    title: Scent and fragrance-free offices
+    summary: What one national survey found about fragranced products, and how to go fragrance-free.
+    check:
+      prompt: In Steinemann's 2016 national survey, about what share of adults reported health problems from fragranced products?
+      options:
+        - text: About a third
+          feedback: Right. 34.7% reported at least one adverse health effect.
+          correct: true
+        - text: About 5%
+          feedback: It was much higher.
+        - text: About 90%
+          feedback: It was high. It wasn't that high.
+  - slug: lesson-5
+    title: Service animals, seating, and your walk-through
+    summary: The ADA's service animal rules, chairs and space, the restroom, and a walk-through checklist.
+    check:
+      prompt: A client arrives with a dog, and it isn't obvious what the dog does. What can you ask?
+      options:
+        - text: Whether it's required because of a disability, and what work or task it's trained to do
+          feedback: Right. Those are the two questions.
+          correct: true
+        - text: What the client's disability is
+          feedback: That question isn't allowed.
+        - text: For documentation from a doctor
+          feedback: You can't require documentation.
+
+practice:
+  intro: Each scenario shows a decision about your office and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  scenarios:
+    - title: Elena's session
+      setup: You're Elena's therapist. After she leaves, you notice the diffuser, the TV, and the humming light.
+      options:
+        - text: Remove the diffuser and TV, add a lamp, and reach out to Elena to ask how the space felt and whether she'd like to try again.
+          feedback: You fix what you can and give her a second chance at a first session.
+          best: true
+        - text: Note that she may not be ready for therapy.
+          feedback: That puts the barrier on her. The room was doing a lot of the damage.
+        - text: Wait for her to bring it up.
+          feedback: Many clients won't. Module 3 covered why.
+    - title: The steps at the door
+      setup: Your office has three steps at the entrance and no ramp. The building is owned by someone else.
+      options:
+        - text: Check your lease, talk with your landlord about a ramp, and meanwhile describe the steps on your website and offer video or another meeting place.
+          feedback: You work on the barrier and give clients a real choice now.
+          best: true
+        - text: Assume it's the landlord's problem.
+          feedback: Both of you have responsibilities, and clients are shut out either way.
+        - text: Say nothing on your website, since it might discourage clients.
+          feedback: Clients who can't climb steps need to know before they arrive.
+    - title: The emotional support dog
+      setup: A client asks whether she can bring her emotional support dog to sessions.
+      options:
+        - text: Explain that it isn't a service animal under the ADA, then decide whether you're comfortable welcoming it anyway, and tell her honestly.
+          feedback: You're accurate about the law and thoughtful about the choice.
+          best: true
+        - text: Say yes and ask her to prove the dog is trained.
+          feedback: Emotional support dogs aren't required to have task training, and the question isn't the right one here.
+        - text: Tell her the ADA requires you to allow it.
+          feedback: Under the ADA, dogs whose only role is emotional support don't qualify as service animals.
+    - title: The scented office
+      setup: You share a suite with a colleague who loves scented candles. A client says the smell gives her headaches.
+      options:
+        - text: Thank her, talk with your colleague about a fragrance-free policy for the suite, and offer video sessions until it's settled.
+          feedback: You take the report seriously and give her a way to keep coming.
+          best: true
+        - text: Open a window during her sessions.
+          feedback: That may help a little. The scent is still in the room.
+        - text: Tell her you can't control your colleague.
+          feedback: You may not control everything, but you can ask and offer options.
+    - title: The new office
+      setup: You're about to sign a lease on a second-floor office. The building has no elevator.
+      options:
+        - text: Look for a ground-floor or elevator-access space before you sign.
+          feedback: Choosing an accessible space is much easier than changing an inaccessible one.
+          best: true
+        - text: Sign it and offer video to anyone who can't climb stairs.
+          feedback: Video is a useful option. It shouldn't be the only option for some clients when you could choose otherwise.
+        - text: Sign it and plan to install an elevator later.
+          feedback: That's rarely realistic for a tenant.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What does “readily achievable” mean in the ADA's barrier removal rule?
+      options:
+        - {text: "Easy to do without much difficulty or expense", correct: true}
+        - {text: "Required regardless of cost"}
+        - {text: "Only required in new buildings"}
+        - {text: "Optional for small practices"}
+      explanation: The regulation describes it as easily accomplishable without much difficulty or expense.
+    - prompt: Which is one of the ADA's own examples of barrier removal?
+      options:
+        - {text: "Rearranging furniture", correct: true}
+        - {text: "Buying a new building"}
+        - {text: "Hiring an architect"}
+        - {text: "Installing an elevator"}
+      explanation: The regulation lists rearranging tables, chairs, and other furniture.
+    - prompt: According to DOJ, which businesses can claim the disabled access credit?
+      options:
+        - {text: "Those with 30 or fewer employees or $1 million or less in revenue", correct: true}
+        - {text: "Any business"}
+        - {text: "Only nonprofits"}
+        - {text: "Only businesses with more than 50 employees"}
+      explanation: The deduction is open to businesses of any size. The credit is for small businesses.
+    - prompt: Which costs can count toward the disabled access credit?
+      options:
+        - {text: "Barrier removal, interpreters, and alternate formats", correct: true}
+        - {text: "Rent"}
+        - {text: "Your own continuing education"}
+        - {text: "Website hosting"}
+      explanation: DOJ lists those as eligible costs.
+    - prompt: In Steinemann's 2016 survey, what share preferred fragrance-free health care?
+      options:
+        - {text: "54.8%", correct: true}
+        - {text: "5%"}
+        - {text: "20%"}
+        - {text: "95%"}
+      explanation: Over half preferred fragrance-free health care facilities and professionals.
+    - prompt: Which is a source of fragrance in an office?
+      options:
+        - {text: "All of these: candles, diffusers, and scented cleaning products", correct: true}
+        - {text: "Candles only"}
+        - {text: "Diffusers only"}
+        - {text: "Cleaning products only"}
+      explanation: They all count.
+    - prompt: Under the ADA, what is a service animal?
+      options:
+        - {text: "A dog individually trained to do work or perform tasks for a person with a disability", correct: true}
+        - {text: "Any animal that provides comfort"}
+        - {text: "Any dog with a vest"}
+        - {text: "Any animal with a doctor's letter"}
+      explanation: Dogs whose only role is emotional support don't qualify.
+    - prompt: When can you ask that a service animal be removed?
+      options:
+        - {text: "When it's out of control and the handler doesn't control it, or it isn't housebroken", correct: true}
+        - {text: "When another client is uncomfortable"}
+        - {text: "Whenever you prefer"}
+        - {text: "When the client can't show documentation"}
+      explanation: Those are the two reasons DOJ gives.
+    - prompt: Why offer a firm chair with arms?
+      options:
+        - {text: "Some clients can't get out of low, soft seating without help", correct: true}
+        - {text: "It's required in every office"}
+        - {text: "It looks more professional"}
+        - {text: "It takes up less space"}
+      explanation: Seating choice is part of access.
+    - prompt: What should you do about barriers you can't fix?
+      options:
+        - {text: "Describe them honestly on your website and offer alternatives", correct: true}
+        - {text: "Leave them off your website"}
+        - {text: "Wait for clients to ask"}
+        - {text: "Nothing"}
+      explanation: Clients can plan when they know what to expect.
+
+case_return:
+  intro: Elena left her first session with a headache and a suggestion that she might not be ready for therapy.
+  questions:
+    - Which parts of Elena's route could the therapist have changed? Which could they only have described?
+    - What might Elena's first session have looked like in a quieter, unscented room with a lamp?
+    - How would you reach out to Elena afterward?
+
+takeaways:
+  - Clients go through your office before they meet you. Light, sound, scent, clutter, and temperature all affect how a session goes.
+  - The ADA requires removing barriers in existing offices when it's readily achievable. Landlords and tenants share that duty.
+  - A federal tax credit and a deduction can help with some access costs.
+  - Offer lamps, quiet, comfortable temperatures, and different chairs, and ask clients what works.
+  - Go fragrance-free and say so on your website.
+  - Service animals are dogs trained to do tasks. You can ask two questions, and nothing more.
+
+closing: |
+  This ends Part 3, Getting in the Door. You've followed the client from your paperwork through your policies and into your office. Part 4 moves into the session itself, starting with how you and your client communicate.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  questions:
+    - What did you notice on your walk-through that you'd never seen before?
+    - Which parts of your office did you design for yourself? How might they land for a client?
+    - How do you feel about going fragrance-free? What would you miss?
+    - Has a client ever seemed "not ready" in a way that might have been about the room?
+    - What one change could you make this week?
