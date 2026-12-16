@@ -1,0 +1,246 @@
+number: 3
+part: 1
+title: "Language, Bias, and the Lens You Bring"
+subtitle: How we talk about disability, and what it tells clients before we've said a word about their reason for coming.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+updated: 2026-12-16
+
+objectives:
+  - Explain the difference between person-first and identity-first language, and describe what research shows about who prefers each.
+  - Respond to uncertainty about a client's preferred terms by asking and then mirroring their language.
+  - Identify at least five common phrases that assume how a client experiences disability, and offer neutral alternatives.
+  - Describe three common assumptions clinicians make about disabled clients and how each can show up in session.
+  - Explain why clients often delay disclosing a disability, using research on concealable stigmatized identities.
+  - Revise one piece of your own practice writing, such as a bio or intake form, to remove assumptions about disability.
+
+opening: |
+  Jordan is forty-one. Two years ago she had COVID, and she never fully recovered. She has postural orthostatic tachycardia syndrome now, and on bad days standing up long enough to make coffee takes planning. Her mood has been sinking for months. Her doctor suggested therapy.
+
+  She finds a therapist whose profile says, "I help clients overcome their limitations and get back to a normal life." She almost scrolls past. She books anyway, because he has evening hours and takes her insurance.
+
+  In the first session he's warm and attentive. He calls her "high-functioning, considering." When she describes a crash after a busy weekend, he asks whether she's tried pushing through it a little, since sometimes anxiety makes symptoms feel worse than they are. On the intake form, she left the box next to "Physical limitations" blank.
+
+  She doesn't book a second session. He assumes she wasn't ready for therapy.
+
+lessons:
+  - slug: lesson-1
+    title: The words clients hear first
+    summary: Person-first and identity-first language, what research shows about who prefers each, and how to ask.
+    check:
+      prompt: A new client says, “I'm autistic, so loud waiting rooms are rough for me.” What's the best way to refer to autism with this client?
+      options:
+        - text: Follow her lead and say “autistic”
+          feedback: She's told you her term. Using it shows you were listening, and many autistic adults prefer identity-first language.
+          correct: true
+        - text: “Person with autism,” because person-first language is always more respectful
+          feedback: Person-first language was taught as the respectful default, but this client has already chosen differently. Correcting her word for herself would cost you trust.
+        - text: Avoid the topic unless she brings it up again
+          feedback: She brought it up so you'd know about the waiting room. Leaving it alone can sound like discomfort.
+  - slug: lesson-2
+    title: Phrases that slip out
+    summary: Words that decide how a client feels, functioning labels, everyday disability metaphors, and chart language.
+    check:
+      prompt: You're writing a note about a client who uses a wheelchair and has missed two sessions because the elevator was out. Which wording works best?
+      options:
+        - text: “Client, a wheelchair user, missed two sessions due to the building's elevator outage.”
+          feedback: It's accurate, it names the barrier, and it would read fine if the client saw it.
+          correct: true
+        - text: “Wheelchair-bound client was noncompliant with attendance.”
+          feedback: Both phrases blame the client. The elevator was the problem.
+        - text: “Client, who suffers from paraplegia, was unable to attend.”
+          feedback: “Suffers from” assumes how he feels about his body, and the note never mentions why he couldn't attend.
+  - slug: lesson-3
+    title: The default person in your head
+    summary: Designing for ourselves, three common assumptions about disabled clients, and what it means to be believed.
+    check:
+      prompt: A client who uses a wheelchair comes in to talk about a painful breakup. At the end of the session, you say, “It's really inspiring that you got here today.” What has happened?
+      options:
+        - text: You've praised an ordinary act and moved the focus to her disability
+          feedback: She came about a breakup. Coming to an appointment is ordinary, and treating it as inspiring sets her apart.
+          correct: true
+        - text: You've offered helpful encouragement
+          feedback: It's meant kindly. It's also praise for something she does every day, and it puts her wheelchair at the center of a session about her relationship.
+        - text: Nothing, as long as she smiled
+          feedback: Clients often smile through comments like this. A smile doesn't tell you how it landed.
+  - slug: lesson-4
+    title: Why clients don't tell you
+    summary: Disclosure as risk, why silence often makes sense, and how to invite without requiring.
+    check:
+      prompt: In session six, a client mentions for the first time that she has chronic pain. What does the research in this lesson suggest about how to respond?
+      options:
+        - text: Thank her, ask what would help, and follow through, because the response to a disclosure shapes whether there's another
+          feedback: Your response is part of the disclosure. A good first experience can lower someone's fear of disclosing again.
+          correct: true
+        - text: Ask why she didn't mention it at intake, so you can understand the delay
+          feedback: The question can sound like an accusation. She may have had good reasons, and she can share them if she wants to.
+        - text: Note it in the chart and continue with the session plan
+          feedback: Recording it matters. Moving on without a word can tell her it didn't register.
+  - slug: lesson-5
+    title: Audit your own voice
+    summary: Reading your bio, intake form, and image descriptions the way a disabled client would.
+    check:
+      prompt: Your bio says, “I help clients overcome their limitations and live a normal life.” What's the main problem?
+      options:
+        - text: It frames disability as something to defeat and suggests disabled clients aren't normal
+          feedback: A disabled reader can hear both messages in one sentence. “Build a life that works for you” keeps the hope without either one.
+          correct: true
+        - text: It's too long for a bio
+          feedback: Length isn't the issue. Twelve words can still tell a reader they don't belong.
+        - text: It should say “special needs” instead of “limitations”
+          feedback: That swaps one problem for another. Many disabled people find “special needs” patronizing.
+
+practice:
+  intro: Each scenario shows a moment from practice and three possible responses. Choose one to see what it communicates.
+  scenarios:
+    - title: The correction
+      setup: You've been saying “person with deafness” in sessions with Ruth, 52. Today she says, “I'm Deaf. Capital D, if you're writing it down.”
+      options:
+        - text: “Thank you for telling me. I'll use that.”
+          feedback: Short and complete. You accept the correction without making her manage your embarrassment, and then you follow through.
+          best: true
+        - text: “I'm so sorry. I was taught person-first language was more respectful, and I really didn't mean anything by it.”
+          feedback: The apology is sincere, and it's long. Now Ruth is reassuring you. A brief thanks and a change in your wording does more.
+        - text: “Can you explain the difference between Deaf and deaf?”
+          feedback: It's a fair question, and you can look it up. Asking her to teach it right after she corrected you puts more work on her.
+    - title: The consultation note
+      setup: In peer consultation, a colleague describes a client as “really high-functioning for someone with ADHD.” Others nod.
+      options:
+        - text: “What does that look like for her day to day? I'm curious what she still finds hard.”
+          feedback: You move the group from a label to specifics without lecturing. The answer will likely show something the label was hiding.
+          best: true
+        - text: Say nothing, since it's a common phrase and everyone knows what she means
+          feedback: Everyone thinks they know. The label can hide the struggles that brought the client in.
+        - text: “We really shouldn't use functioning labels. They're ableist.”
+          feedback: You may be right, and the group may get defensive. A question can make the same point and keep people talking.
+    - title: The skeptical supervisor
+      setup: Your supervisor reviews a case. Your client, Jordan, has long COVID. Your supervisor says, “Have you considered that a lot of this might be health anxiety?”
+      options:
+        - text: “It's worth keeping in mind. Her symptoms are documented by her doctors, though, and I want to work with how the illness affects her mood without implying it's in her head.”
+          feedback: You stay open to the question and hold onto the client's reality. Anxiety and a physical illness can exist together.
+          best: true
+        - text: “Good point. I'll start exploring whether she's catastrophizing her symptoms.”
+          feedback: Jordan has likely heard this from other providers. Leading with it may end the therapy.
+        - text: “That's medical gaslighting.”
+          feedback: The concern is valid, and calling it that in supervision may close the conversation. Explain what you're seeing instead.
+    - title: The intake form
+      setup: Your group practice is revising its intake form. A colleague suggests adding “Do you have a disability? Yes / No” so clinicians know in advance.
+      options:
+        - text: Suggest asking everyone what would make sessions easier to attend or take part in, with examples and a note that it's optional
+          feedback: You get more useful information, and clients don't have to label themselves on a form before they've met anyone.
+          best: true
+        - text: Agree, since it's a simple way to find out
+          feedback: It's simple, and many disabled clients will check “No.” The answer also doesn't tell you what anyone needs.
+        - text: Leave disability off the form entirely
+          feedback: Then the client has to bring it up on their own. An optional question about access makes it easier.
+    - title: The website photo
+      setup: You're adding alt text to your homepage. One photo shows a Black man reading in an armchair. Another shows a white woman on a walk. You've written “Black man reading in an armchair” and “Woman walking on a trail.”
+      options:
+        - text: Describe both people the same way, either naming race for both or for neither, based on what the image is for
+          feedback: Consistency is the fix. Module 6 covers when identity belongs in a description at all.
+          best: true
+        - text: Leave it, since you're showing that your practice is diverse
+          feedback: The intent is good. Naming race for one person and not the other still treats white as the default.
+        - text: Remove the photo of the Black man to avoid the issue
+          feedback: That removes representation that clients may be looking for. The description is what needs changing.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Which is an example of identity-first language?
+      options:
+        - {text: “An autistic adult”, correct: true}
+        - {text: “A person with autism”}
+        - {text: “A person who has autism spectrum disorder”}
+        - {text: “Someone on the spectrum”}
+      explanation: Identity-first language names the disability as part of who someone is.
+    - prompt: What does APA Style say about person-first and identity-first language?
+      options:
+        - {text: "Both are acceptable, and you should follow a group's or a person's preference when you know it", correct: true}
+        - {text: Person-first language is required in all psychological writing}
+        - {text: Identity-first language is required in all psychological writing}
+        - {text: Neither should be used}
+      explanation: APA Style calls both fine choices overall and suggests using the language people use for themselves.
+    - prompt: In the U.S. survey by Taboas and colleagues, what did autistic adults prefer?
+      options:
+        - {text: Identity-first language, correct: true}
+        - {text: Person-first language}
+        - {text: No preference either way}
+        - {text: Clinical terms such as “ASD”}
+      explanation: Autistic adults overwhelmingly preferred identity-first terms. Professionals were more likely to use person-first ones.
+    - prompt: According to the National Association of the Deaf, how do most in the Deaf community view the term “hearing-impaired”?
+      options:
+        - {text: It's no longer accepted by most in the community, correct: true}
+        - {text: It's the preferred formal term}
+        - {text: It's preferred over “hard of hearing”}
+        - {text: It's accepted in writing but not in speech}
+      explanation: NAD says the term focuses on what people can't do, and recommends asking people how they identify.
+    - prompt: Which phrase does APA Style recommend instead of “wheelchair-bound”?
+      options:
+        - {text: Wheelchair user, correct: true}
+        - {text: Confined to a wheelchair}
+        - {text: Wheelchair-dependent}
+        - {text: Person suffering from immobility}
+      explanation: A wheelchair is a tool for getting around. “Bound” and “confined” describe it as a trap.
+    - prompt: What did Alvares and colleagues find about IQ and everyday functioning in autistic children without intellectual disability?
+      options:
+        - {text: IQ was a weak predictor of everyday adaptive skills, correct: true}
+        - {text: IQ predicted everyday skills almost perfectly}
+        - {text: Everyday skills were higher than IQ scores}
+        - {text: There was no difference between groups}
+      explanation: Adaptive skills fell well below IQ, and the authors recommended dropping the term “high-functioning autism.”
+    - prompt: Which of these is an example of treating ordinary life as inspiring?
+      options:
+        - {text: Telling a client who uses a wheelchair that it's brave of her to come to session, correct: true}
+        - {text: Asking a client what would make sessions easier}
+        - {text: Using a client's own words for their disability}
+        - {text: Writing “wheelchair user” in a note}
+      explanation: Praising someone for doing something ordinary sets them apart and centers the disability.
+    - prompt: What did Quinn and Chaudoir find among people with concealable stigmatized identities?
+      options:
+        - {text: Expecting to be stigmatized was linked to more psychological distress, correct: true}
+        - {text: Concealing an identity had no relationship to distress}
+        - {text: People always disclosed to health care providers first}
+        - {text: Disclosure always improved well-being}
+      explanation: Anticipated stigma predicted distress. Disclosure decisions are made with that expectation in the background.
+    - prompt: Why ask every client about access needs, instead of only those who seem disabled?
+      options:
+        - {text: "Many disabilities aren't visible, and asking everyone avoids singling anyone out", correct: true}
+        - {text: The law requires it on every intake form}
+        - {text: It reduces the length of the intake form}
+        - {text: It lets you skip the conversation later}
+      explanation: Asking everyone normalizes the question. It's also worth asking again once trust has grown.
+    - prompt: A client corrects your term for her disability. What's the best response?
+      options:
+        - {text: Thank her and use her term from then on, correct: true}
+        - {text: Explain why you chose your term}
+        - {text: Apologize at length so she knows you meant well}
+        - {text: Ask her to explain the history of the term}
+      explanation: A short thanks and a change in your wording is what she'll remember.
+
+case_return:
+  intro: Return to Jordan's first and only session.
+  questions:
+    - Which words in the therapist's profile, and in the session itself, might have told Jordan she wasn't understood?
+    - How could the therapist have asked about her illness without suggesting it was anxiety?
+    - What could his intake form have asked instead of “Physical limitations”?
+
+takeaways:
+  - Person-first and identity-first language are both in wide use. Listen for the client's words and use them.
+  - Many autistic and Deaf adults prefer identity-first terms, often in contrast to the professionals who serve them.
+  - Phrases like “suffers from,” “wheelchair-bound,” and “high-functioning” decide things the client hasn't told you.
+  - Most of us design for people like ourselves. Ask who you pictured, and who you left out.
+  - Clients often wait to disclose because past disclosures went badly. Make it safer, and respond well when it happens.
+  - Revise one page or form this week, and thank clients who correct you.
+
+closing: |
+  Language is one of the first things clients use to decide whether you'll understand them. You'll get some of it wrong, and that's expected. What matters is whether you notice, listen, and change. Part 2 turns to the place many clients meet you first, your website, starting with the guidelines that define what an accessible site is.
+
+reflection:
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  questions:
+    - Which terms for disability did you learn in training? Have any of them changed for you since?
+    - Think of a phrase you use often in notes or consultation. How would it read to the client it describes?
+    - When you made your intake form, who did you picture filling it out?
+    - Have you ever kept something about yourself from a provider? What would have made it easier to say?
+    - Which sentence on your website would you most like to rewrite after this module?

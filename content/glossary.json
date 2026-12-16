@@ -41,6 +41,11 @@
    "context": "Pale gray on white usually fails. Website First Steps shows how to check yours."
   },
   {
+   "term": "Disclosure",
+   "definition": "A client telling a provider about a disability, illness, or other part of their identity that others can't see.",
+   "context": "Module 3 covers why clients often wait, and how your response shapes what they tell you next."
+  },
+  {
    "term": "Effective communication",
    "definition": "The ADA's standard for communicating with people with disabilities: it has to work as well as it does for other people.",
    "context": "A notepad might work for rescheduling and fail for therapy. See Module 2."
@@ -51,6 +56,16 @@
    "context": "Without one, a person using a keyboard can't tell where they are on your site."
   },
   {
+   "term": "Functioning labels",
+   "definition": "Shorthand such as “high-functioning” and “low-functioning” that sums up a person's abilities in one word.",
+   "context": "Module 3 explains why these labels predict poorly and how to describe specific support needs instead."
+  },
+  {
+   "term": "Identity-first language",
+   "definition": "Language that names a disability as part of who someone is, such as “disabled person,” “autistic adult,” or “Deaf woman.”",
+   "context": "Many autistic and Deaf adults prefer it. Module 3 covers how to tell what a client prefers."
+  },
+  {
    "term": "Impairment",
    "definition": "In the social model, a physical, sensory, intellectual, or mental health difference, considered apart from the barriers around it.",
    "context": "See Module 1 for the model and for criticism of it."
@@ -59,6 +74,11 @@
    "term": "Overlay",
    "definition": "An add-on that places accessibility options, such as text size or contrast buttons, on top of an existing website.",
    "context": "It doesn't repair the site underneath. See Module 2."
+  },
+  {
+   "term": "Person-first language",
+   "definition": "Language that puts the person before the disability, such as “person with a disability” or “person with autism.”",
+   "context": "Many clinicians were taught it as the respectful default. Module 3 explains why some clients would rather you didn't use it."
   },
   {
    "term": "Screen reader",
