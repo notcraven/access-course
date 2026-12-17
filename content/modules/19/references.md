@@ -10,6 +10,8 @@ Overlay Fact Sheet. (n.d.). *Overlay fact sheet*. https://overlayfactsheet.com/e
 
 Requirements for web and mobile accessibility, 45 C.F.R. § 84.84 (2026). https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I
 
+Taylor, J. (2025, January 3). *2024 digital accessibility lawsuit report released: Insights for 2025*. UsableNet. https://blog.usablenet.com/2024-digital-accessibility-lawsuit-report-relased-insights-for-2025
+
 U.S. Department of Justice. (2022, March 18). *Guidance on web accessibility and the ADA*. https://www.ada.gov/resources/web-guidance/
 
 W3C Web Accessibility Initiative. (2024a). *Involving users in evaluating web accessibility* (S. L. Henry, Ed.). https://www.w3.org/WAI/test-evaluate/involving-users/
