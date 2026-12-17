@@ -22,6 +22,9 @@ Checked December 16, 2026. "Where" says where the corrected version lives.
 | Heading levels tell the Tab key where to go next (Module 4 video) | The Tab key moves between links, buttons, and form fields. Headings help screen reader users navigate, and they don't set tab order. | Module 7 leaves the claim out |
 | Jotform needs the Gold or Enterprise plan for HIPAA, and Settings > Form Settings > Enable Accessibility | Jotform's help page (Dec 2, 2026) says a BAA is available once HIPAA features are on; plan names and the accessibility setting couldn't be confirmed, so they're left out | Module 9, lesson 2 |
 | PAC 2021 | The current PAC is PAC 2026 (beta as of October 2025), from axes4 | Module 9, lesson 3 |
+| Overlays "have even led to more lawsuits, not fewer" | Left out. No primary source found. Module 18 cites the FTC order and the Overlay Fact Sheet instead. | Module 18, lesson 1 |
+| Overlays make things worse for screen reader and keyboard users | Left out as a general claim. Module 18 cites the Overlay Fact Sheet's statements, including its privacy concern. | Module 18, lesson 1 |
+| Sample accessibility statement: commitment, "strive to meet WCAG 2.2 AA," email | Kept as the minimum (it matches W3C guidance) and expanded with known limitations, testing done, more than one contact method, response time, and a review date. Warns against "fully conforms" claims without testing. | Module 19, lesson 4 |
 
 ## Still to check when later modules are written
 
