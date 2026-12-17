@@ -1,23 +1,34 @@
-## Pacing and Structure
+## Choosing a Platform
 
 !!! keypoints "Key points"
-    - A short agenda at the start helps clients follow the session.
-    - Cover fewer topics, and slow down.
-    - Build in breaks before they're needed.
+    - The platform has to work by keyboard, with screen readers, and with captions.
+    - Ask vendors for their accessibility documentation.
+    - Test the client side yourself.
 
-A predictable structure lowers cognitive load. You don't have to turn therapy into a lecture. A sentence at the start does a lot: "Today I thought we'd check in on the week, then spend most of our time on the conversation with your sister. Does that work?"
+Your telehealth platform is part of your practice, the same way your intake form is. If it doesn't work for a client, the session doesn't happen.
 
-Cover fewer topics, and give each one more time. Speak a little more slowly than you might, and pause after important points. **If you notice a client glazing over, stop and check in.** Offer breaks before the client has to ask for one, and normalize them: "Let's take two minutes. Stand up, stretch, get water if you'd like."
+Look for keyboard access, screen reader support, built-in captions, and a way to give an interpreter a large, stable video window. Many vendors publish accessibility conformance reports, often called VPATs. Zoom, for example, lists VPATs for its main products on its accessibility page and says its meetings support keyboard use, screen readers, automatic captions, and spotlighting an interpreter (Zoom, n.d.). **Ask your vendor for its report on the client side, since that's the part your clients use.**
 
-### Check Your Explanations
+A report tells you what the vendor claims. Testing tells you what happens. Lesson 13.5 walks through a test you can do yourself.
+
+### The Join Process
 
 !!! keypoints "Key points"
-    - Teach-back means asking the client to say in their own words what they'll do.
-    - It checks how well you explained, and it doesn't test the client.
-    - Use it for anything important.
+    - Every step between the link and the session is a chance to lose a client.
+    - Waiting rooms, downloads, and time limits all add friction.
+    - Send plain written instructions with every link.
 
-Teach-back is a method from health literacy work. The Agency for Healthcare Research and Quality describes it as asking patients to state "in their own words" what they need to know or do. It stresses that "you are checking how well you explained something, not testing the patient" (Agency for Healthcare Research and Quality [AHRQ], n.d.).
+The join process is often the weakest point. A client clicks a link, lands on a page, is asked to download an app or allow camera access, enters a waiting room, and waits. Each step can trip someone up: an unlabeled button for a screen reader user, a timeout for someone who types slowly, or a cluttered page for someone with a brain injury.
 
-In therapy, it might sound like: "I want to make sure I explained this well. When you get home, how would you describe the plan for this week?" **If the client can't say it back, explain it differently.**
+Make it as short as your platform allows. Then write plain instructions and send them with each link:
 
-Teach-back is especially useful for safety plans, homework, and anything you'll build on next session.
+!!! note "Sample join instructions"
+    Your session is Tuesday at 2:00 p.m.
+
+    1. About 5 minutes before, open this link: [link]
+    2. If it asks, allow your camera and microphone.
+    3. You'll see a waiting screen. I'll let you in at 2:00.
+
+    If anything doesn't work, call or text me at [number] and we'll switch to phone.
+
+**The last line matters most.** A client who knows there's a backup is less likely to give up.

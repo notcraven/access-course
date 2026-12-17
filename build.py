@@ -199,7 +199,7 @@ PAGE_DESCRIPTIONS = {
     "start-here.html": "What Access Is Ethical covers, who it's for, how it handles law and evidence, and how to use the modules, reading settings, and saved progress.",
     "index.html": "A self-paced course for therapists on building a practice disabled clients can find, enter, and use.",
     "capstone.html": "A capstone case for therapists: one client, Marcus, followed from finding a practice's website through months of therapy, with questions at each stage and sample responses drawn from the course.",
-    "final-assessment.html": "The Access Is Ethical final assessment: 38 questions across all 19 modules on building an accessible therapy practice.",
+    "final-assessment.html": "The Access Is Ethical final assessment: 40 questions across all 20 modules on building an accessible therapy practice.",
     "accessibility.html": "How Access Is Ethical is built and tested for accessibility, its known limitations, and how to report a barrier.",
     "which-laws-apply.html": "A plain-language worksheet for therapists: how the ADA, Section 504, and Section 1557 apply to a private practice, with current compliance dates.",
     "website-first-steps.html": "First accessibility fixes for therapy websites on WordPress, Squarespace, and Wix, with a ten-minute keyboard and contrast check.",

@@ -1,39 +1,28 @@
-## Listening and Responding
+## Keeping It Up
 
 !!! keypoints "Key points"
-    - Make it easy to tell you about a barrier.
-    - Respond quickly, and offer another way in while you fix it.
-    - Log every report.
+    - Accessibility slips when sites change.
+    - Check again after any change, and on a regular schedule.
+    - Keep a dated log.
 
-Your statement invites feedback, so be ready for it. Give more than one way to reach you, and say how quickly you'll respond.
+A site that passed an audit last year may not pass today. Platform updates, a new plugin, a new form, or a new page can each bring new barriers.
 
-When someone reports a barrier, use what Module 17 covered: thank them, offer another way to get what they need right away, fix what you can, and tell them what you changed. **A barrier report is free consulting from the person who knows the problem best.**
+In the first version of this course, I suggested checking every three to six months, and any time you add a page, change templates, upload forms, or install a plugin. That's a good rhythm. **Rerun your checks after every change that clients will see.**
 
-Add each report to your log with the date, what was reported, what you did, and when.
-
-### Reviewing on a Schedule
-
-!!! keypoints "Key points"
-    - Review the whole plan at least once a year.
-    - Check the website more often, and after changes.
-    - Update the date on your statement each time.
-
-Set two kinds of reminders. Check your website every three to six months and after any change, as Module 18 suggested. Then, once a year, go through the whole plan: the inventory, priorities, legal dates, vendor promises, and your statement.
-
-**Change the "last reviewed" date on your statement only when you've actually reviewed it.** A date from three years ago tells visitors something too.
+Keep the log from Module 2 going. Note the date, what you checked, what you found, and what you fixed. If you hire an auditor, keep their report with it.
 
 ### Your Homework
 
 !!! keypoints "Key points"
-    - Write a first draft of your plan.
-    - Write or revise your accessibility statement.
-    - Put your review dates on the calendar.
+    - Sort the accessibility emails you've received.
+    - Write your questions for any vendor.
+    - Put recurring checks on your calendar.
 
 This week:
 
-1. Make the inventory table from Lesson 2 and fill in what you know.
-2. Pick three items to fix first, with a date for each.
-3. Draft your accessibility statement from the sample in Lesson 4, using only what's true.
-4. Put a website check on your calendar every three to six months, and a full plan review once a year.
+1. Find the accessibility sales emails in your inbox. For each one, note which red flags from Lesson 3 it shows.
+2. If you have an overlay, test your site with it turned off and write down what's still broken.
+3. Copy the six questions from Lesson 3 somewhere you'll find them.
+4. Put a recurring check on your calendar, every three to six months.
 
-**Then fix one thing, and write down that you did.**
+**Then decide whether you need outside help, and for what.** Module 20 brings all of this together into a written plan.

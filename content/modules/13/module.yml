@@ -1,245 +1,249 @@
 number: 13
 part: 4
-title: Accessible Telehealth
-subtitle: What video opens up for disabled clients, and the barriers it brings with it.
-time: About 40 to 60 minutes (15 to 20 reading, 25 to 40 practice and reflection)
+title: Communication Access
+subtitle: Interpreters, captions, AAC, and alternative formats in the therapy room.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
 updated: 2026-12-16
 legal: true
 
 objectives:
-  - Describe the access benefits and new barriers that telehealth brings.
-  - Summarize what HHS and DOJ have said about disability law and telehealth.
-  - Evaluate a telehealth platform and its join process for accessibility.
-  - Set up interpreters and captions on video so clients can use them.
-  - Offer phone, camera-off, and text options, and plan for privacy.
-  - Test your own telehealth setup by keyboard and with a screen reader.
+  - Describe the range of ways Deaf, hard-of-hearing, and DeafBlind clients communicate.
+  - Explain what makes an interpreter qualified and how to work with one in session.
+  - State the ADA's rules on family members interpreting and on video remote interpreting.
+  - Compare live captioning (CART) with automatic captions for therapy.
+  - Adjust pace and turn-taking for clients who use AAC.
+  - Provide session materials in formats that work for blind and low-vision clients.
 
 opening: |
-  Theo is 52 and blind. He's used the JAWS screen reader for twenty years and is faster with it than most people are with a mouse. His therapist switched to telehealth last month and emailed him a link.
+  *Content note: this case mentions a car crash and panic attacks.*
 
-  The link opens a page with a button JAWS reads as "button, graphic 47." He tabs around and finds nothing else useful. After a few minutes the page says the session link has expired. He calls the office and leaves a message.
+  Malik is 38 and Deaf. ASL is his first language. He's been having panic attacks since a car crash in the spring, and his doctor referred him to a therapist who said yes, she'd arrange an interpreter.
 
-  His therapist calls back an hour later, apologetic and a little puzzled. "Just click the green button," she says. "It's right in the middle."
+  On the day, the therapist sets a laptop on the coffee table and connects to a video interpreting service. The picture freezes every few seconds. When it moves, the interpreter is a small square, and she keeps asking Malik to repeat himself because she can't see his hands.
+
+  Twenty minutes in, Malik is trying to describe the moment the other car hit his. The screen freezes again. The therapist slides a legal pad across the table and says, slowly and loudly, "Let's just write."
+
+  Malik writes, "I'm fine," and checks the time.
 
 lessons:
   - slug: lesson-1
-    title: What video opens up
-    summary: The barriers telehealth removes, the ones it adds, and what HHS and DOJ have said about the law online.
+    title: Who comes through the door
+    summary: Deaf, hard of hearing, late-deafened, and DeafBlind clients, ASL as a language, and asking well.
     check:
-      prompt: According to the 2022 HHS and DOJ guidance, what would a blanket policy refusing telehealth to patients with intellectual disabilities be?
+      prompt: Why might writing notes back and forth fall short for a Deaf client whose first language is ASL?
       options:
-        - text: A violation of disability law
-          feedback: Right. The guidance uses that example.
+        - text: Written English may be a second language for them
+          feedback: Right. ASL has its own grammar, and English is a different language.
           correct: true
-        - text: A reasonable safety precaution
-          feedback: The guidance says otherwise. Individual needs call for individual answers.
-        - text: Required by HIPAA
-          feedback: HIPAA has no such rule.
+        - text: Deaf people can't read
+          feedback: That's false. Reading in a second language under stress is a different matter.
+        - text: Notes are always fine for therapy
+          feedback: Notes can work for logistics. Therapy needs more.
   - slug: lesson-2
-    title: Platforms and joining
-    summary: What to look for in a platform, asking for accessibility reports, and making the join process short and clear.
+    title: Working with interpreters
+    summary: Qualified interpreters, certification, Deaf interpreters, session habits, family members, and VRI standards.
     check:
-      prompt: What went wrong for Theo?
+      prompt: What did the VRI setup in Malik's session fail to provide?
       options:
-        - text: The join button had no useful name for his screen reader, and the link timed out
-          feedback: Right. Both are platform and process barriers.
+        - text: Real-time video with an image large enough to show the interpreter's face, arms, hands, and fingers
+          feedback: Right. Those are part of the ADA's VRI standards.
           correct: true
-        - text: He didn't try hard enough
-          feedback: He's an expert screen reader user. The page didn't give him what he needed.
-        - text: Blind clients can't use telehealth
-          feedback: They can, when the platform works with screen readers.
+        - text: A written transcript
+          feedback: That's a different service.
+        - text: A family member to back it up
+          feedback: Relying on family members is limited, and a poor fit for therapy.
   - slug: lesson-3
-    title: Interpreters and captions on video
-    summary: Letting interpreters join, giving them a large view, testing ahead, and captions on calls.
+    title: Captioning
+    summary: CART, automatic captions and their limits, and planning access for groups.
     check:
-      prompt: What should you do before an interpreted video session?
+      prompt: When are automatic captions most likely to cause a clinical problem?
       options:
-        - text: Run a short test call with the interpreter
-          feedback: Right. Check camera, lighting, connection, and a backup plan.
+        - text: When they mis-caption something important, like a disclosure about medication or suicide
+          feedback: Right. Errors in high-stakes moments matter most.
           correct: true
-        - text: Ask the client to find an interpreter
-          feedback: Providers can't require clients to bring their own.
-        - text: Nothing, it'll work out
-          feedback: Video interpreting fails in predictable ways. Test it.
+        - text: Never, since they're accurate
+          feedback: They still make mistakes, especially with names and specialized words.
+        - text: Only in groups
+          feedback: Groups make errors more likely, and they can happen one-on-one too.
   - slug: lesson-4
-    title: Phone, camera off, text, and privacy
-    summary: Phone sessions, camera-off options, secure chat, and privacy at home.
+    title: AAC and speech disabilities
+    summary: What AAC is, time and turn-taking, support people, relay, and text options.
     check:
-      prompt: A client with chronic migraine asks to do sessions by phone. What's the best response?
+      prompt: A client using a speech-generating device pauses mid-sentence. What should you do?
       options:
-        - text: Agree, treat it as a full session, and check how your payer covers it
-          feedback: Right. Phone can be the most accessible option.
+        - text: Wait, unless you've agreed together that guessing is OK
+          feedback: Right. Guessing wrong makes them start over.
           correct: true
-        - text: Insist on video so you can see her
-          feedback: Video may be the barrier.
-        - text: Refuse, since phone isn't real therapy
-          feedback: For some clients, phone is what makes therapy possible.
+        - text: Finish the sentence for them to save time
+          feedback: That can derail what they were going to say.
+        - text: Ask their support person what they meant
+          feedback: Talk to the client.
   - slug: lesson-5
-    title: Your end of the call, and your homework
-    summary: Lighting, sound, describing shared screens, and testing your own setup.
+    title: Blind and low-vision clients, and your homework
+    summary: Session materials in other formats, narrating what you do, and preparing before the first request.
     check:
-      prompt: Why light your face from the front?
+      prompt: You use a feeling wheel in session. A client is blind. What's the best approach?
       options:
-        - text: So clients who lipread or follow expressions can see you clearly
-          feedback: Right. Backlighting turns your face into a shadow.
+        - text: Read the options aloud or send it as accessible text, after asking what works
+          feedback: Right. The tool still works in another format.
           correct: true
-        - text: It looks more professional
-          feedback: Maybe, and access is the main reason.
-        - text: It improves internet speed
-          feedback: Lighting doesn't affect the connection.
+        - text: Skip the exercise
+          feedback: It can still be useful. Change the format.
+        - text: Describe it as "a colorful wheel" and move on
+          feedback: The value is in the words on it.
 
 practice:
-  intro: Each scenario shows a telehealth decision and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  intro: Each scenario shows a communication decision and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
   scenarios:
-    - title: Theo's callback
-      setup: You're Theo's therapist. He's just told you the button is unlabeled and the link expired.
+    - title: Malik's session
+      setup: You're Malik's therapist. The VRI keeps freezing.
       options:
-        - text: Apologize, hold today's session by phone, and test the platform with a screen reader before your next video session.
-          feedback: You keep the session and fix the barrier.
+        - text: Pause, apologize, reschedule with an in-person interpreter as soon as possible, and don't charge for the session.
+          feedback: You stop a session that isn't working and fix the access before going on.
           best: true
-        - text: Tell him where the green button is.
-          feedback: He can't see it, and his screen reader can't name it.
-        - text: Suggest he ask someone sighted to help him join.
-          feedback: That puts the fix on him and brings another person into his therapy.
-    - title: The platform choice
-      setup: You're choosing between two telehealth platforms. One is cheaper. The other has a current accessibility report and built-in captions.
+        - text: Keep going in writing.
+          feedback: Malik is describing a trauma in his second language. That's a lot to ask.
+        - text: Ask Malik to bring his sister next time to interpret.
+          feedback: You can't require that, and it would change what he can say.
+    - title: The certification question
+      setup: An agency offers you an interpreter who “knows a lot of sign” and costs less.
       options:
-        - text: Ask the cheaper one for its accessibility report and test both before deciding.
-          feedback: You base the choice on evidence and test what clients will use.
+        - text: Ask whether they're certified and have mental health experience, and choose a qualified interpreter.
+          feedback: The ADA requires qualified interpreters, and therapy needs the skill.
           best: true
-        - text: Choose the cheaper one.
-          feedback: You may end up paying for it in lost clients or workarounds.
-        - text: Choose whichever looks nicer.
-          feedback: Looks don't tell you whether it works with a screen reader.
-    - title: The interpreter square
-      setup: In an interpreted video session, the interpreter's video is a tiny tile in the corner.
+        - text: Take the cheaper one.
+          feedback: Knowing some sign isn't the same as interpreting effectively and accurately.
+        - text: Learn some sign yourself and skip the interpreter.
+          feedback: Learning some ASL is a kind gesture. It won't replace a qualified interpreter.
+    - title: The auto captions
+      setup: A hard-of-hearing client says auto captions on video are fine for most sessions, but she's about to talk about her abuse history.
       options:
-        - text: Pause and pin, spotlight, or move the interpreter's video so the client can see it clearly.
-          feedback: The interpreter has to be readable for the session to work.
+        - text: Offer to book CART for those sessions, and keep auto captions for the rest.
+          feedback: You follow her lead and match the tool to the stakes.
           best: true
-        - text: Keep going, since the interpreter is there.
-          feedback: Being present isn't the same as being visible.
-        - text: Switch to typing in the chat.
-          feedback: That changes the language of the session. Fix the view.
-    - title: The camera
-      setup: A client with fibromyalgia keeps apologizing for looking tired on camera.
+        - text: Tell her auto captions are good enough.
+          feedback: She's told you they might not be for this.
+        - text: Suggest she write it down instead.
+          feedback: That changes how she can tell her story.
+    - title: The support person
+      setup: A client who uses AAC comes with a support worker. You notice you keep making eye contact with the worker.
       options:
-        - text: Tell her she's welcome to turn her camera off anytime, and ask how she'd like to check in when she does.
-          feedback: You remove a demand and keep a way to stay connected.
+        - text: Turn to the client, ask them directly, and wait for their answer.
+          feedback: The session is with your client.
           best: true
-        - text: Reassure her that she looks fine.
-          feedback: Kind, and it doesn't remove the effort of being on camera.
-        - text: Ask her to keep it on so you can read her body language.
-          feedback: That may be useful to you. It costs her.
-    - title: The shared house
-      setup: A client who lives in a group home keeps whispering during video sessions.
+        - text: Keep going. The worker knows the client well.
+          feedback: Talking past someone tells them who matters in the room.
+        - text: Ask the worker to leave.
+          feedback: The client may need help with the device. Ask the client what they want.
+    - title: The worksheet
+      setup: A low-vision client says your thought record worksheet is too small to read, even zoomed.
       options:
-        - text: Ask whether she can be overheard, and work out options like headphones, chat, or a different time.
-          feedback: You treat privacy as an access need.
+        - text: Ask what format works, and send an accessible digital version or large print before the next session.
+          feedback: You consult the client and deliver in a usable format.
           best: true
-        - text: Ask her to speak up.
-          feedback: She may be whispering for a reason.
-        - text: Ask the staff to give her privacy without asking her first.
-          feedback: Ask her what she wants before you involve anyone.
+        - text: Tell her to try harder to read it.
+          feedback: Zoom isn't working. Effort won't change that.
+        - text: Do the worksheet aloud in session from now on, without asking.
+          feedback: That might work, and she might prefer a version she can use at home. Ask.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: Which laws did HHS and DOJ say apply to telehealth?
+    - prompt: How does NIDCD describe ASL?
       options:
-        - {text: "The ADA, Section 504, and Section 1557, among others", correct: true}
-        - {text: "Only HIPAA"}
-        - {text: "None, since telehealth is new"}
-        - {text: "Only state law"}
-      explanation: The 2022 guidance lists those and other federal laws.
-    - prompt: What did the guidance say about a blind patient's telehealth platform?
+        - {text: "A complete, natural language with grammar that differs from English", correct: true}
+        - {text: "A signed version of English"}
+        - {text: "A set of gestures"}
+        - {text: "A temporary communication aid"}
+      explanation: ASL has the same linguistic properties as spoken languages.
+    - prompt: What does the HHS Section 504 rule say about choosing an aid?
       options:
-        - {text: "It must work with a screen reader", correct: true}
-        - {text: "Blind patients should use the phone only"}
-        - {text: "A family member should help them join"}
-        - {text: "Nothing"}
-      explanation: It used screen reader compatibility as an example.
-    - prompt: Which can be a reasonable modification in telehealth, according to the guidance?
+        - {text: "Give primary consideration to the person's request", correct: true}
+        - {text: "Choose the least expensive option"}
+        - {text: "Let the provider decide alone"}
+        - {text: "Use whatever the last client used"}
+      explanation: Primary consideration goes to the requests of individuals with disabilities.
+    - prompt: What makes an interpreter qualified, according to DOJ?
       options:
-        - {text: "Extra time or letting a support person join", correct: true}
-        - {text: "Charging for an interpreter"}
-        - {text: "Refusing telehealth to certain groups"}
-        - {text: "Requiring video for everyone"}
-      explanation: The guidance lists extra time, longer appointments, and support persons.
-    - prompt: What does a VPAT or accessibility conformance report tell you?
+        - {text: "Interpreting effectively, accurately, and impartially, both ways", correct: true}
+        - {text: "Knowing some sign language"}
+        - {text: "Being related to the client"}
+        - {text: "Working for free"}
+      explanation: Skill and impartiality are both part of it.
+    - prompt: Who holds RID's CDI certification?
       options:
-        - {text: "What the vendor says about how its product meets accessibility standards", correct: true}
-        - {text: "That the product is legally compliant"}
-        - {text: "How much the product costs"}
-        - {text: "Nothing useful"}
-      explanation: It's a claim worth reading and testing.
-    - prompt: What's the most important line in join instructions?
+        - {text: "Interpreters who are deaf or hard of hearing", correct: true}
+        - {text: "Hearing interpreters only"}
+        - {text: "Speech-language pathologists"}
+        - {text: "CART providers"}
+      explanation: Certified Deaf Interpreters are deaf or hard of hearing.
+    - prompt: When can you rely on a client's minor child to interpret?
       options:
-        - {text: "What to do if something doesn't work", correct: true}
-        - {text: "Your credentials"}
-        - {text: "The platform's name"}
-        - {text: "Your cancellation policy"}
-      explanation: A backup plan keeps clients from giving up.
-    - prompt: Can a provider require a Deaf patient to bring their own interpreter to a video session?
+        - {text: "Only in an emergency", correct: true}
+        - {text: "Whenever the client agrees"}
+        - {text: "For routine sessions"}
+        - {text: "Whenever an interpreter is too expensive"}
+      explanation: The ADA limits it to emergencies.
+    - prompt: Which is one of the ADA's VRI performance standards?
       options:
-        - {text: "No", correct: true}
-        - {text: "Yes"}
-        - {text: "Only for new patients"}
-        - {text: "Only if the platform is free"}
-      explanation: The guidance says providers can't require that.
-    - prompt: What does Zoom's sign language interpretation view let participants do?
+        - {text: "An image large enough to show the interpreter's face, arms, hands, and fingers", correct: true}
+        - {text: "A connection over a phone line"}
+        - {text: "Audio only"}
+        - {text: "A recording of the session"}
+      explanation: Clear video and audio, the right image size, and training are all required.
+    - prompt: What is CART?
       options:
-        - {text: "Resize and move the interpreter's video on their own", correct: true}
-        - {text: "Turn off captions"}
-        - {text: "Record the interpreter"}
-        - {text: "Replace the interpreter with AI"}
-      explanation: It gives interpreters a separate panel.
-    - prompt: Who might benefit from phone sessions instead of video?
+        - {text: "Real-time captioning by a trained transcriber", correct: true}
+        - {text: "An automatic caption app"}
+        - {text: "A type of sign language"}
+        - {text: "A hearing aid"}
+      explanation: DOJ describes a transcriber typing what's said onto a screen.
+    - prompt: How does ASHA define AAC?
       options:
-        - {text: "Some blind clients and clients with migraine or photosensitivity", correct: true}
-        - {text: "No one"}
-        - {text: "Only clients without internet"}
-        - {text: "Only new clients"}
-      explanation: Video isn't always the most accessible option.
-    - prompt: Before using platform chat for clinical content, what should you check?
+        - {text: "All of the ways someone communicates besides talking", correct: true}
+        - {text: "Only speech-generating devices"}
+        - {text: "Sign language only"}
+        - {text: "A type of hearing aid"}
+      explanation: It ranges from gestures and writing to apps and devices.
+    - prompt: In speech-to-speech relay, what does the communications assistant do?
       options:
-        - {text: "That it's covered by your business associate agreement", correct: true}
-        - {text: "That it has emojis"}
-        - {text: "Nothing"}
-        - {text: "That the client has a printer"}
-      explanation: Clinical content needs HIPAA protections.
-    - prompt: What should you do when you share your screen?
+        - {text: "Repeats the caller's words for the other person", correct: true}
+        - {text: "Types captions"}
+        - {text: "Signs in ASL"}
+        - {text: "Translates to Spanish"}
+      explanation: It helps people whose speech is hard for others to understand.
+    - prompt: What should you do when drawing a diagram for a blind client?
       options:
-        - {text: "Describe what's on it and send an accessible version afterward", correct: true}
-        - {text: "Share it silently"}
-        - {text: "Make it as colorful as possible"}
-        - {text: "Avoid it entirely"}
-      explanation: Describe it, then follow up.
+        - {text: "Narrate what you're drawing, and offer an accessible version", correct: true}
+        - {text: "Skip it"}
+        - {text: "Hand them the paper"}
+        - {text: "Describe it as a picture"}
+      explanation: Say what you're doing and what it shows.
 
 case_return:
-  intro: Theo's therapist told him to click the green button.
+  intro: Malik wrote “I'm fine” on a legal pad and checked the time.
   questions:
-    - What should the therapist have tested before sending Theo the link?
-    - What could Theo's join instructions have said?
-    - What would you ask Theo's platform vendor?
+    - What went wrong before the session even started?
+    - What would you need to have in place to give Malik an effective session?
+    - How would you repair things with Malik if you were his therapist?
 
 takeaways:
-  - Telehealth removes some barriers and adds others. The same disability laws apply.
-  - Choose platforms that work by keyboard, with screen readers, and with captions. Ask for accessibility reports, and test.
-  - Keep the join process short, send plain instructions, and always include a backup.
-  - Let interpreters join, make them easy to see, and test before the first session.
-  - Phone, camera-off, and chat options can make therapy possible for some clients. Plan for privacy together.
-  - Light your face, use a good microphone, and describe what you share.
+  - Deaf, hard-of-hearing, and DeafBlind clients communicate in many ways. Ask each one, and treat their answer as expertise.
+  - ASL is a complete language. Written notes aren't enough for therapy with a Deaf client who signs.
+  - Use qualified interpreters, brief them, keep them consistent, and talk to your client.
+  - Don't rely on family members to interpret. VRI has to meet real standards or it doesn't count.
+  - Offer CART when captions matter, and let clients decide when auto captions are enough.
+  - Give AAC users time, and provide session materials in formats blind and low-vision clients can use.
 
 closing: |
-  Telehealth can be one of the most accessible ways to offer therapy, when the platform and the process work. The next module turns from the technology to the mind, and to clients whose access needs are about memory, attention, and processing.
+  Therapy is made of communication, so communication access is the whole session. Getting it right takes preparation, and the preparation is mostly a few phone calls you can make this week. The next module takes the session online.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
   questions:
-    - How did you choose your telehealth platform? Did accessibility come up?
-    - What happened when you tried to join your own session by keyboard?
-    - How do you feel about camera-off sessions? Where does that feeling come from?
-    - Which clients might have trouble finding privacy for video sessions?
-    - What would you do if a session's technology failed halfway through a hard conversation?
+    - How do you react to silence or slow pacing in session? How might that affect an AAC user?
+    - Have you ever worked with an interpreter? What surprised you?
+    - Which of your therapy tools are visual? How could you adapt them?
+    - What would it take for you to say yes to an interpreter request tomorrow?
+    - How might a small Deaf community change how you think about confidentiality?

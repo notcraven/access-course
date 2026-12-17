@@ -1,245 +1,258 @@
 number: 17
 part: 5
-title: Talking About Accommodations
-subtitle: Asking well, and answering well.
-time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
+title: When the Therapist Is Disabled
+subtitle: Accommodating disabled and chronically ill clinicians in a group practice.
+time: About 50 to 70 minutes (20 to 25 reading, 30 to 45 practice and reflection)
 updated: 2026-12-16
 legal: true
 
 objectives:
-  - Explain why access conversations feel risky for clients and for therapists.
-  - Respond to an access request by meeting the need before exploring its meaning.
-  - Ask every client about access needs at several points in treatment, with concrete examples.
-  - Use a five-step sequence to answer a request and follow through.
-  - Respond honestly when a request isn't possible yet, or isn't possible at all, and offer alternatives.
-  - Repair an access mistake using the same skills you use for any rupture.
+  - Explain why disabled clinicians often hide their needs, and what that costs a practice.
+  - Distinguish the ADA's rules for employees (Title I) from its rules for clients (Title III), including who's covered.
+  - Respond to an accommodation request through an interactive process, asking only what you need.
+  - Keep a clinician's medical information confidential and document accommodations appropriately.
+  - Make workspaces fragrance-free, sensory-friendly, and comfortable for a job that's mostly sitting.
+  - Write an accommodation process that makes asking routine.
 
 opening: |
-  Kai is 29 and autistic, and has been seeing Mark for three sessions. At the end of the third, Kai says, quickly and without looking up, “Could we keep the overhead light off next time? And sometimes it would be easier if I could type instead of talk. On my phone, in a chat.”
+  Nadia has been a therapist at a busy group practice for two years. She has fibromyalgia. Her schedule runs six clients back to back, three days a week, in a shared office with a low couch, a plug-in air freshener, and an overhead light she can't dim.
 
-  Mark hesitates. He's never had a client type in session. He wonders whether it would make the work less real, whether it's avoidance, and whether he should ask what it means.
+  By the fourth session her hips ache and her head is pounding. By the sixth she's counting minutes. She's started canceling Thursdays, and the owner has noticed.
 
-  He says, “Let's talk about that next week.” Kai nods. The next week, Kai cancels.
+  She hasn't said why. Last year, a colleague who asked for a later start time was described at a staff meeting as "not really committed to the team." Nadia heard the laughter that followed.
 
 lessons:
   - slug: lesson-1
-    title: Why it feels hard
-    summary: What asking risks for clients, what it stirs up for therapists, and why meeting the need comes before exploring it.
+    title: Disabled clinicians are already here
+    summary: Why clinicians hide disability at work, what it costs them and the practice, and why the first response matters.
     check:
-      prompt: What would have helped most in Mark's first response to Kai?
+      prompt: Why hasn't Nadia asked for anything?
       options:
-        - text: “Sure. Let's try both next week, and you tell me how it goes.”
-          feedback: Right. Saying yes right away tells Kai the request was safe to make.
+        - text: She's seen how a colleague's request was treated
+          feedback: Right. The practice taught her that asking is risky.
           correct: true
-        - text: “What do you think it means that you'd rather type?”
-          feedback: That can feel like a test Kai has to pass before getting what helps.
-        - text: “Let's talk about that next week.”
-          feedback: Delay with no answer can sound like no.
+        - text: She doesn't need anything
+          feedback: She's in pain and canceling days. She needs something.
+        - text: She doesn't know the law
+          feedback: She may or may not. Fear of how she'll be seen is the bigger barrier.
   - slug: lesson-2
-    title: Asking about access
-    summary: When to ask every client about access needs, and wording that makes it easy to answer.
+    title: What employment law asks
+    summary: Title I versus Title III, the 15-employee threshold, state laws, and employees versus contractors.
     check:
-      prompt: Why include examples when you ask about access needs?
+      prompt: A group practice pays all its clinicians as 1099 contractors. Does that settle whether Title I applies to them?
       options:
-        - text: Many clients don't know what they're allowed to ask for
-          feedback: Right. Examples show what's possible and signal that requests are normal.
+        - text: No. It depends on the facts, especially who controls how the work is done.
+          feedback: Right. The label alone doesn't decide it. Ask an attorney.
           correct: true
-        - text: So clients pick from a fixed list
-          feedback: Examples open the door. The client can ask for anything.
-        - text: To screen for diagnoses
-          feedback: Ask what would help. Diagnoses aren't the point.
+        - text: Yes. Contractors are never covered.
+          feedback: The EEOC looks at the real relationship, whatever the parties call it.
+        - text: Yes. Everyone in a practice is covered.
+          feedback: Independent contractors usually aren't covered as employees.
   - slug: lesson-3
-    title: When a client asks
-    summary: A five-step sequence for answering requests, writing arrangements down, and the law in the background.
+    title: The interactive process
+    summary: How a request starts, talking it through, what you can ask, confidentiality, and keeping records.
     check:
-      prompt: Which step in the sequence builds the most trust?
+      prompt: A clinician says, “The air freshener in the hall is giving me migraines.” What is that?
       options:
-        - text: Following through next session without being reminded
-          feedback: Right. A client who has to ask twice learns that asking doesn't work.
+        - text: A possible accommodation request, and the start of a conversation
+          feedback: Right. No special words are required.
           correct: true
-        - text: Asking for documentation
-          feedback: That isn't one of the steps, and it's rarely needed for small requests.
-        - text: Explaining your policies
-          feedback: Policies can bend. Following through is what clients remember.
+        - text: A complaint to ignore until they file a formal request
+          feedback: The EEOC says plain English is enough.
+        - text: A reason to ask for their full medical history
+          feedback: Ask only what you need to understand the need and the accommodation.
   - slug: lesson-4
-    title: When you can't say yes
-    summary: Honest refusals with alternatives, requests that take time, and referrals that help.
+    title: Scent and sensory workspaces
+    summary: Fragrance-free offices and zones, shared rooms, light, sound, and places to rest.
     check:
-      prompt: A client asks for evening sessions, and you don't work evenings. What's the best response?
+      prompt: Your building's other tenants won't go fragrance-free. What can you do?
       options:
-        - text: Say you can't do evenings, explain briefly, and offer another option, like a late-afternoon video session
-          feedback: Right. A “no” followed by an alternative keeps the relationship.
+        - text: Create a fragrance-free zone around the clinician's workspace, with air purifiers and unscented cleaning products
+          feedback: Right. That's one of JAN's suggestions.
           correct: true
-        - text: Say no and move on
-          feedback: A “no” followed by silence often ends the relationship.
-        - text: Say yes and cancel later if it doesn't work
-          feedback: A promise you can't keep is worse than an honest no.
+        - text: Nothing, since you can't control the building
+          feedback: You can control your own space.
+        - text: Ask the clinician to wear a mask
+          feedback: That puts the whole burden on them.
   - slug: lesson-5
-    title: Getting it wrong
-    summary: Repairing access mistakes, hearing feedback from clients, and this module's homework.
+    title: Bodies that sit all day
+    summary: Seating, standing options, schedules with breaks, and telehealth days as accommodations.
     check:
-      prompt: You forgot a client's lighting arrangement last week. What's the best repair?
+      prompt: Which can be a reasonable accommodation, according to the EEOC?
       options:
-        - text: Name it briefly, apologize, and say what you've changed so it won't happen again
-          feedback: Right. The apology is for the client, and the change shows you mean it.
+        - text: Periodic breaks or adjusted start times
+          feedback: Right. Modified schedules are on the EEOC's list.
           correct: true
-        - text: Explain at length how busy the week was
-          feedback: A long explanation shifts the focus to you.
-        - text: Say nothing and get it right this time
-          feedback: The client noticed. Naming it shows you did too.
+        - text: Only equipment purchases
+          feedback: Schedules and telework can count too.
+        - text: Nothing that affects the schedule
+          feedback: Schedule changes are a common accommodation.
+  - slug: lesson-6
+    title: Making disclosure safe
+    summary: A written request process, how you respond, and this module's homework.
+    check:
+      prompt: A clinician asks for a 15-minute break after every two sessions. What's the best first response?
+      options:
+        - text: “Thank you for telling me. Let's look at your schedule together.”
+          feedback: Right. You thank them and start solving the problem.
+          correct: true
+        - text: “Others manage fine with a full schedule.”
+          feedback: That teaches everyone in the practice to stay quiet.
+        - text: “What's your diagnosis?”
+          feedback: Start with what would help.
 
 practice:
-  intro: Each scenario shows a moment in a session and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  intro: Each scenario shows a decision a practice owner might face and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
   scenarios:
-    - title: The lights
-      setup: A new client asks, partway through the first session, whether you could turn off the overhead light.
+    - title: Nadia's Thursdays
+      setup: You own Nadia's practice. She's canceled three Thursdays this month.
       options:
-        - text: Turn it off now and ask whether that's better.
-          feedback: It takes two seconds and tells the client you believe them.
+        - text: Meet privately, say you've noticed and want to understand what would make the workday easier, and listen.
+          feedback: You open a door without demanding a diagnosis.
           best: true
-        - text: Ask what it is about the light that bothers them.
-          feedback: You can learn more later. Right now, the light is still on.
-        - text: Explain that you need the light to see their face.
-          feedback: That puts your preference first. If you need some light, offer a lamp.
-    - title: The chat request
-      setup: A client asks whether they can type some of their answers in a chat during video sessions.
+        - text: Tell her that attendance is part of the job.
+          feedback: That's true, and it closes the door on the reason.
+        - text: Mention it at the next staff meeting.
+          feedback: Public pressure makes disclosure less likely, and her health is private.
+    - title: The staff meeting joke
+      setup: At a staff meeting, a clinician jokes that a colleague with a later start time “gets to sleep in.”
       options:
-        - text: Agree, set it up, and check in after a session or two about how it's working.
-          feedback: You meet the need and build in a check-in.
+        - text: Say plainly that schedule changes are worked out privately and the practice supports them, and move on.
+          feedback: Everyone watching learns that asking is safe here.
           best: true
-        - text: Say therapy needs to happen out loud.
-          feedback: Typed communication is still communication, and for some clients it's the clearest.
-        - text: Agree, but only for the last ten minutes.
-          feedback: That limit isn't based on what the client needs.
-    - title: The interpreter delay
-      setup: A Deaf client asks for an ASL interpreter. The agency can't send one until next week.
+        - text: Laugh along to keep things light.
+          feedback: Others will notice, and remember.
+        - text: Explain the colleague's condition so people understand.
+          feedback: That breaks confidentiality.
+    - title: The documentation question
+      setup: A clinician asks for an ergonomic chair for a back condition that isn't obvious.
       options:
-        - text: Tell the client the date, and offer to meet by video with captions this week or reschedule.
-          feedback: You say what's happening, by when, and offer something in the meantime.
+        - text: Buy the chair, or ask for limited documentation of the condition and the need if you truly need it.
+          feedback: You keep any request for information narrow.
           best: true
-        - text: Suggest writing notes back and forth for now and leave it there.
-          feedback: Notes may work for a short exchange. Ask the client, and keep the interpreter booked.
-        - text: Ask whether a family member could interpret.
-          feedback: The ADA limits using companions as interpreters, and it compromises confidentiality.
-    - title: The mistake
-      setup: You realize you've been addressing a client's interpreter instead of the client for the last few sessions.
+        - text: Ask for all their medical records.
+          feedback: The EEOC limits documentation to what's needed.
+        - text: Say no, since the chair costs money.
+          feedback: A chair is rarely an undue hardship. Talk with an attorney before you refuse.
+    - title: The shared room
+      setup: Two clinicians share a room. One uses a diffuser. The other has asthma that flares with scent.
       options:
-        - text: Name it, apologize briefly, and look at the client when you speak.
-          feedback: That's a clean repair.
+        - text: Make shared rooms fragrance-free for everyone and explain why.
+          feedback: A shared rule protects the clinician who needs it without singling them out.
           best: true
-        - text: Say nothing and quietly change.
-          feedback: Changing helps. Naming it shows the client you noticed.
-        - text: Explain that you were taught to do it that way.
-          feedback: The client doesn't need your history. A short apology does more.
-    - title: The referral
-      setup: A client needs an office with an elevator, and your office is on the second floor of a walk-up.
+        - text: Ask the clinician with asthma to switch rooms.
+          feedback: That may help, and it moves the burden onto the person who's affected.
+        - text: Let them work it out.
+          feedback: That leaves the clinician with less power to negotiate alone.
+    - title: The telehealth request
+      setup: A clinician with MS asks to work from home on telehealth two days a week.
       options:
-        - text: Offer telehealth if they want it, and if they'd prefer in-person, call a colleague with an accessible office and help with the transition.
-          feedback: You offer what you can and help with the handoff.
+        - text: Talk through which clients and days would work, and try it with a check-in after a month.
+          feedback: You treat it as an interactive process and build in review.
           best: true
-        - text: Give them a list of other therapists.
-          feedback: A list leaves all the work to the client.
-        - text: Suggest they try the stairs.
-          feedback: That ignores what they told you.
+        - text: Say everyone has to be in the office.
+          feedback: The EEOC says work location policies may need to change as an accommodation.
+        - text: Agree, but cut their caseload.
+          feedback: An accommodation shouldn't come with a penalty.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: When a client makes an access request, what should usually come first?
+    - prompt: Which part of the ADA protects employees?
       options:
-        - {text: "Meeting the need", correct: true}
-        - {text: "Exploring what the request means"}
-        - {text: "Asking for documentation"}
-        - {text: "Checking your policies"}
-      explanation: If there's meaning worth exploring, it'll still be there next week.
-    - prompt: How often should you ask clients about access needs?
+        - {text: "Title I", correct: true}
+        - {text: "Title III"}
+        - {text: "Section 1557"}
+        - {text: "HIPAA"}
+      explanation: Title III covers clients as members of the public. Title I covers employment.
+    - prompt: How many employees does Title I require?
       options:
-        - {text: "At several points, including intake, early sessions, and when something changes", correct: true}
-        - {text: "Once, on the intake form"}
-        - {text: "Only when a client brings it up"}
-        - {text: "Only for clients with a known disability"}
-      explanation: Needs change, and trust builds over time.
-    - prompt: What makes an access check-in easier to answer?
+        - {text: "15 or more, for 20 or more weeks in the current or previous year", correct: true}
+        - {text: "1 or more"}
+        - {text: "50 or more"}
+        - {text: "100 or more"}
+      explanation: Some state laws cover smaller employers.
+    - prompt: What does Michigan's disability civil rights law say counts as an employer?
       options:
-        - {text: "Concrete examples of things people ask for", correct: true}
-        - {text: "Asking about diagnoses first"}
-        - {text: "Asking only once"}
-        - {text: "A formal written request form"}
-      explanation: Examples show what's possible.
-    - prompt: In the five-step sequence, what comes right after thanking the client?
+        - {text: "Anyone with one or more employees", correct: true}
+        - {text: "Only employers with 15 or more employees"}
+        - {text: "Only state agencies"}
+        - {text: "Only nonprofits"}
+      explanation: State laws can reach much smaller practices than the ADA.
+    - prompt: What decides whether a clinician is an employee or a contractor under federal EEO law?
       options:
-        - {text: "Clarifying what would help, and when", correct: true}
-        - {text: "Checking in"}
-        - {text: "Following through"}
-        - {text: "Writing a policy"}
-      explanation: Thank, clarify, decide, follow through, check in.
-    - prompt: What should a note about access arrangements look like?
+        - {text: "All the circumstances, especially who controls how the work is done", correct: true}
+        - {text: "The label on the contract"}
+        - {text: "How they're paid"}
+        - {text: "Their license type"}
+      explanation: The label alone doesn't decide it.
+    - prompt: Does a clinician have to say “reasonable accommodation” to make a request?
       options:
-        - {text: "Short and practical, where you'll see it before each session", correct: true}
-        - {text: "A full description of the client's diagnosis"}
-        - {text: "Kept only in your memory"}
-        - {text: "Shared with the front desk in detail"}
-      explanation: The goal is that the client never has to re-explain.
-    - prompt: For practices that receive HHS funding, whose choice of communication aid gets primary consideration?
+        - {text: "No. Plain English is enough", correct: true}
+        - {text: "Yes"}
+        - {text: "Only in writing"}
+        - {text: "Only through a lawyer"}
+      explanation: The EEOC says no special words are needed.
+    - prompt: Can an employer choose a different accommodation than the one requested?
       options:
-        - {text: "The client's", correct: true}
-        - {text: "The therapist's"}
-        - {text: "The insurer's"}
-        - {text: "The interpreter agency's"}
-      explanation: See 45 C.F.R. § 84.77(b)(2).
-    - prompt: You're inclined to refuse an interpreter request. What should you do first?
+        - {text: "Yes, if the chosen one is effective", correct: true}
+        - {text: "Yes, even if it doesn't work"}
+        - {text: "No, never"}
+        - {text: "Only if it's cheaper"}
+      explanation: The alternative has to work.
+    - prompt: Where should a clinician's medical information be kept?
       options:
-        - {text: "Talk with an attorney", correct: true}
-        - {text: "Refuse and offer written notes"}
-        - {text: "Ask the client to bring a friend"}
-        - {text: "Wait to see if they ask again"}
-      explanation: The legal limits on refusing are narrower than many people assume.
-    - prompt: A request will take time to arrange. What should you tell the client?
+        - {text: "In a confidential medical file, separate from personnel records", correct: true}
+        - {text: "In their personnel file"}
+        - {text: "In a shared team folder"}
+        - {text: "Nowhere"}
+      explanation: Confidentiality is required.
+    - prompt: What does JAN suggest when a full fragrance ban isn't possible?
       options:
-        - {text: "What you'll do, by when, and what you can offer in the meantime", correct: true}
-        - {text: "That you'll see what you can do"}
-        - {text: "Nothing until it's ready"}
-        - {text: "That they should find another provider"}
-      explanation: Then do it by when you said.
-    - prompt: Before you refer a client elsewhere because of an access need, what should you ask yourself?
+        - {text: "A fragrance-free zone with air purifiers and unscented cleaning products", correct: true}
+        - {text: "Stronger air fresheners"}
+        - {text: "Ignoring it"}
+        - {text: "Asking the employee to quit"}
+      explanation: A smaller zone can be enforced.
+    - prompt: Which is on JAN's list of ideas for fibromyalgia-related pain?
       options:
-        - {text: "Whether the barrier is the request or my own discomfort", correct: true}
-        - {text: "Whether the client will complain"}
-        - {text: "Whether the referral pays"}
-        - {text: "Whether the other therapist is busy"}
-      explanation: Sometimes a referral is right. Sometimes it's avoidance.
-    - prompt: What belongs in a repair after an access mistake?
+        - {text: "Ergonomic and adjustable office chairs", correct: true}
+        - {text: "Longer sessions"}
+        - {text: "More back-to-back appointments"}
+        - {text: "Lower lighting only"}
+      explanation: JAN also lists stand-lean stools and flexible schedules.
+    - prompt: What's the most important part of an accommodation process?
       options:
-        - {text: "Naming it, a brief apology, and the change you made", correct: true}
-        - {text: "A long explanation of why it happened"}
-        - {text: "Asking the client to reassure you"}
-        - {text: "Saying nothing"}
-      explanation: The apology is for the client.
+        - {text: "That everyone knows about it and asking feels routine", correct: true}
+        - {text: "That it's long and detailed"}
+        - {text: "That it requires a doctor's note every time"}
+        - {text: "That it's kept secret"}
+      explanation: When asking is routine, no one has to wonder whether it's safe.
 
 case_return:
-  intro: Kai asked for the light off and the option to type, and then canceled the next session.
+  intro: Nadia is canceling Thursdays and hasn't told anyone why.
   questions:
-    - What might Kai have heard in “Let's talk about that next week”?
-    - What could Mark say if Kai comes back, or if he reaches out?
-    - What would have made it easier for Kai to ask sooner?
+    - What would Nadia need to see in the practice before she felt safe asking?
+    - Which changes to her workday would cost the practice little?
+    - How should the owner have handled the staff meeting comment last year?
 
 takeaways:
-  - Access conversations can feel risky to both people. Saying so out loud helps.
-  - Meet the need first. You can explore meaning later.
-  - Ask every client about access at several points, with concrete examples.
-  - Thank, clarify, decide, follow through, and check in. Write arrangements where you'll see them.
-  - When you can't say yes, be honest and offer another way. When it takes time, say by when.
-  - You'll get some of it wrong. Repair it the way you'd repair any rupture.
+  - Disabled clinicians are already in your practice, and many hide what they need because asking feels risky.
+  - Title I of the ADA covers employees of practices with 15 or more employees. State laws may cover smaller practices. Contractor status depends on the facts.
+  - A request can be in plain English. Talk it through, ask only what you need, and keep medical information confidential.
+  - Go fragrance-free, or create fragrance-free zones, and set shared rules for shared rooms.
+  - Let clinicians choose their seating, build breaks into schedules, and consider telehealth days.
+  - Write down an accommodation process and respond to the first request well.
 
 closing: |
-  Most of what makes a practice accessible happens before anyone asks. The rest happens in conversations like these, one request at a time. The next module turns to the people who'll try to sell you accessibility: vendors, overlay products, and auditors.
+  The practices that make therapy accessible to clients also make it possible for disabled therapists to keep doing the work. Your clinicians spend more time in your office than any client does. The next module turns to the conversations at the heart of all of this: asking about access needs, and answering requests well.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
   questions:
-    - When has a request from a client made you uncomfortable? What was underneath that?
-    - Have you ever had to ask for something you needed? How did the answer feel?
-    - Which of your policies would you find hardest to bend, and why?
-    - What would your access check-in sound like in your own words?
-    - How do you usually repair a rupture? What would change for an access mistake?
+    - Have you ever hidden a health need at work? What made you decide?
+    - What has your practice taught people about asking for help, through what's said and what isn't?
+    - How would you feel if a clinician asked you for an accommodation tomorrow?
+    - How much of your office was designed with clinicians' bodies in mind?
+    - What one change could make the workday easier for everyone in your practice?

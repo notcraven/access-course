@@ -1,15 +1,13 @@
-American Speech-Language-Hearing Association. (n.d.). *Augmentative and alternative communication (AAC)*. https://www.asha.org/public/speech/disorders/aac/
+Existing facilities (removal of barriers), 28 C.F.R. § 36.304 (2026). https://www.law.cornell.edu/cfr/text/28/36.304
 
-Auxiliary aids and services, 28 C.F.R. § 36.303 (2026). https://www.law.cornell.edu/cfr/text/28/36.303
+General (landlord and tenant responsibilities), 28 C.F.R. § 36.201 (2026). https://www.law.cornell.edu/cfr/text/28/36.201
 
-Communications: General, 45 C.F.R. § 84.77 (2026). https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-H
+Internal Revenue Service. (2026). *About Form 8826, Disabled access credit*. https://www.irs.gov/forms-pubs/about-form-8826
 
-Federal Communications Commission. (2019). *Telecommunications relay service (TRS)* [Consumer guide]. https://www.fcc.gov/sites/default/files/telecommunications_relay_service.pdf
+Modifications in policies, practices, or procedures, 28 C.F.R. § 36.302 (2026). https://www.law.cornell.edu/cfr/text/28/36.302
 
-National Association of the Deaf. (n.d.). *Community and culture: Frequently asked questions*. https://nad.org/knowledge-hub/american-sign-language/community-and-culture-frequently-asked-questions/
+Steinemann, A. (2016). Fragranced consumer products: Exposures and effects from emissions. *Air Quality, Atmosphere & Health, 9*(8), 861–866. https://doi.org/10.1007/s11869-016-0442-z
 
-National Institute on Deafness and Other Communication Disorders. (2021, October 29). *American Sign Language*. https://www.nidcd.nih.gov/health/american-sign-language
+U.S. Department of Justice. (n.d.). *Tax incentives for businesses*. ADA.gov. https://www.ada.gov/resources/tax-incentives-businesses/
 
-Registry of Interpreters for the Deaf. (2026). *Available certifications*. https://rid.org/certification/available-certifications/
-
-U.S. Department of Justice. (2020). *ADA requirements: Effective communication*. ADA.gov. https://www.ada.gov/resources/effective-communication/
+U.S. Department of Justice. (2020). *ADA requirements: Service animals*. ADA.gov. https://www.ada.gov/resources/service-animals-2010-requirements/

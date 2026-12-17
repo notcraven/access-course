@@ -1,245 +1,245 @@
 number: 19
 part: 5
-title: Your Access Plan
-subtitle: An accessibility statement you can stand behind.
-time: About 50 to 75 minutes (15 to 20 reading, 35 to 55 practice and reflection)
+title: Vendors, Overlays, and Audits
+subtitle: What to buy, what to skip, and what to ask.
+time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
 updated: 2026-12-16
 legal: true
 
 objectives:
-  - Explain the four parts of an access plan and what each does.
-  - Inventory every point where clients meet your practice, using this course's modules as a guide.
-  - Prioritize barriers, starting with those that keep people from reaching you.
-  - Check and record any legal dates that apply to your practice.
-  - Write an accessibility statement that follows W3C guidance and claims only what you've checked.
-  - Set up a way to receive barrier reports and a schedule for reviewing your plan.
+  - Explain why overlay products can't make a website accessible, including the privacy concern for therapy practices.
+  - Distinguish automated testing, manual review, and testing with disabled users, and what each can and can't show.
+  - Describe the five steps of a careful WCAG evaluation and what a useful audit report contains.
+  - Check an accessibility professional's credentials and ask six questions before hiring.
+  - Recognize red flags in accessibility sales pitches.
+  - Respond to a demand letter by calling an attorney and checking the barriers it describes.
 
 opening: |
-  Grace runs a three-person group practice. Last spring she found an accessibility statement template online and pasted it into her footer. It says her website “fully conforms to WCAG 2.1 Level AA” and gives an email address.
+  Renee, from Module 2, has fixed her contact form and added alt text to her photos. Now she wants someone to check the rest.
 
-  Nobody has ever tested the site. The email address goes to an inbox she checks about once a month.
+  She has two quotes. The first is $4,000 for an “ADA audit.” It promises a scan of her whole site within 48 hours, a “Certified ADA Compliant” badge for her footer, and a guarantee that she'll be “lawsuit-proof.” The offer expires Friday.
 
-  This morning she finds a message there, five weeks old. A prospective client who uses a screen reader couldn't get through the online booking calendar. They wrote, “Your statement says your site is accessible. It isn't. I found another therapist.”
+  The second is from a consultant who wants to know which pages clients use most, asks whether her intake forms come from her portal, and says the report will list each problem with a suggested fix. The consultant works with two blind screen reader users who test every site. She can't start until next month.
 
 lessons:
   - slug: lesson-1
-    title: Why write it down
-    summary: The four parts of an access plan, and what a written plan does for you.
+    title: The pitch
+    summary: What overlays promise, why they can't deliver it, and a privacy concern that matters for therapists.
     check:
-      prompt: Which of these is one of the four parts of an access plan?
+      prompt: What does the Overlay Fact Sheet say about overlays?
       options:
-        - text: A schedule for reviewing it
-          feedback: Right. The other three are an inventory, priorities, and a statement.
+        - text: Full compliance can't be achieved with one
+          feedback: Right. More than a thousand accessibility professionals and organizations have signed it.
           correct: true
-        - text: A certificate from a vendor
-          feedback: Module 18 covered why certificates tell you little.
-        - text: A full rebuild of your website
-          feedback: A rebuild might be on your list. The plan is how you decide.
+        - text: They're fine for small sites
+          feedback: The statement doesn't make an exception for small sites.
+        - text: They work if you pay for the premium plan
+          feedback: The problem is where overlays sit, on top of the code. Price doesn't change that.
   - slug: lesson-2
-    title: Taking inventory
-    summary: Walking through every point where clients meet your practice, and asking others what you've missed.
+    title: What an audit is
+    summary: Automated tools, manual review, and user testing; the W3C's evaluation method; and what a good report contains.
     check:
-      prompt: Why write down what you find before you start fixing?
+      prompt: What does the W3C say automated evaluation tools can do?
       options:
-        - text: So you can see the whole picture before deciding what comes first
-          feedback: Right. The first thing you notice may not be the most important.
+        - text: Assist in evaluating accessibility, with human judgment still required
+          feedback: Right. Tools can't determine accessibility on their own.
           correct: true
-        - text: Because fixing is someone else's job
-          feedback: You may fix many things yourself. The inventory comes first.
-        - text: So you have something to show an auditor
-          feedback: That's a side benefit. The main reason is seeing everything.
+        - text: Determine whether a site is accessible
+          feedback: The W3C says tools can only assist.
+        - text: Replace testing with disabled users
+          feedback: User testing finds problems that tools and conformance checks miss.
   - slug: lesson-3
-    title: Deciding what comes first
-    summary: Sorting barriers, starting at the front door, and keeping track of legal dates.
+    title: Who to hire
+    summary: Credentials you can check, six questions to ask, and red flags in a sales pitch.
     check:
-      prompt: Which should usually come first in your plan?
+      prompt: Which is a red flag in Renee's first quote?
       options:
-        - text: A booking form that screen reader users can't complete
-          feedback: Right. Barriers at the front door keep people from reaching you at all.
+        - text: The promise that she'll be “lawsuit-proof”
+          feedback: Right. No audit can guarantee that.
           correct: true
-        - text: Redesigning your logo
-          feedback: That's unlikely to be an access priority.
-        - text: Rewriting your blog archive
-          feedback: Worth doing eventually, after the front door works.
+        - text: That it names a price
+          feedback: A clear price is fine.
+        - text: That it includes her whole site
+          feedback: Testing the whole site is good. The guarantee and the deadline are the problems.
   - slug: lesson-4
-    title: Your accessibility statement
-    summary: What W3C guidance says a statement includes, claiming only what you've checked, and a sample.
+    title: Demand letters and other tools
+    summary: What to do if a demand letter arrives, and how to vet the other tools your clients use.
     check:
-      prompt: What's wrong with Grace's statement?
+      prompt: A demand letter says your site's contact form can't be used with a keyboard. What's the best first step?
       options:
-        - text: It claims full conformance without any testing
-          feedback: Right. A conformance claim needs testing against every criterion at that level.
+        - text: Call an attorney, and test the form with a keyboard yourself
+          feedback: Right. Get legal advice, and check the barrier, because it matters to clients either way.
           correct: true
-        - text: It names a WCAG version
-          feedback: Naming the version and level is good.
-        - text: It gives contact information
-          feedback: Contact information is part of the minimum. The problem is the inbox nobody checks.
+        - text: Install an overlay right away
+          feedback: An overlay leaves the barrier in the form.
+        - text: Ignore it
+          feedback: Take it to an attorney before you decide anything.
   - slug: lesson-5
-    title: Listening and reviewing
-    summary: Responding to barrier reports, reviewing the plan on a schedule, and the course's final homework.
+    title: Keeping it up
+    summary: Checking after changes and on a schedule, keeping a log, and this module's homework.
     check:
-      prompt: When should you change the “last reviewed” date on your statement?
+      prompt: When should you rerun your accessibility checks?
       options:
-        - text: Only when you've actually reviewed it
-          feedback: Right. An honest old date tells visitors something true.
+        - text: After any change clients will see, and every three to six months
+          feedback: Right. Sites change, and barriers come back.
           correct: true
-        - text: Every January, automatically
-          feedback: A date that changes without a review is misleading.
-        - text: Never
-          feedback: Update it each time you review.
+        - text: Once, after the first audit
+          feedback: A site that passed last year may not pass today.
+        - text: Only if someone complains
+          feedback: By then, someone has already hit the barrier.
 
 practice:
-  intro: Each scenario shows a decision about an access plan or statement and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  intro: Each scenario shows a decision about vendors or audits and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
   scenarios:
-    - title: Grace's statement
-      setup: Grace has just read the five-week-old message.
+    - title: Renee's two quotes
+      setup: Renee has the $4,000 “lawsuit-proof” audit offer and the consultant who can start next month.
       options:
-        - text: Reply to apologize and thank the person, remove the conformance claim, offer booking by phone or text, and start testing the calendar.
-          feedback: She repairs what she can and stops claiming what isn't true.
+        - text: Ask the consultant for a sample report and their credentials, and book them if those check out.
+          feedback: The second quote has none of the red flags, and she can check the rest.
           best: true
-        - text: Delete the statement.
-          feedback: That hides the problem and removes the way people reach her.
-        - text: Leave it up and plan to test the site someday.
-          feedback: The claim is still untrue, and the next client will hit the same barrier.
-    - title: Where to start
-      setup: Your inventory has 40 items. You have about two hours a month.
+        - text: Take the first quote because it's faster.
+          feedback: Speed and a badge won't tell her what to fix.
+        - text: Skip both and run WAVE once.
+          feedback: WAVE is a good start, and it can't find everything.
+    - title: The Facebook group
+      setup: A colleague in a therapist Facebook group recommends an overlay. “I put it on my site and I haven't been sued.”
       options:
-        - text: Start with the contact form, booking, and intake, then add one quick fix each month.
-          feedback: Front door first, with steady progress.
+        - text: Share what the FTC order and the Overlay Fact Sheet say, and suggest testing the site with the overlay off.
+          feedback: Not being sued doesn't mean the site works for disabled clients.
           best: true
-        - text: Start with the item that sounds most interesting.
-          feedback: Interest helps you keep going, and the front door still comes first.
-        - text: Wait until you have time to do it all at once.
-          feedback: That time rarely comes.
-    - title: The legal date
-      setup: You read an article from 2025 listing a May 2026 deadline for HHS-funded practices.
+        - text: Install it too.
+          feedback: That adds a tool without fixing the barriers.
+        - text: Say nothing.
+          feedback: A short, kind reply could help everyone reading.
+    - title: The credential
+      setup: A consultant says they're IAAP certified.
       options:
-        - text: Check the current rule and the Federal Register, note the date you checked, and ask an attorney how it applies.
-          feedback: The dates changed in 2026, and could change again.
+        - text: Ask for the Credly badge link and check it.
+          feedback: IAAP issues its badges through Credly, so you can confirm it yourself.
           best: true
-        - text: Use the date in the article.
-          feedback: That date is out of date.
-        - text: Ignore all dates since they keep changing.
-          feedback: The rule still applies. Check the current dates.
-    - title: The statement template
-      setup: A template says your site “meets all WCAG 2.2 AA requirements.” You've run one automated checker.
+        - text: Take their word for it.
+          feedback: Checking takes a minute.
+        - text: Ask for their exam scores.
+          feedback: The badge is enough.
+    - title: The demand letter
+      setup: A letter says your site violates the ADA and asks for $8,000 within 14 days.
       options:
-        - text: Rewrite it to say you aim for WCAG 2.2 AA, describe the testing you've done, and list known problems.
-          feedback: Claim only what you've checked.
+        - text: Call an attorney today and test the barriers the letter names.
+          feedback: Legal advice first, and fixes either way.
           best: true
-        - text: Keep it, since the checker found no errors.
-          feedback: Automated tools can't determine conformance.
-        - text: Leave the standard out entirely.
-          feedback: The W3C lists the standard as part of the minimum. Name it as a goal.
-    - title: The yearly review
-      setup: It's been a year since you wrote your plan. Nothing has been reported.
+        - text: Pay it to make it go away.
+          feedback: Talk to an attorney first.
+        - text: Buy an overlay and send proof.
+          feedback: An overlay leaves the barriers in place.
+    - title: The new booking tool
+      setup: You're about to switch to a new online booking tool.
       options:
-        - text: Go through the inventory, priorities, legal dates, vendors, and statement, and update the review date.
-          feedback: No reports doesn't always mean no barriers.
+        - text: Ask for its Accessibility Conformance Report and test the client side with a keyboard during the free trial.
+          feedback: A free trial is a free accessibility test.
           best: true
-        - text: Update the review date and move on.
-          feedback: The date should mean a review happened.
-        - text: Skip it this year.
-          feedback: A year is long enough for new tools and forms to bring new barriers.
+        - text: Assume it's accessible because it's popular.
+          feedback: Popular tools can still have barriers.
+        - text: Switch and wait for complaints.
+          feedback: Clients who can't use it may simply leave.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: Which list names the four parts of an access plan?
+    - prompt: Where does an overlay sit?
       options:
-        - {text: "Inventory, priorities, statement, review schedule", correct: true}
-        - {text: "Audit, certificate, overlay, statement"}
-        - {text: "Budget, vendor, lawyer, badge"}
-        - {text: "Website, office, telehealth, forms"}
-      explanation: The last option lists parts of the inventory.
-    - prompt: What should you do while taking inventory?
+        - {text: "On top of the site, leaving the code underneath unchanged", correct: true}
+        - {text: "Inside the site's code, fixing it"}
+        - {text: "On the visitor's computer"}
+        - {text: "In the site's hosting account"}
+      explanation: The unlabeled form underneath is still unlabeled.
+    - prompt: Why might an overlay raise a privacy concern for a therapy practice?
       options:
-        - {text: "Write down what you find before you start fixing", correct: true}
-        - {text: "Fix each problem as you find it"}
-        - {text: "Check only your website"}
-        - {text: "Wait for a client to complain"}
-      explanation: Seeing the whole picture helps you choose what comes first.
-    - prompt: When you ask a disabled person to test your site or office, what should you offer?
+        - {text: "Some try to detect assistive technology, which is disability information", correct: true}
+        - {text: "They share session notes"}
+        - {text: "They record phone calls"}
+        - {text: "They don't raise any concern"}
+      explanation: The Overlay Fact Sheet calls disability sensitive personal information.
+    - prompt: What can testing with disabled users do that a conformance check can't?
       options:
-        - {text: "Payment, as you would any consultant", correct: true}
-        - {text: "A thank-you note only"}
-        - {text: "A free session"}
-        - {text: "Nothing, since it helps them too"}
-      explanation: Testing is real work.
-    - prompt: Which barriers should usually come first?
+        - {text: "Find usability problems that a conformance check alone misses", correct: true}
+        - {text: "Prove the site conforms to WCAG"}
+        - {text: "Replace the need for any other testing"}
+        - {text: "Certify the site under the ADA"}
+      explanation: The W3C recommends combining user testing with conformance evaluation.
+    - prompt: What does the Department of Justice say about a clean automated report?
       options:
-        - {text: "Those that keep people from reaching you, like contact and booking", correct: true}
-        - {text: "The cheapest ones"}
-        - {text: "The ones on your blog"}
-        - {text: "The ones staff mention most"}
-      explanation: If someone can't reach you, nothing else matters.
-    - prompt: For a solo practice that receives HHS funding, what's the current HHS Section 504 web compliance date?
+        - {text: "It doesn't necessarily mean everything is accessible", correct: true}
+        - {text: "It proves compliance"}
+        - {text: "It's required by law"}
+        - {text: "It must be filed with the Department"}
+      explanation: Pair manual checks with automated ones.
+    - prompt: What's the first step in the W3C's WCAG-EM method?
       options:
-        - {text: "May 10, 2028", correct: true}
-        - {text: "May 11, 2026"}
-        - {text: "May 10, 2027"}
-        - {text: "There isn't one"}
-      explanation: HHS extended the dates in 2026. Check the current rule before relying on any date.
-    - prompt: According to the W3C, what's the minimum content of an accessibility statement?
+        - {text: "Define the evaluation scope", correct: true}
+        - {text: "Report the findings"}
+        - {text: "Run an automated scan"}
+        - {text: "Install an overlay"}
+      explanation: Scope, explore, sample, evaluate, report.
+    - prompt: Does a small therapy website need to be sampled?
       options:
-        - {text: "A commitment, the standard applied, and contact information", correct: true}
-        - {text: "A certificate and a badge"}
-        - {text: "A full audit report"}
-        - {text: "A legal disclaimer only"}
-      explanation: Known limitations and testing details are recommended additions.
-    - prompt: What does WCAG Level AA conformance mean for a page?
+        - {text: "Usually not. Small sites can be tested in full", correct: true}
+        - {text: "Yes, always"}
+        - {text: "Only the home page needs testing"}
+        - {text: "Only pages with images"}
+      explanation: Include your forms and booking flow.
+    - prompt: Which IAAP credential goes to people who hold both CPACC and WAS?
       options:
-        - {text: "It meets every Level A and Level AA success criterion", correct: true}
-        - {text: "It meets most Level AA criteria"}
-        - {text: "It passed an automated checker"}
-        - {text: "It has an accessibility statement"}
-      explanation: Only claim conformance after testing against every criterion.
-    - prompt: How does the W3C suggest describing problems in a statement?
+        - {text: "CPWA", correct: true}
+        - {text: "CPACC"}
+        - {text: "VPAT"}
+        - {text: "WCAG"}
+      explanation: You can check IAAP badges on Credly.
+    - prompt: Which WCAG version and level does the HHS Section 504 rule name?
       options:
-        - {text: "In plain language, like “videos do not have captions”", correct: true}
-        - {text: "By WCAG success criterion number only"}
-        - {text: "Not at all"}
-        - {text: "In a separate technical appendix only"}
-      explanation: Visitors shouldn't need to look up WCAG.
-    - prompt: Someone reports a barrier. What should you do first?
+        - {text: "WCAG 2.1 Level AA", correct: true}
+        - {text: "WCAG 2.2 Level AAA"}
+        - {text: "WCAG 2.0 Level A"}
+        - {text: "It doesn't name one"}
+      explanation: See 45 C.F.R. § 84.84.
+    - prompt: Which is a red flag in an accessibility sales pitch?
       options:
-        - {text: "Thank them and offer another way to get what they need right away", correct: true}
-        - {text: "Ask them to prove it"}
-        - {text: "Wait until the next review"}
-        - {text: "Remove your statement"}
-      explanation: Then fix what you can, tell them, and log it.
-    - prompt: How often should you review the whole access plan?
+        - {text: "A guarantee that you'll be lawsuit-proof", correct: true}
+        - {text: "A sample report"}
+        - {text: "Testing by disabled people"}
+        - {text: "A clear list of pages to be tested"}
+      explanation: No audit can guarantee that.
+    - prompt: What's the best response to a demand letter?
       options:
-        - {text: "At least once a year, with website checks more often", correct: true}
-        - {text: "Once, when you write it"}
-        - {text: "Only when the law changes"}
-        - {text: "Every ten years"}
-      explanation: Check the website every three to six months and after changes.
+        - {text: "Call an attorney and check the barriers it describes", correct: true}
+        - {text: "Install an overlay"}
+        - {text: "Ignore it"}
+        - {text: "Delete your website"}
+      explanation: The barriers matter to clients whatever happens with the letter.
 
 case_return:
-  intro: Grace's statement claimed full conformance, and a client who uses a screen reader couldn't book.
+  intro: Renee has two quotes, one fast and full of promises, one slower and full of questions.
   questions:
-    - What would an honest version of Grace's statement say today?
-    - What could she offer while the booking calendar is being fixed?
-    - How would a plan have changed what happened?
+    - Which red flags from Lesson 3 does the first quote show?
+    - What would Renee want to see before booking the consultant?
+    - What can Renee check herself while she waits a month?
 
 takeaways:
-  - An access plan has four parts, an inventory, priorities, a statement, and a review schedule, and it can be short.
-  - Take inventory of every point where clients meet your practice, and ask others what you've missed.
-  - Fix the front door first, and give every item a name and a date.
-  - Check any legal dates that apply to you, and write down when you checked.
-  - Write a statement that names your goal, what you've tested, what isn't working, and how to reach you. Claim only what you've checked.
-  - Respond to every barrier report, and review the whole plan at least once a year.
+  - Overlays sit on top of a site and leave its barriers in place. Some raise privacy concerns too.
+  - A good audit combines automated tools, manual review, and testing with disabled people.
+  - Look for a report that names the standard, version, and level, and lists each problem with a fix.
+  - Check credentials, ask for a sample report, and get the standard in writing.
+  - Treat guarantees, badges, and deadlines as red flags.
+  - If a demand letter arrives, call an attorney and check the barriers it names. Then keep checking on a schedule.
 
 closing: |
-  This is the last module. You started with what disability is and why access is an ethical question, and you've worked through every part of a practice: the website, the forms, the office, the session, the staff, and the conversations. None of it has to be finished this month. Start with the front door, write down what you did, and keep going. Thank you for doing this work.
+  You don't need to become an auditor. You need to know enough to spot a bad pitch, ask good questions, and keep your site from slipping. The last module brings everything in this course together into a written access plan and an accessibility statement you can stand behind.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
   questions:
-    - What surprised you most in your inventory?
-    - Which barrier in your practice do you most want gone, and why?
-    - What would make it hard for you to keep a review schedule, and what would help?
-    - Who in your life could help you see what you can't?
-    - How has this course changed the way you think about your practice?
+    - What made the last accessibility sales email you got feel convincing, or not?
+    - How do you usually decide whether to trust an expert outside your field?
+    - Which parts of your site have never been tested with a screen reader?
+    - Who do you know who could help test, and how would you pay them for their time?
+    - What would it take to make accessibility checks a routine part of running your practice?

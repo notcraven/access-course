@@ -1,36 +1,38 @@
-## Grief and Identity
+## Capacity and Consent
 
 !!! keypoints "Key points"
-    - Chronic illness often brings grief for the life and self that came before.
-    - That grief can return with each new loss or flare.
-    - Disability can also become part of a meaningful identity.
+    - Start from the assumption that your adult client makes their own decisions.
+    - Cognitive disability doesn't by itself mean a person can't consent.
+    - Explain things in ways the client can understand, and check.
 
-Many clients with chronic illness are grieving. They've lost a career, a sport, a social life, or the person they expected to be. The grief isn't one event. It can come back with every flare, every canceled plan, and every new limit.
+Adults with cognitive disabilities have the right to make their own decisions, including about therapy. A memory problem, an intellectual disability, or a brain injury doesn't by itself mean someone can't consent.
 
-Make room for it. Grief for a former life is a normal response to real loss. **It doesn't need fixing, and it doesn't mean the client is stuck.**
+What it may mean is that you need to explain things differently. Use plain language, break information into pieces, give the client time, and use teach-back to check understanding. **Consent is something you build together over time.** Revisit it when treatment changes.
 
-Some clients also find their way to a disability identity and a community of others who understand. Module 3 covered identity-first and person-first language. Follow the client's lead on how they talk about themselves, and stay curious about what disability means to them.
+If you have real concerns about whether a client can consent to a particular decision, consult with a colleague and follow your professional and legal obligations. A diagnosis alone isn't the answer to that question.
 
-### Goals That Bend
+### Supported Decision-Making
 
 !!! keypoints "Key points"
-    - Goals based on output can turn into one more measure of failure.
-    - Goals based on values can flex with the client's capacity.
-    - Revisit goals when health changes.
+    - Supported decision-making lets people make their own decisions with help from people they trust.
+    - ACL describes it as an alternative to guardianship.
+    - The client chooses the supporters, and the client decides.
 
-Therapy goals often measure output: go to work three days a week, exercise four times, see friends every weekend. For a client whose capacity changes, those goals can become another way to fail.
+Some clients make decisions with help from people they trust. The Administration for Community Living describes supported decision-making as an alternative to guardianship in which "individuals retain their right to make decisions for themselves," with help from friends or family members they choose (Administration for Community Living [ACL], 2023).
 
-Try goals that bend. "Stay connected to the people I love" can mean dinner out on a good week and a text on a bad one. "Do something creative" can mean painting for an afternoon or humming a song in bed. **A goal that fits a bad day as well as a good one is a goal the client can keep.**
+In therapy, that might mean a client brings a supporter to an appointment, or asks you to explain something to both of them. **Talk to the client, and let the supporter support.** The client decides who's involved, what they hear, and what the client wants to do.
 
 ### Your Homework
 
 !!! keypoints "Key points"
-    - Review your session format options.
-    - Add a flare plan to your toolkit.
-    - Think of one client whose goals could bend.
+    - Write a session summary template.
+    - Try teach-back with three clients this week.
+    - Review your homework assignments for size and format.
 
 This week:
 
-1. Write down every session format you could offer: length, position, camera, phone. Which could you add?
-2. Adapt the sample flare plan in Lesson 15.4 for your practice.
-3. Think of a client with a fluctuating condition. **Ask them how they usually feel the day after a session.**
+1. Write a short session summary template like the one in Lesson 14.3.
+2. Use teach-back at least three times. Notice what you learn about your own explanations.
+3. Look at the homework you've given in the last month. Which tasks could be smaller, or in a different format?
+
+**Then think of one client whose "resistance" might be worth a second look.**

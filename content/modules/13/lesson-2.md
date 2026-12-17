@@ -1,34 +1,42 @@
-## Choosing a Platform
+## Qualified Interpreters
 
 !!! keypoints "Key points"
-    - The platform has to work by keyboard, with screen readers, and with captions.
-    - Ask vendors for their accessibility documentation.
-    - Test the client side yourself.
+    - A qualified interpreter can interpret effectively, accurately, and impartially, both ways.
+    - Certification is one sign of skill. RID offers the NIC and the CDI.
+    - Deaf interpreters can help in complex or high-stakes situations.
 
-Your telehealth platform is part of your practice, the same way your intake form is. If it doesn't work for a client, the session doesn't happen.
+Module 2 covered your duty to provide an interpreter and why you can't charge for one. This lesson covers how to do it well.
 
-Look for keyboard access, screen reader support, built-in captions, and a way to give an interpreter a large, stable video window. Many vendors publish accessibility conformance reports, often called VPATs. Zoom, for example, lists VPATs for its main products on its accessibility page and says its meetings support keyboard use, screen readers, automatic captions, and spotlighting an interpreter (Zoom, n.d.). **Ask your vendor for its report on the client side, since that's the part your clients use.**
+DOJ defines a qualified interpreter as someone who can "interpret effectively, accurately, and impartially," both receptively and expressively, with any specialized vocabulary needed (U.S. Department of Justice [DOJ], 2020). Knowing some sign language isn't enough.
 
-A report tells you what the vendor claims. Testing tells you what happens. Lesson 13.5 walks through a test you can do yourself.
+The Registry of Interpreters for the Deaf offers two national certifications: the National Interpreter Certification and the Certified Deaf Interpreter certification. Certified Deaf Interpreters are deaf or hard of hearing, have native or near-native ASL fluency, and are trained to use gesture, drawings, and other tools to support communication (Registry of Interpreters for the Deaf [RID], 2026). **In therapy, a Deaf interpreter working alongside a hearing interpreter can help when a client uses a regional or nonstandard signing style, or when the stakes are high.**
 
-### The Join Process
+When you contact an agency, ask whether they have interpreters with mental health experience.
+
+### Working With an Interpreter
 
 !!! keypoints "Key points"
-    - Every step between the link and the session is a chance to lose a client.
-    - Waiting rooms, downloads, and time limits all add friction.
-    - Send plain written instructions with every link.
+    - Talk to your client, and let the interpreter interpret.
+    - Brief the interpreter beforehand and keep the same one when you can.
+    - Ask the client about the interpreters they know, since Deaf communities can be small.
 
-The join process is often the weakest point. A client clicks a link, lands on a page, is asked to download an app or allow camera access, enters a waiting room, and waits. Each step can trip someone up: an unlabeled button for a screen reader user, a timeout for someone who types slowly, or a cluttered page for someone with a brain injury.
+A few habits make interpreted sessions go much better:
 
-Make it as short as your platform allows. Then write plain instructions and send them with each link:
+- **Speak to your client.** Look at them and say "you." Skip "tell him." The interpreter's job is to make your words theirs.
+- Brief the interpreter before the first session about the setting and any confidentiality rules. Interpreters follow their own professional ethics, and a short conversation helps.
+- Keep the same interpreter when you can. Consistency builds trust, and the interpreter learns the client's style.
+- Seat the interpreter near you, so the client can see both of you without turning their head back and forth.
+- Ask your client about interpreters. In a small Deaf community, your client may know every interpreter in town, and may not want one who knows their family.
 
-!!! note "Sample join instructions"
-    Your session is Tuesday at 2:00 p.m.
+Expect a short lag between your words and the signs. Pauses and silence work a little differently. Let them.
 
-    1. About 5 minutes before, open this link: [link]
-    2. If it asks, allow your camera and microphone.
-    3. You'll see a waiting screen. I'll let you in at 2:00.
+### Family Members and VRI
 
-    If anything doesn't work, call or text me at [number] and we'll switch to phone.
+!!! keypoints "Key points"
+    - You can't require a client to bring their own interpreter.
+    - Relying on adult companions is allowed only in narrow cases, and never on minor children outside emergencies.
+    - Video remote interpreting must meet specific performance standards.
 
-**The last line matters most.** A client who knows there's a backup is less likely to give up.
+The ADA says you can't require a client to bring someone to interpret. You can rely on an adult who came with them only in an emergency, or if the client asks, the adult agrees, and it's appropriate. You can't rely on a minor child except in an emergency (28 C.F.R. § 36.303(c)). **In therapy, a family member interpreting is almost never appropriate, since it shapes what the client can say.**
+
+Video remote interpreting, or VRI, connects you to an off-site interpreter by video (DOJ, 2020). It can work, but only if the technology does. The ADA requires real-time, full-motion video and audio over a high-speed connection, an image large enough to show the interpreter's face, arms, hands, and fingers, clear audio, and training for the people using it (28 C.F.R. § 36.303(f)). A frozen laptop screen meets none of those.

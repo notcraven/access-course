@@ -1,47 +1,34 @@
-## Service Animals
+## Fees People Can Plan For
 
 !!! keypoints "Key points"
-    - Under the ADA, a service animal is a dog trained to do work or tasks for a person with a disability.
-    - Dogs whose only role is comfort or emotional support aren't service animals under the ADA.
-    - You can ask two questions, and only when it isn't obvious what the dog does.
+    - Clients need to know your fees before they reach out.
+    - Say clearly what you accept and how to ask about a sliding scale.
+    - Don't make clients disclose a disability to get a lower fee.
 
-I'm not a lawyer, and this is general information.
+Module 8 covered how to write a fee page. Clients on fixed incomes, including those living on disability benefits, need to plan carefully. A clear fee page lets them decide before investing the energy to call.
 
-Under the ADA, service animals are "dogs that are individually trained to do work or perform tasks for people with disabilities." Dogs whose only function is to provide comfort or emotional support don't qualify (DOJ, 2020). A practice generally has to allow a service animal (28 C.F.R. § 36.302(c)(1)).
+If you offer a sliding scale, say so on the same page as your fees. Say how to ask for it, and keep the process simple. **Base a sliding scale on income or ability to pay, and leave diagnosis out of it.** Asking a client to prove a disability to get a lower fee is another disclosure tax.
 
-If it isn't obvious what the dog does, you can ask two questions: Is the dog a service animal required because of a disability? What work or task has the dog been trained to perform? You can't ask about the person's disability, require documentation, or ask the dog to demonstrate its task (DOJ, 2020). **For a therapist, the hardest part may be not asking more.**
+Keep payment methods flexible where you can. A payment portal that doesn't work with a screen reader is as much a barrier as an intake form that doesn't.
 
-You can ask that a service animal be removed only if it's out of control and the handler doesn't take effective action, or if it isn't housebroken. If that happens, you still have to offer the client your services without the animal present (DOJ, 2020).
-
-Emotional support animals are a different question. You can choose to welcome them, and many therapists do.
-
-### Seating and the Restroom
+### Costs You Carry
 
 !!! keypoints "Key points"
-    - Offer more than one kind of chair.
-    - Leave room for a wheelchair or walker to turn.
-    - Check the restroom route as part of your walk-through.
+    - Interpreters, alternative formats, and access changes are part of your costs.
+    - Planning for them ahead of time makes the first request easier.
+    - Check whether tax credits apply to your practice.
 
-Soft, low couches look welcoming. For a client with joint pain, a hip replacement, or weak legs, they can be hard to get out of without help. Offer at least one firm chair with arms at a standard height.
+Some access costs will land on you: an interpreter, a large-print packet, a ramp at your office. As Lesson 10.2 covered, you can't pass those costs on to the client who needs them.
 
-Leave space for a wheelchair, walker, or scooter to get in and turn around. Rearranging furniture is one of the ADA's own examples of barrier removal (28 C.F.R. § 36.304(b)). **And check the restroom: a client who can't use it may cut sessions short or skip them.**
+**Budget for access the way you budget for liability insurance.** You hope you'll need it rarely, and you plan as though you will. Module 12 covers a federal tax credit that can help small practices with some access costs.
 
-Your clinicians sit in your chairs far longer than any client. Module 16 covers seating and other accommodations for disabled therapists.
-
-### Your Walk-Through
+### Your Homework
 
 !!! keypoints "Key points"
-    - Walk your office route this week with a checklist.
-    - Fix what you can now, and list the rest.
-    - Describe what you find on your website.
+    - Rewrite your cancellation policy with options built in.
+    - List every way a client can book with you.
+    - Check your fee page for clarity and a sliding scale note.
 
-This is the homework. Walk the route from the parking lot to your chair, and note:
+Pull up your current cancellation policy. Rewrite it so the options come before the fee, using the sample in Lesson 10.3 as a starting point.
 
-- Parking, curb cuts, and the path to the door
-- Steps, door weight, and how the door opens
-- Stairs, elevator, and hallway width
-- Waiting room light, sound, scent, and seating
-- Restroom location and size
-- Your office's light, sound, scent, temperature, and seating
-
-**Fix one thing this week.** Take out a diffuser, add a lamp, or move a chair. Then add what you found to your "What to expect" page, with photos.
+Then list every way a client can reach you to book. If there's only one, add a second. **Finally, look at your fee page as Aisha would: Can she tell what a session costs, and what happens if she can't come?**

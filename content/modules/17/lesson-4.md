@@ -1,34 +1,36 @@
-## When You Can't Say Yes
+## Scent at Work
 
 !!! keypoints "Key points"
-    - Sometimes a request isn't possible, or isn't possible yet.
-    - Say so honestly, explain why, and look for another way.
-    - Talk to an attorney before you refuse something the law may require.
+    - Fragrance sensitivity affects clinicians who spend all day in your office.
+    - A fully fragrance-free office is simplest, and a fragrance-free zone can work when that isn't possible.
+    - Use unscented cleaning products everywhere.
 
-Some requests won't be possible. You may not be able to move to a ground-floor office, or offer evening hours, or keep a session at 30 minutes if a payer won't cover it.
+Module 12 made the case for a fragrance-free office for clients. For clinicians, the stakes are higher, because they're there all day.
 
-Be honest, and keep going: "I can't do evenings right now. Could a 4:30 video session work on your bad days?" **A "no" followed by an alternative keeps the relationship. A "no" followed by silence usually ends it.**
+The simplest approach is a fragrance-free office: no candles, plug-ins, diffusers, scented cleaning products, or air fresheners, and a request that everyone skip perfume and scented lotion on work days. Explain why, since most people don't know that fragrance can make others sick.
 
-If the request involves communication aids, interpreters, or policy changes, and you're inclined to refuse, talk with an attorney first. The legal limits, like undue burden or fundamental alteration, are narrower than many people assume.
+When a full ban isn't realistic, as in a shared building, the Job Accommodation Network suggests a fragrance-free zone: a smaller area where a ban can be enforced, located away from common paths, with air purifiers and fragrance-free cleaning products (JAN, n.d.-a). **Put the zone where the clinician actually works, including their therapy room.**
 
-### Not Yet
-
-!!! keypoints "Key points"
-    - Some requests take time to arrange.
-    - Say what you'll do and by when.
-    - Offer something in the meantime.
-
-Some requests are possible but not immediate: an interpreter, a large-print packet, a new chair. Say what you'll do and by when. "I'll have an interpreter booked by next Thursday. For this week, would you like to meet by video with captions, or reschedule?"
-
-**Then do it by when you said.** Missed deadlines on access requests feel personal to clients, because they often are.
-
-### When It's Not a Fit
+### Shared Offices
 
 !!! keypoints "Key points"
-    - Sometimes another provider can meet a need you can't.
-    - When you refer, help with the handoff.
-    - Check that your reason isn't really discomfort.
+    - Shared therapy rooms need shared rules.
+    - Agree on scent, light, temperature, and furniture as a practice.
+    - Leave the room as you'd want to find it.
 
-Occasionally, another provider really is a better fit, for example, a therapist who signs, or one whose office has an elevator when yours doesn't.
+Many group practices share therapy rooms across clinicians and days. That means one clinician's diffuser or dim lamp becomes another clinician's problem.
 
-If you refer, help with the handoff. Call the other provider, confirm they can meet the need, and keep seeing the client until the transition happens, if they want that. **Before you refer, ask yourself honestly whether the barrier is the request or your own discomfort with it.**
+Set shared rules for shared rooms: no fragrance, a lighting setup everyone can adjust, and furniture that stays put unless the clinician who needs it moved it. **Write the rules down and put them in onboarding, so a new clinician doesn't have to ask.**
+
+If a clinician needs a particular room, light, or chair because of a disability, try to assign them a room they can count on.
+
+### Light, Sound, and Breaks
+
+!!! keypoints "Key points"
+    - Lighting, noise, and temperature affect clinicians as much as clients.
+    - A place to rest between sessions helps clinicians with pain, fatigue, or sensory overload.
+    - Small changes cost little.
+
+Module 12's changes to light, sound, and temperature help clinicians too. Lamps and dimmers, quiet hallways, and temperature control in each room let clinicians adjust their own space.
+
+Consider a quiet room where clinicians can rest between sessions: a place to lie down, dim the lights, or sit somewhere other than their therapy chair. **For a clinician with chronic pain or a sensory processing difference, ten quiet minutes can decide whether the afternoon is possible.**

@@ -30,7 +30,7 @@ The rewrite keeps the substance. It drops the jargon, puts the client first, and
 
 Blog posts can be longer, since readers chose to read them. They still need headings and short paragraphs. A two-sentence summary at the top helps readers decide whether to keep going, and helps those who can't read the whole thing get the main point (World Wide Web Consortium [W3C], 2021).
 
-Handouts and downloadable documents need the same care. Use real headings, plain language, and real text. **If it matters, like a welcome letter or a policy, put it on a web page, too.** Module 9 covers PDFs and forms in detail.
+Handouts and downloadable documents need the same care. Use real headings, plain language, and real text. **If it matters, like a welcome letter or a policy, put it on a web page, too.** Module 10 covers PDFs and forms in detail.
 
 ### Your Homework
 

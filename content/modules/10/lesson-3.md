@@ -1,47 +1,40 @@
-## A Policy With Options
+## Three Kinds of PDF
 
 !!! keypoints "Key points"
-    - Give clients choices for days they can't come in as planned.
-    - Write the options into the policy so no one has to ask.
-    - Apply them to everyone.
+    - A scanned PDF is a picture of a page. Screen readers can't read it.
+    - An untagged PDF has text but no structure.
+    - A tagged PDF has headings, reading order, and labeled fields that assistive technology can use.
 
-Here's a cancellation policy that builds flexibility in. You'll want to adjust it to your practice.
+PDFs look the same on screen whether or not they're accessible. Underneath, they come in roughly three kinds.
 
-!!! letter "Sample cancellation policy"
-    **If you need to cancel**
+A **scanned PDF** is an image of paper. There's no text in it at all, only pixels shaped like letters. A screen reader finds nothing to read, and zooming just makes the picture blurry. If you can't highlight a word with your cursor, this is probably what you have.
 
-    Let me know at least 24 hours ahead and there's no charge.
+An **untagged PDF** has real text, usually because it was exported from a word processor without accessibility settings. A screen reader can read the words, but it may read them in the wrong order, run columns together, and skip over form fields it can't identify.
 
-    If something comes up with less notice, you have options:
+A **tagged PDF** carries a hidden structure that says what each piece is: heading, paragraph, list, table, form field, image with alt text. The PDF Association describes PDF/UA, the international standard for accessible PDFs, as a way of making PDFs that conform to WCAG (PDF Association, n.d.). **A fillable intake form needs to be this kind, with labels on every field.**
 
-    - Switch to a video or phone session at the same time
-    - Do a shorter session, if a full one is too much today
-    - Reschedule for another day this week, if I have an opening
-
-    If none of those work, I'll charge the session fee. If your health makes short-notice changes likely, let's talk about it. We can work out a plan that fits.
-
-**The options come first, and the fee comes last.** Clients see right away that there's a way to keep their slot.
-
-### Consistency and Records
+### Checking a PDF
 
 !!! keypoints "Key points"
-    - Offer the same options to every client.
-    - When you make a disability-related change for someone, write it down.
-    - Keep records factual and brief.
+    - Try to select the text. If you can't, it's a scan.
+    - Acrobat Pro and the free PAC checker can find many problems.
+    - Automated checks miss things, just as they do on websites.
 
-Offer the policy's options to every client, including the ones you don't know are disabled. That avoids requiring disclosure, and it keeps your decisions consistent.
+Start with a quick test: open the PDF and try to highlight a sentence. Then press Tab and see whether the cursor moves through the form fields in a sensible order.
 
-When a client asks for something beyond the written policy because of a disability, note what they asked for, what you agreed to, and when. Keep it brief and factual. **A record helps you follow through and shows you took the request seriously.**
+For a fuller check, Adobe Acrobat Pro includes an accessibility checker and tools to fix what it finds (Adobe, 2026). PAC, a free PDF accessibility checker from axes4, is widely used too. Its 2026 version was in beta as of late 2025 (PDF Association, 2025). Both will catch missing tags, missing alt text, and unlabeled fields.
 
-If you ever decide you can't make a requested change, record why and what you offered instead. This is a good moment to talk with an attorney before you finalize the decision.
+Like the website checkers in Module 4, PDF checkers can't tell whether your alt text makes sense or whether the reading order matches the meaning. **A clean report means the checker found nothing it knows how to find.** If you can, ask a screen reader user to try the form, and pay them for their time.
 
-### Planning Ahead for Hard Weeks
+### Make It a Web Page
 
 !!! keypoints "Key points"
-    - For clients whose health often changes, make a plan together early.
-    - Agree on how they'll let you know, and what you'll do.
-    - Revisit the plan as things change.
+    - Many PDFs are easier to replace than to fix.
+    - A web page or web form works on phones, with screen readers, and with zoom.
+    - Keep a PDF only if there's a real reason for one, such as printing.
 
-For clients with conditions you know fluctuate, a short conversation early on can prevent a lot of strain later. Ask how they'd like to handle bad days. Would they rather switch to video, text you a quick message, or skip the session without a long explanation?
+Fixing a PDF properly takes time and, for complex forms, skill. Often the better move is to stop using the PDF.
 
-**Agreeing on a plan in advance means the client doesn't have to negotiate while they're in pain.** Module 15 goes further into planning for fluctuating capacity.
+A welcome letter, a fee policy, or directions to your office can live on a web page. An intake form can live in your portal or a form builder. A web page reflows on a phone, works with screen readers, and responds to the client's own text size settings. **Most PDFs on a therapy website could be web pages.**
+
+Keep a PDF when people need to print it or when a third party requires one. Then make it tagged, and offer the same information another way. Module 8 covered the writing. This module covers the container.

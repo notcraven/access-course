@@ -4,7 +4,7 @@
 title: Final Assessment
 pass: 80
 intro:
-  - This assessment covers all 19 modules, two questions each. The questions are new. None of them appears in a module's quick checks, practice scenarios, or knowledge check.
+  - This assessment covers all 20 modules, two questions each. The questions are new. None of them appears in a module's quick checks, practice scenarios, or knowledge check.
   - Score 80% or higher to pass. Each explanation links back to the module it draws on, so a missed question tells you where to review. You can retake it as often as you like, and your best score is kept with the rest of your progress.
   - Your answers are saved in this browser as you go, so you can stop partway and come back.
 questions:
@@ -171,8 +171,28 @@ questions:
     - text: The page has no jargon.
   explanation: Readability scores measure length. Only a person can tell you whether they understood.
 
-# Part 3
 - module: 9
+  prompt: Your Psychology Today intro video has automatic captions. What should you do before relying on them?
+  options:
+    - text: Watch them all the way through and correct every error.
+      correct: true
+    - text: Nothing, since automatic captions meet WCAG on their own as long as the platform generated them.
+    - text: Turn them off, since inaccurate captions are worse than none at all for every viewer.
+    - text: Add a note saying captions may contain errors and leave them as they are.
+  explanation: The W3C says automatic captions usually need significant editing. Therapy terms are easy for software to get wrong.
+
+- module: 9
+  prompt: You post a carousel of five slides with tips on sleep. What makes it accessible to a screen reader user?
+  options:
+    - text: Alt text on each slide, or the tips written out in the post
+      correct: true
+    - text: Bright colors and large fonts on every slide so the text is easy to see
+    - text: A single emoji at the start of the caption to show what the post is about
+    - text: Hashtags in all lowercase so they're easy to type
+  explanation: Text inside an image can't be read by a screen reader. Put the words somewhere it can reach.
+
+# Part 3
+- module: 10
   prompt: Your intake packet is a scanned PDF. A client who uses a screen reader can't fill it in. What's the best fix?
   options:
     - text: Offer another way to complete it now, and replace the scan with an accessible web form or tagged document.
@@ -182,7 +202,7 @@ questions:
     - text: Mail the same scanned PDF on paper.
   explanation: Scanned PDFs can't be read by screen readers. Offer alternatives to everyone, and don't charge for them.
 
-- module: 9
+- module: 10
   prompt: Your online form times out after ten minutes without a warning. Why is that a barrier?
   options:
     - text: Clients who need more time lose their work without a chance to extend it.
@@ -192,8 +212,8 @@ questions:
     - text: It only matters for clients using phones.
   explanation: Forms should warn clients and let them extend time limits.
 
-- module: 10
-  prompt: A client with a chronic illness has missed three sessions because of flares. Your policy charges a late-cancel fee. What fits Module 10?
+- module: 11
+  prompt: A client with a chronic illness has missed three sessions because of flares. Your policy charges a late-cancel fee. What fits Module 11?
   options:
     - text: Consider a reasonable modification, such as switching to video or phone on flare days.
       correct: true
@@ -202,7 +222,7 @@ questions:
     - text: Waive the fee only if she brings a doctor's note for each missed session, so the policy stays fair to everyone.
   explanation: Policies may need reasonable modifications, unless the change would fundamentally alter the service.
 
-- module: 10
+- module: 11
   prompt: What should a sliding scale be based on?
   options:
     - text: Income, without asking for a diagnosis
@@ -212,7 +232,7 @@ questions:
     - text: How many sessions the client needs
   explanation: A disclosure-free basis keeps the scale fair and private.
 
-- module: 11
+- module: 12
   prompt: Your waiting room has bright overhead lights, a ticking clock, and a plug-in air freshener. What's a good first step?
   options:
     - text: Remove the air freshener, add lamps, and ask clients what works for them.
@@ -222,7 +242,7 @@ questions:
     - text: Add a second air freshener with a milder scent.
   explanation: Light, sound, and scent all affect how a session goes.
 
-- module: 11
+- module: 12
   prompt: A client arrives with a dog and says it's a service animal. What may you ask?
   options:
     - text: Whether it's required because of a disability, and what task it's trained to do
@@ -233,7 +253,7 @@ questions:
   explanation: You can ask two questions, and nothing more.
 
 # Part 4
-- module: 12
+- module: 13
   prompt: A Deaf client who signs asks for an ASL interpreter. Why aren't written notes enough for therapy?
   options:
     - text: ASL is a complete language, and therapy depends on nuanced back-and-forth communication.
@@ -243,7 +263,7 @@ questions:
     - text: Interpreters cost the practice less than the extra session time written notes would take.
   explanation: Use qualified interpreters for therapy with a Deaf client who signs.
 
-- module: 12
+- module: 13
   prompt: During a session with an interpreter, where should you look and who should you address?
   options:
     - text: Look at and speak directly to your client.
@@ -253,8 +273,8 @@ questions:
     - text: Write your questions down instead.
   explanation: Talk to your client. The interpreter conveys what you say.
 
-- module: 13
-  prompt: Your join instructions for telehealth are a long email with five links. What does Module 13 suggest?
+- module: 14
+  prompt: Your join instructions for telehealth are a long email with five links. What does Module 14 suggest?
   options:
     - text: Keep the join process short, use plain instructions, and include a backup, like a phone number.
       correct: true
@@ -263,7 +283,7 @@ questions:
     - text: Switch to a platform that requires clients to download an app and create an account before each session.
   explanation: Always include a backup in case the video link fails.
 
-- module: 13
+- module: 14
   prompt: Why light your face and use a good microphone in telehealth?
   options:
     - text: Clients who lipread or hear less well can follow you more easily.
@@ -273,7 +293,7 @@ questions:
     - text: Clear audio and video mean you no longer need to offer captions or a backup phone option.
   explanation: Clear video and audio help everyone, and some clients rely on them.
 
-- module: 14
+- module: 15
   prompt: A client with a brain injury keeps forgetting the week's homework. What should you consider first?
   options:
     - text: A memory barrier, before you call it resistance
@@ -283,7 +303,7 @@ questions:
     - text: Giving more homework
   explanation: Forgotten tasks can be memory barriers. Ask first.
 
-- module: 14
+- module: 15
   prompt: Which homework is most likely to stick for a client with cognitive access needs?
   options:
     - text: One small task tied to an existing routine, with a written reminder in their chosen format
@@ -293,7 +313,7 @@ questions:
     - text: Whatever they remember from the session
   explanation: Make homework small, linked to routines, and reviewed without shame.
 
-- module: 15
+- module: 16
   prompt: A client with ME/CFS says she crashes for two days after sessions. What should you adjust?
   options:
     - text: Session length, format, or pacing, to fit her energy
@@ -303,7 +323,7 @@ questions:
     - text: See her more often.
   explanation: Physical, mental, and emotional effort, including therapy, can cost clients days.
 
-- module: 15
+- module: 16
   prompt: When is the best time to make a flare plan with a client?
   options:
     - text: On a good day, together
@@ -314,7 +334,7 @@ questions:
   explanation: A plan made on a good day is ready when it's needed.
 
 # Part 5
-- module: 16
+- module: 17
   prompt: A clinician in your practice asks for a later start time because mornings are hard with her condition. What should you do?
   options:
     - text: Thank her, talk it through, ask only what you need, and keep medical details confidential.
@@ -324,7 +344,7 @@ questions:
     - text: Say no, since everyone starts at 8.
   explanation: A request can be in plain English. Talk it through, and keep medical information confidential.
 
-- module: 16
+- module: 17
   prompt: Your practice has eight employees. Does Title I of the ADA apply?
   options:
     - text: No. Title I covers employers with 15 or more employees. A state law may still apply.
@@ -334,7 +354,7 @@ questions:
     - text: Only if the employees are disabled.
   explanation: State laws, like Michigan's, may cover smaller employers. Ask an attorney.
 
-- module: 17
+- module: 18
   prompt: A client asks to keep the overhead light off. What's the best response?
   options:
     - text: Turn it off and ask whether that's better.
@@ -344,7 +364,7 @@ questions:
     - text: Explain why you need the light on.
   explanation: Meet the need first. You can explore meaning later.
 
-- module: 17
+- module: 18
   prompt: You can't offer a client the evening hours they asked for. What should you do?
   options:
     - text: Say so honestly and offer another option.
@@ -354,7 +374,7 @@ questions:
     - text: Refer them out without explanation.
   explanation: A “no” followed by an alternative keeps the relationship.
 
-- module: 18
+- module: 19
   prompt: An auditor's report is one page with a “Certified Compliant” badge. What's missing?
   options:
     - text: The standard, version, and level tested, each problem found, and how to fix it
@@ -364,7 +384,7 @@ questions:
     - text: A written guarantee from the auditor that the practice can't be sued over its website
   explanation: A useful report tells you what to fix, in what order, and why.
 
-- module: 18
+- module: 19
   prompt: Why combine automated tools, manual review, and testing with disabled people?
   options:
     - text: Each finds problems the others miss.
@@ -374,7 +394,7 @@ questions:
     - text: It makes the audit cheaper.
   explanation: Tools assist, manual review checks criteria, and users find real-world problems.
 
-- module: 19
+- module: 20
   prompt: Your accessibility statement was last reviewed three years ago. What should you do?
   options:
     - text: Review the plan and statement, update what's changed, and then change the date.
@@ -384,7 +404,7 @@ questions:
     - text: Leave it. Old statements are fine.
   explanation: Change the date only when you've actually reviewed it.
 
-- module: 19
+- module: 20
   prompt: Which belongs in an accessibility statement, according to W3C guidance?
   options:
     - text: Known limitations, in plain language

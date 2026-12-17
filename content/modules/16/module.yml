@@ -1,258 +1,246 @@
 number: 16
-part: 5
-title: When the Therapist Is Disabled
-subtitle: Accommodating disabled and chronically ill clinicians in a group practice.
-time: About 50 to 70 minutes (20 to 25 reading, 30 to 45 practice and reflection)
+part: 4
+title: Fluctuating Capacity
+subtitle: Pain, fatigue, and chronic illness, and therapy that bends with the body.
+time: About 40 to 60 minutes (15 to 20 reading, 25 to 40 practice and reflection)
 updated: 2026-12-16
-legal: true
 
 objectives:
-  - Explain why disabled clinicians often hide their needs, and what that costs a practice.
-  - Distinguish the ADA's rules for employees (Title I) from its rules for clients (Title III), including who's covered.
-  - Respond to an accommodation request through an interactive process, asking only what you need.
-  - Keep a clinician's medical information confidential and document accommodations appropriately.
-  - Make workspaces fragrance-free, sensory-friendly, and comfortable for a job that's mostly sitting.
-  - Write an accommodation process that makes asking routine.
+  - Describe how common chronic pain and fluctuating illness are, using current federal data.
+  - Explain post-exertional malaise and why therapy itself can trigger it.
+  - Adapt session length, format, and pacing to a client's energy on the day.
+  - Respond to clients with chronic illness in ways that convey belief, and recognize medical trauma.
+  - Build a flare plan with a client before it's needed.
+  - Set therapy goals based on values that hold up on bad days.
 
 opening: |
-  Nadia has been a therapist at a busy group practice for two years. She has fibromyalgia. Her schedule runs six clients back to back, three days a week, in a shared office with a low couch, a plug-in air freshener, and an overhead light she can't dim.
+  Rosa is 37 and has ME/CFS. Before she got sick she was a middle school science teacher. Now she works four hours a week from home, on good weeks.
 
-  By the fourth session her hips ache and her head is pounding. By the sixth she's counting minutes. She's started canceling Thursdays, and the owner has noticed.
+  Her therapist is kind and energetic. In their third session, they dig into the loss of her teaching career, and Rosa cries for most of the hour. It feels important. Her therapist suggests she try a little more activity each week, starting with a walk around the block.
 
-  She hasn't said why. Last year, a colleague who asked for a later start time was described at a staff meeting as "not really committed to the team." Nadia heard the laughter that followed.
+  Rosa spends the next four days in bed. She cancels the following session by text. The therapist writes back, "No worries! Remember, the more we avoid, the harder it gets."
+
+  Rosa doesn't answer.
 
 lessons:
   - slug: lesson-1
-    title: Disabled clinicians are already here
-    summary: Why clinicians hide disability at work, what it costs them and the practice, and why the first response matters.
+    title: Bodies that change by the day
+    summary: How common chronic pain and fluctuating illness are, and how effort, including therapy, can cost clients days.
     check:
-      prompt: Why hasn't Nadia asked for anything?
+      prompt: What happened to Rosa after her third session?
       options:
-        - text: She's seen how a colleague's request was treated
-          feedback: Right. The practice taught her that asking is risky.
+        - text: She likely had post-exertional malaise after an emotionally intense session and a walk
+          feedback: Right. Both physical and emotional effort can trigger it.
           correct: true
-        - text: She doesn't need anything
-          feedback: She's in pain and canceling days. She needs something.
-        - text: She doesn't know the law
-          feedback: She may or may not. Fear of how she'll be seen is the bigger barrier.
+        - text: She was avoiding therapy
+          feedback: She was in bed. Her body set the limit.
+        - text: She didn't want to work on grief
+          feedback: She did the work. It cost her.
   - slug: lesson-2
-    title: What employment law asks
-    summary: Title I versus Title III, the 15-employee threshold, state laws, and employees versus contractors.
+    title: Shaping the session
+    summary: Shorter sessions, position and camera choices, energy check-ins, and caution with activity increases.
     check:
-      prompt: A group practice pays all its clinicians as 1099 contractors. Does that settle whether Title I applies to them?
+      prompt: A client with ME/CFS rates her energy at 3 out of 10 at the start of a session. What's the best plan?
       options:
-        - text: No. It depends on the facts, especially who controls how the work is done.
-          feedback: Right. The label alone doesn't decide it. Ask an attorney.
+        - text: Focus on support and grounding, and end before she's drained
+          feedback: Right. Match the session to the day.
           correct: true
-        - text: Yes. Contractors are never covered.
-          feedback: The EEOC looks at the real relationship, whatever the parties call it.
-        - text: Yes. Everyone in a practice is covered.
-          feedback: Independent contractors usually aren't covered as employees.
+        - text: Push through the planned material
+          feedback: That risks a crash.
+        - text: Cancel the session
+          feedback: A lighter session can still help. Ask her.
   - slug: lesson-3
-    title: The interactive process
-    summary: How a request starts, talking it through, what you can ask, confidentiality, and keeping records.
+    title: Being believed and medical trauma
+    summary: Why clients expect doubt, saying you believe them, and recognizing medical trauma in the room.
     check:
-      prompt: A clinician says, “The air freshener in the hall is giving me migraines.” What is that?
+      prompt: Does a therapist need a diagnosis to believe a client's symptoms?
       options:
-        - text: A possible accommodation request, and the start of a conversation
-          feedback: Right. No special words are required.
+        - text: No. The client's experience is enough to work with.
+          feedback: Right. Many clients are still waiting for a diagnosis.
           correct: true
-        - text: A complaint to ignore until they file a formal request
-          feedback: The EEOC says plain English is enough.
-        - text: A reason to ask for their full medical history
-          feedback: Ask only what you need to understand the need and the accommodation.
+        - text: Yes, to avoid colluding
+          feedback: Believing someone's experience isn't collusion.
+        - text: Only if a doctor confirms it
+          feedback: That repeats what many clients have already been through.
   - slug: lesson-4
-    title: Scent and sensory workspaces
-    summary: Fragrance-free offices and zones, shared rooms, light, sound, and places to rest.
+    title: Planning for bad days
+    summary: A sample flare plan, and deciding together what counts as attending.
     check:
-      prompt: Your building's other tenants won't go fragrance-free. What can you do?
+      prompt: When is the best time to make a flare plan?
       options:
-        - text: Create a fragrance-free zone around the clinician's workspace, with air purifiers and unscented cleaning products
-          feedback: Right. That's one of JAN's suggestions.
+        - text: Early, on a good day
+          feedback: Right. Then no one has to negotiate in a crisis.
           correct: true
-        - text: Nothing, since you can't control the building
-          feedback: You can control your own space.
-        - text: Ask the clinician to wear a mask
-          feedback: That puts the whole burden on them.
+        - text: During a flare
+          feedback: That's when the client has the least energy to plan.
+        - text: Only after three missed sessions
+          feedback: By then, the relationship may already be strained.
   - slug: lesson-5
-    title: Bodies that sit all day
-    summary: Seating, standing options, schedules with breaks, and telehealth days as accommodations.
+    title: Grief, identity, and goals that bend
+    summary: Grief for a former life, disability identity, values-based goals, and this module's homework.
     check:
-      prompt: Which can be a reasonable accommodation, according to the EEOC?
+      prompt: Which goal bends with a fluctuating condition?
       options:
-        - text: Periodic breaks or adjusted start times
-          feedback: Right. Modified schedules are on the EEOC's list.
+        - text: “Stay connected to the people I love”
+          feedback: Right. It can be dinner out or a text.
           correct: true
-        - text: Only equipment purchases
-          feedback: Schedules and telework can count too.
-        - text: Nothing that affects the schedule
-          feedback: Schedule changes are a common accommodation.
-  - slug: lesson-6
-    title: Making disclosure safe
-    summary: A written request process, how you respond, and this module's homework.
-    check:
-      prompt: A clinician asks for a 15-minute break after every two sessions. What's the best first response?
-      options:
-        - text: “Thank you for telling me. Let's look at your schedule together.”
-          feedback: Right. You thank them and start solving the problem.
-          correct: true
-        - text: “Others manage fine with a full schedule.”
-          feedback: That teaches everyone in the practice to stay quiet.
-        - text: “What's your diagnosis?”
-          feedback: Start with what would help.
+        - text: “See friends every weekend”
+          feedback: That's output, and it'll fail on bad weekends.
+        - text: “Go back to work full-time by June”
+          feedback: That may not be in the client's control.
 
 practice:
-  intro: Each scenario shows a decision a practice owner might face and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  intro: Each scenario shows a decision about fluctuating capacity and three possible responses. Choose one to see how it holds up.
   scenarios:
-    - title: Nadia's Thursdays
-      setup: You own Nadia's practice. She's canceled three Thursdays this month.
+    - title: Rosa's text
+      setup: You're Rosa's therapist. You've just read her cancellation and realized what you wrote back.
       options:
-        - text: Meet privately, say you've noticed and want to understand what would make the workday easier, and listen.
-          feedback: You open a door without demanding a diagnosis.
+        - text: Write again, apologize, ask how she's doing, and ask how she usually feels after sessions.
+          feedback: You repair the misstep and start learning about her limits.
           best: true
-        - text: Tell her that attendance is part of the job.
-          feedback: That's true, and it closes the door on the reason.
-        - text: Mention it at the next staff meeting.
-          feedback: Public pressure makes disclosure less likely, and her health is private.
-    - title: The staff meeting joke
-      setup: At a staff meeting, a clinician jokes that a colleague with a later start time “gets to sleep in.”
+        - text: Wait for her to reach out.
+          feedback: Your last message may have been the reason she didn't.
+        - text: Send her an article about avoidance.
+          feedback: That doubles down on the wrong reading.
+    - title: The hour
+      setup: A client with chronic pain says sitting for 50 minutes is the hardest part of therapy.
       options:
-        - text: Say plainly that schedule changes are worked out privately and the practice supports them, and move on.
-          feedback: Everyone watching learns that asking is safe here.
+        - text: Offer options like standing, reclining, moving, or a shorter session, and ask which she'd like to try.
+          feedback: You change the setup to fit her body.
           best: true
-        - text: Laugh along to keep things light.
-          feedback: Others will notice, and remember.
-        - text: Explain the colleague's condition so people understand.
-          feedback: That breaks confidentiality.
-    - title: The documentation question
-      setup: A clinician asks for an ergonomic chair for a back condition that isn't obvious.
+        - text: Tell her the time goes faster once she's used to it.
+          feedback: Pain doesn't adapt to the schedule.
+        - text: Suggest she take more pain medication before sessions.
+          feedback: That's not your call, and it misses easier options.
+    - title: “It's probably stress”
+      setup: A client describes new symptoms her doctor called “probably stress.” She looks at you as if waiting for you to agree.
       options:
-        - text: Buy the chair, or ask for limited documentation of the condition and the need if you truly need it.
-          feedback: You keep any request for information narrow.
+        - text: Say you believe her symptoms are real, and ask how it felt to hear that.
+          feedback: You avoid becoming one more provider who doubts her.
           best: true
-        - text: Ask for all their medical records.
-          feedback: The EEOC limits documentation to what's needed.
-        - text: Say no, since the chair costs money.
-          feedback: A chair is rarely an undue hardship. Talk with an attorney before you refuse.
-    - title: The shared room
-      setup: Two clinicians share a room. One uses a diffuser. The other has asthma that flares with scent.
+        - text: Agree that stress can cause physical symptoms.
+          feedback: It can, and in this moment she'll hear it as doubt.
+        - text: Change the subject to something you can work on.
+          feedback: She may read that as agreement with the doctor.
+    - title: The long flare
+      setup: A client with lupus has missed three weeks during a flare. Your policy says discharge after three missed sessions.
       options:
-        - text: Make shared rooms fragrance-free for everyone and explain why.
-          feedback: A shared rule protects the clinician who needs it without singling them out.
+        - text: Reach out, tell her her spot is safe, and offer short check-ins until she's able to do more.
+          feedback: You keep the relationship going through the hard stretch.
           best: true
-        - text: Ask the clinician with asthma to switch rooms.
-          feedback: That may help, and it moves the burden onto the person who's affected.
-        - text: Let them work it out.
-          feedback: That leaves the clinician with less power to negotiate alone.
-    - title: The telehealth request
-      setup: A clinician with MS asks to work from home on telehealth two days a week.
+        - text: Follow the policy.
+          feedback: Your policy needs room for illness.
+        - text: Wait to see whether she comes back.
+          feedback: She may be wondering whether she still has a therapist.
+    - title: The activation plan
+      setup: You'd like to use behavioral activation with a client who has long COVID and gets worse after effort.
       options:
-        - text: Talk through which clients and days would work, and try it with a check-in after a month.
-          feedback: You treat it as an interactive process and build in review.
+        - text: Talk with her about her energy limits first, keep activities within them, and coordinate with her medical team.
+          feedback: You adapt the approach to her body.
           best: true
-        - text: Say everyone has to be in the office.
-          feedback: The EEOC says work location policies may need to change as an accommodation.
-        - text: Agree, but cut their caseload.
-          feedback: An accommodation shouldn't come with a penalty.
+        - text: Increase activity a little each week, as usual.
+          feedback: For a client with PEM, that can make things worse.
+        - text: Skip behavioral approaches entirely.
+          feedback: Some can still help, adapted to her limits.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: Which part of the ADA protects employees?
+    - prompt: In 2023, about what share of U.S. adults had chronic pain?
       options:
-        - {text: "Title I", correct: true}
-        - {text: "Title III"}
-        - {text: "Section 1557"}
-        - {text: "HIPAA"}
-      explanation: Title III covers clients as members of the public. Title I covers employment.
-    - prompt: How many employees does Title I require?
+        - {text: "About 24%", correct: true}
+        - {text: "About 5%"}
+        - {text: "About 50%"}
+        - {text: "About 75%"}
+      explanation: NCHS reported 24.3%.
+    - prompt: What does high-impact chronic pain mean?
       options:
-        - {text: "15 or more, for 20 or more weeks in the current or previous year", correct: true}
-        - {text: "1 or more"}
-        - {text: "50 or more"}
-        - {text: "100 or more"}
-      explanation: Some state laws cover smaller employers.
-    - prompt: What does Michigan's disability civil rights law say counts as an employer?
+        - {text: "Pain that frequently limits life or work activities", correct: true}
+        - {text: "Pain from an injury"}
+        - {text: "Pain that lasts a week"}
+        - {text: "Pain treated with surgery"}
+      explanation: 8.5% of adults had it in 2023.
+    - prompt: How many people in the United States may have ME/CFS, according to CDC?
       options:
-        - {text: "Anyone with one or more employees", correct: true}
-        - {text: "Only employers with 15 or more employees"}
-        - {text: "Only state agencies"}
-        - {text: "Only nonprofits"}
-      explanation: State laws can reach much smaller practices than the ADA.
-    - prompt: What decides whether a clinician is an employee or a contractor under federal EEO law?
+        - {text: "As many as 3.3 million, mostly undiagnosed", correct: true}
+        - {text: "About 1,000"}
+        - {text: "About 50,000"}
+        - {text: "About 30 million"}
+      explanation: CDC says the vast majority are undiagnosed.
+    - prompt: What can trigger post-exertional malaise?
       options:
-        - {text: "All the circumstances, especially who controls how the work is done", correct: true}
-        - {text: "The label on the contract"}
-        - {text: "How they're paid"}
-        - {text: "Their license type"}
-      explanation: The label alone doesn't decide it.
-    - prompt: Does a clinician have to say “reasonable accommodation” to make a request?
+        - {text: "Physical, mental, or emotional effort", correct: true}
+        - {text: "Only physical exercise"}
+        - {text: "Only sleep loss"}
+        - {text: "Nothing predictable"}
+      explanation: That includes the effort of therapy.
+    - prompt: What's a useful question for a client with PEM?
       options:
-        - {text: "No. Plain English is enough", correct: true}
-        - {text: "Yes"}
-        - {text: "Only in writing"}
-        - {text: "Only through a lawyer"}
-      explanation: The EEOC says no special words are needed.
-    - prompt: Can an employer choose a different accommodation than the one requested?
+        - {text: "How do you usually feel the day after our sessions?", correct: true}
+        - {text: "Why do you keep canceling?"}
+        - {text: "Have you tried pushing through?"}
+        - {text: "Are you sure it's not anxiety?"}
+      explanation: The answer can change how you pace the work.
+    - prompt: Why be careful with steadily increasing activity for clients with PEM?
       options:
-        - {text: "Yes, if the chosen one is effective", correct: true}
-        - {text: "Yes, even if it doesn't work"}
-        - {text: "No, never"}
-        - {text: "Only if it's cheaper"}
-      explanation: The alternative has to work.
-    - prompt: Where should a clinician's medical information be kept?
+        - {text: "Pushing past their energy limit can make symptoms worse", correct: true}
+        - {text: "Activity never helps anyone"}
+        - {text: "It's against the law"}
+        - {text: "Clients don't like it"}
+      explanation: Staying within the energy limit is often the goal.
+    - prompt: What should you say early to a client with chronic illness?
       options:
-        - {text: "In a confidential medical file, separate from personnel records", correct: true}
-        - {text: "In their personnel file"}
-        - {text: "In a shared team folder"}
-        - {text: "Nowhere"}
-      explanation: Confidentiality is required.
-    - prompt: What does JAN suggest when a full fragrance ban isn't possible?
+        - {text: "That you believe their symptoms are real", correct: true}
+        - {text: "That stress causes most symptoms"}
+        - {text: "That they should get a diagnosis first"}
+        - {text: "Nothing about it"}
+      explanation: Many clients expect doubt.
+    - prompt: Who writes a flare plan?
       options:
-        - {text: "A fragrance-free zone with air purifiers and unscented cleaning products", correct: true}
-        - {text: "Stronger air fresheners"}
-        - {text: "Ignoring it"}
-        - {text: "Asking the employee to quit"}
-      explanation: A smaller zone can be enforced.
-    - prompt: Which is on JAN's list of ideas for fibromyalgia-related pain?
+        - {text: "The client, in their own words, with you", correct: true}
+        - {text: "The therapist alone"}
+        - {text: "The client's doctor"}
+        - {text: "The insurance company"}
+      explanation: You both keep a copy.
+    - prompt: What can count as attending on a low day?
       options:
-        - {text: "Ergonomic and adjustable office chairs", correct: true}
-        - {text: "Longer sessions"}
-        - {text: "More back-to-back appointments"}
-        - {text: "Lower lighting only"}
-      explanation: JAN also lists stand-lean stools and flexible schedules.
-    - prompt: What's the most important part of an accommodation process?
+        - {text: "Whatever you and the client agree on, such as a short call", correct: true}
+        - {text: "Only a full in-person session"}
+        - {text: "Nothing"}
+        - {text: "Only a video session"}
+      explanation: Decide together.
+    - prompt: What makes a goal bend with fluctuating capacity?
       options:
-        - {text: "That everyone knows about it and asking feels routine", correct: true}
-        - {text: "That it's long and detailed"}
-        - {text: "That it requires a doctor's note every time"}
-        - {text: "That it's kept secret"}
-      explanation: When asking is routine, no one has to wonder whether it's safe.
+        - {text: "It's based on values and can be met on a bad day", correct: true}
+        - {text: "It's measured in hours"}
+        - {text: "It has a deadline"}
+        - {text: "It's set by the therapist"}
+      explanation: Output goals can become one more way to fail.
 
 case_return:
-  intro: Nadia is canceling Thursdays and hasn't told anyone why.
+  intro: Rosa spent four days in bed and didn't answer her therapist's text about avoidance.
   questions:
-    - What would Nadia need to see in the practice before she felt safe asking?
-    - Which changes to her workday would cost the practice little?
-    - How should the owner have handled the staff meeting comment last year?
+    - What did Rosa's therapist miss about effort and ME/CFS?
+    - How might the third session have been paced differently?
+    - What would a flare plan for Rosa include?
 
 takeaways:
-  - Disabled clinicians are already in your practice, and many hide what they need because asking feels risky.
-  - Title I of the ADA covers employees of practices with 15 or more employees. State laws may cover smaller practices. Contractor status depends on the facts.
-  - A request can be in plain English. Talk it through, ask only what you need, and keep medical information confidential.
-  - Go fragrance-free, or create fragrance-free zones, and set shared rules for shared rooms.
-  - Let clinicians choose their seating, build breaks into schedules, and consider telehealth days.
-  - Write down an accommodation process and respond to the first request well.
+  - Chronic pain and fluctuating illness are common. The client you saw last week tells you only part of this week.
+  - Post-exertional malaise means physical, mental, and emotional effort, including therapy, can cost clients days.
+  - Adjust session length, format, and pacing to the client's energy, and be careful asking for more activity.
+  - Tell clients you believe their symptoms. Watch for medical trauma.
+  - Make a flare plan together on a good day, and decide what counts as attending.
+  - Make room for grief, and set goals that bend.
 
 closing: |
-  The practices that make therapy accessible to clients also make it possible for disabled therapists to keep doing the work. Your clinicians spend more time in your office than any client does. The next module turns to the conversations at the heart of all of this: asking about access needs, and answering requests well.
+  This ends Part 4, In the Session. You've followed clients from how they communicate and connect through how they think and how their bodies change. Part 5 turns to keeping all of this going: talking about accommodations, choosing vendors, and writing an access plan you can stand behind.
 
 reflection:
-  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
   questions:
-    - Have you ever hidden a health need at work? What made you decide?
-    - What has your practice taught people about asking for help, through what's said and what isn't?
-    - How would you feel if a clinician asked you for an accommodation tomorrow?
-    - How much of your office was designed with clinicians' bodies in mind?
-    - What one change could make the workday easier for everyone in your practice?
+    - When have you read a client's cancellations as avoidance? What else might have been going on?
+    - How do you feel when a client says they can't do something you've suggested?
+    - Which of your usual approaches assume a steady body?
+    - What would you want in your own flare plan?
+    - How do you hold hope with a client whose condition may not improve?

@@ -1,35 +1,46 @@
-## Taking Inventory
+## Three Kinds of Testing
 
 !!! keypoints "Key points"
-    - Walk through every place a client meets your practice.
-    - Use the course's modules as your checklist.
-    - Write down what you find, without fixing anything yet.
+    - Automated tools find some problems quickly and miss many others.
+    - Manual review by a skilled person catches what tools can't.
+    - Testing with disabled users finds problems the other two miss.
 
-Start by listing every point where a client comes into contact with your practice, from the first search to the last session. For each one, note what you already know works and what you know or suspect doesn't.
+An audit is a structured check of how well something meets an accessibility standard. Good ones combine three kinds of testing.
 
-The modules in this course map onto those points:
+Automated tools, like the WAVE checker from Module 4, scan code for known patterns. The W3C, which publishes WCAG, says such tools "can not *determine* accessibility, they can only *assist* in doing so," and that human judgment is required (W3C Web Accessibility Initiative [WAI], 2024b). The Department of Justice says the same: a clean report doesn't necessarily mean everything is accessible (U.S. Department of Justice [DOJ], 2022).
 
-| Where clients meet you | Modules |
-| --- | --- |
-| Your website and directory profiles | 4, 5, 6, 7 |
-| Contact, booking, intake, and forms | 7, 9 |
-| Scheduling, fees, and policies | 10, 15 |
-| Your office and waiting room | 11 |
-| How you communicate in and out of session | 12, 14 |
-| Telehealth | 13 |
-| Your clinicians and staff | 16 |
-| Conversations about access | 17 |
-| Vendors and outside help | 18 |
+Manual review means a trained person works through the site with a keyboard, a screen reader, zoom, and the WCAG success criteria. User testing means people with disabilities try real tasks, like booking a consultation. The W3C says involving users finds usability problems that a conformance check alone won't find, and also that it can't, by itself, tell you whether a site conforms (WAI, 2024a). **You need both kinds of human testing, plus the tools.**
 
-**Write what you find before you start fixing, so you can see the whole picture.** It's tempting to stop and fix the first thing you notice.
-
-### Asking Others
+### How a Careful Audit Works
 
 !!! keypoints "Key points"
-    - Your own walkthrough will miss things.
-    - Ask clients, staff, and disabled colleagues what gets in their way.
-    - Pay people for their time when you ask for real work.
+    - The W3C publishes a free method for evaluating a site against WCAG.
+    - It defines the scope, samples pages, tests them, and reports.
+    - A small site can be tested in full.
 
-You've learned a lot about access, and you still see your practice from the inside. Clients, staff, and disabled colleagues will notice barriers that you walk past every day.
+The W3C's WCAG Evaluation Methodology, called WCAG-EM, describes how a careful evaluator works. Version 2.0, published in July 2026, has five steps (World Wide Web Consortium [W3C], 2026):
 
-Add a question to your next round of client check-ins from Module 17, or a short anonymous survey. Ask your staff what slows them down. **If you ask a disabled person to test your site or walk through your office, offer to pay them, as you'd pay any consultant.**
+1. Define the scope: which site, which WCAG version and level.
+2. Explore the site: its common pages, key functions, and technologies.
+3. Choose a representative sample of pages, plus some random ones.
+4. Evaluate the sample.
+5. Report the findings.
+
+**A therapy practice's website is usually small enough to test every page.** WCAG-EM says small products can skip sampling and be evaluated in full (W3C, 2026). Make sure "every page" includes your contact form, your booking flow, and the intake forms clients reach from your site.
+
+### What a Good Report Looks Like
+
+!!! keypoints "Key points"
+    - It names the standard, version, and level it tested against.
+    - It lists each problem, where it is, who it affects, and how to fix it.
+    - It's dated and says how testing was done.
+
+A useful report tells you what to fix, in what order, and why. Look for these:
+
+- The standard, version, and level tested, such as WCAG 2.1 Level AA
+- Which pages and processes were tested, and the date
+- How testing was done: tools, assistive technology, and whether disabled people took part
+- Each problem with its location, the WCAG criterion, who it affects, and a suggested fix
+- Some sense of priority
+
+**A one-page certificate with a badge is a sales document, and it tells you very little.**

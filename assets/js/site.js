@@ -17,6 +17,32 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
 
+  /* ---------- one-time move of saved progress after Module 9 was added (December 2026) ----------
+     Modules 9 to 19 became 10 to 20. Keys and step names that start with an old module number
+     are moved up one. Progress saved before the change has no aie-layout key. */
+  (() => {
+    try {
+      if (store.get("aie-layout", 1) >= 2) return;
+      const bump = (x) => x.replace(/(^|-)(09|1\d)(?=\/|$)/, (m, a, n) => a + String(Number(n) + 1).padStart(2, "0"));
+      const keys = [];
+      for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("aie-")) keys.push(k); }
+      const moved = {};
+      keys.forEach((k) => { moved[bump(k)] = localStorage.getItem(k); localStorage.removeItem(k); });
+      for (const k of [PKEY, "aie-started-v1"]) {
+        if (!moved[k]) continue;
+        const o = JSON.parse(moved[k]); const n = {};
+        Object.keys(o).forEach((s) => { n[bump(s)] = o[s]; });
+        moved[k] = JSON.stringify(n);
+      }
+      if (moved["aie-last"]) {
+        const l = JSON.parse(moved["aie-last"]);
+        if (l && l.step) { l.step = bump(l.step); moved["aie-last"] = JSON.stringify(l); }
+      }
+      Object.entries(moved).forEach(([k, v]) => localStorage.setItem(k, v));
+      store.set("aie-layout", 2);
+    } catch (e) { /* storage unavailable: nothing to move */ }
+  })();
+
   /* ---------- progress ---------- */
   let progress = store.get(PKEY, {});
   const isDone = (k) => !!progress[k];

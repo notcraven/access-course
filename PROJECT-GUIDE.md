@@ -26,7 +26,7 @@ A self-paced web course for therapists on accessible practice. It expands Cort C
 
 ## Decisions (December 16, 2026)
 
-- Whole practice, 19 modules in five parts (Module 16, on disabled therapists, added December 16, 2026 at Cort's request). Modules 1 and 2 first.
+- Whole practice, 20 modules in five parts. Added at Cort's request on December 16, 2026: Module 9 (social media, directories, and marketing; old 9 to 19 became 10 to 20, and site.js moves saved progress once, flagged by `aie-layout` = 2) and Module 17 (disabled therapists). Modules 1 and 2 first.
 - Course name: Access Is Ethical. Module 1 is "Who Gets In" so it doesn't share the course's name.
 - Not-a-lawyer notice: site footer, Start Here, the Which Laws Apply page, and every page of any module with `legal: true`.
 - Browser storage keys start with `aie-`. The progress file ID is `access-is-ethical`.
@@ -36,8 +36,10 @@ A self-paced web course for therapists on accessible practice. It expands Cort C
 
 ## Recheck on a schedule
 
+- Instagram and Facebook alt text and caption menus (Module 9): Stanford's guides were checked December 16, 2026. Platforms move these often.
+
 - HHS compliance dates and rule text (Module 2, Which Laws Apply): HHS has said more changes may come.
 - WebAIM Million figures (Module 1, lesson 5): updated yearly, around March.
-- Disabled access credit and barrier removal deduction amounts (Module 11, lesson 2).
-- Jotform's BAA terms and PAC's current version (Module 9).
-- Payer rules for audio-only and shorter sessions (Modules 13 and 15 point learners to their payers).
+- Disabled access credit and barrier removal deduction amounts (Module 12, lesson 2).
+- Jotform's BAA terms and PAC's current version (Module 10).
+- Payer rules for audio-only and shorter sessions (Modules 14 and 16 point learners to their payers).

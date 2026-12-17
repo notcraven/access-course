@@ -1,28 +1,38 @@
-## Keeping It Up
+## Getting It Wrong
 
 !!! keypoints "Key points"
-    - Accessibility slips when sites change.
-    - Check again after any change, and on a regular schedule.
-    - Keep a dated log.
+    - Everyone gets access wrong sometimes.
+    - What matters is how you respond when you notice.
+    - Repair is a familiar clinical skill.
 
-A site that passed an audit last year may not pass today. Platform updates, a new plugin, a new form, or a new page can each bring new barriers.
+You'll get some of this wrong. You'll forget the lights. You'll say "suffers from" after reading Module 3. You'll schedule a back-to-back afternoon for a client who told you mornings were better.
 
-In the first version of this course, I suggested checking every three to six months, and any time you add a page, change templates, upload forms, or install a plugin. That's a good rhythm. **Rerun your checks after every change that clients will see.**
+You already know how to repair a rupture. Notice it, name it, take responsibility, and ask what would help. "Last week I forgot to turn the lights down, and I'm sorry. I've put a note where I'll see it." **A good repair can leave the relationship stronger than it was.**
 
-Keep the log from Module 2 going. Note the date, what you checked, what you found, and what you fixed. If you hire an auditor, keep their report with it.
+Avoid long explanations or asking the client to reassure you. The apology is for them.
+
+### When a Client Raises It
+
+!!! keypoints "Key points"
+    - A client who tells you about a barrier is giving you a chance.
+    - Thank them, even if it stings.
+    - Fix it, and say what you changed.
+
+Sometimes a client will tell you before you notice. "Your new intake form doesn't work with my screen reader." "You keep talking to my interpreter instead of me."
+
+It can sting. Thank them anyway. Then fix what you can and tell them what you changed. **When a client sees their feedback change something, they learn it's safe to tell you.**
 
 ### Your Homework
 
 !!! keypoints "Key points"
-    - Sort the accessibility emails you've received.
-    - Write your questions for any vendor.
-    - Put recurring checks on your calendar.
+    - Write your own check-in script.
+    - Make a place in your notes for access arrangements.
+    - Practice a repair out loud.
 
 This week:
 
-1. Find the accessibility sales emails in your inbox. For each one, note which red flags from Lesson 3 it shows.
-2. If you have an overlay, test your site with it turned off and write down what's still broken.
-3. Copy the six questions from Lesson 3 somewhere you'll find them.
-4. Put a recurring check on your calendar, every three to six months.
+1. Write a short access check-in in your own words, with examples, and use it with three clients.
+2. Add a spot at the top of your notes or schedule for each client's access arrangements.
+3. Think of a time you got access wrong. Practice, out loud, what you'd say to repair it.
 
-**Then decide whether you need outside help, and for what.** Module 19 brings all of this together into a written plan.
+**Then notice how the next request feels to you, and how you respond.**

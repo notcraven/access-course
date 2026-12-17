@@ -1,38 +1,40 @@
-## Same Rule, Different Bodies
+## Paperwork Before Trust
 
 !!! keypoints "Key points"
-    - Attendance policies assume clients can predict their bodies a day ahead.
-    - For clients with fluctuating conditions, that assumption often fails.
-    - A neutral rule can land much harder on some clients than others.
+    - Intake paperwork is often the first real task a client does for you.
+    - It arrives before the client knows you, and often before they've told anyone what they need.
+    - A form that can't be finished works like a locked door.
 
-Most cancellation policies rest on a quiet assumption: if a client knows a day ahead whether they can come, they can tell you in time. For many clients, that's true.
+Think about what an intake packet asks. Before a client has met you, they're asked to read a consent document, list their diagnoses and medications, describe their history, sign a financial policy, and do it by a deadline. Many clients find this hard on a good day.
 
-For others, it isn't. About 100,000 people in the United States have sickle cell disease (Centers for Disease Control and Prevention [CDC], 2024). Most of them have serious pain events, sometimes called pain crises, and those often need treatment in a clinic or hospital (National Heart, Lung, and Blood Institute [NHLBI], 2024). Migraine, multiple sclerosis, lupus, Crohn's disease, long COVID, and many psychiatric conditions can also change from one day to the next. **A client can't give you 24 hours' notice of a pain crisis that started at 3 a.m.**
+Now add a barrier. The packet is a scanned PDF and the client uses a screen reader. The portal logs them out every fifteen minutes and they type slowly. The form has 60 required fields and their concentration gives out at 20. **For these clients, the intake packet is the first test of whether your practice works for them.**
 
-The rule is the same for everyone. What it costs isn't. A healthy client who forgets an appointment pays a fee once. A client with a fluctuating condition can pay it again and again, for things that were never in their control.
+Most won't tell you they failed it. They'll go quiet, or book with someone else, or decide therapy isn't for them. Module 3 covered why. Telling a stranger "I couldn't fill out your form" takes a kind of risk many people have learned not to take.
 
-### Attendance Isn't Engagement
-
-!!! keypoints "Key points"
-    - Missed sessions can reflect illness, access barriers, or both.
-    - Discharge-after-three-no-shows rules fall hardest on disabled clients.
-    - Ask what got in the way before you decide what it means.
-
-Many practices discharge clients after a set number of missed sessions. The logic is understandable. Your schedule is your income, and an empty slot is lost time.
-
-But missed sessions don't mean the same thing for every client. A client in a flare, without a ride, or newly out of the hospital may be very engaged in therapy and still not get there. **If you treat every missed session as a sign of low motivation, you'll misread the clients who are trying hardest under the most strain.**
-
-Before you charge a fee or end treatment, ask what happened. The answer may point to an access barrier you can fix, like an in-person-only rule or a morning-only schedule.
-
-### Your Schedule Matters Too
+### What the Law Says About Your Documents
 
 !!! keypoints "Key points"
-    - Lost income from cancellations is real, and you can plan for it.
-    - Flexible policies work best when they're planned ahead.
-    - Building flexibility into the policy is easier than making exceptions one at a time.
+    - The ADA's effective communication duty covers written materials, including forms.
+    - The HHS rule for practices that take Medicaid or Medicare covers documents on your website and in your apps.
+    - Old documents get no pass if clients still use them to start care.
 
-None of this means you should absorb unlimited cancellations. Private practice runs on a schedule, and you're allowed to protect it.
+I'm not a lawyer, and this is general information. Two rules from Module 2 reach your paperwork.
 
-The point is to plan for flexibility up front. A policy with options built in, like switching to video or rescheduling within the week, lets you keep your schedule full and keep clients whose bodies don't run on time. **Exceptions made one at a time depend on a client asking and you agreeing, and both are harder than they sound.**
+Under the ADA, effective communication includes written materials. The regulation lists examples for blind and low-vision clients, such as Brailled materials, screen reader software, and "other effective methods of making visually delivered materials available" (28 C.F.R. § 36.303(b)(2)). The aid has to come in an accessible format and in time to be useful (28 C.F.R. § 36.303(c)(1)(ii)).
 
-The rest of this module covers what the law says, how to write that kind of policy, and how scheduling and fees fit in.
+If you take Medicaid or Medicare, the HHS Section 504 rule covers the documents on your website and in your apps, starting May 11, 2027 for practices with 15 or more employees and May 10, 2028 for smaller ones (45 C.F.R. § 84.84). It has exceptions. One covers documents posted before your compliance date, unless people still use them to apply for or take part in your services (45 C.F.R. § 84.85(b)). **Your intake forms are exactly the documents that exception leaves out.**
+
+Another exception covers documents about one specific client that are password-protected, like a portal statement (45 C.F.R. § 84.85(d)). That exception covers the web rule only. A client who needs that statement in another format can still ask for it as an auxiliary aid.
+
+### Count What You Ask
+
+!!! keypoints "Key points"
+    - Every question you ask costs the client time and energy.
+    - Ask what you need now, and save the rest for the first session.
+    - Shorter forms help everyone, and they help some clients a great deal.
+
+Before you fix the format of your forms, look at what's in them. Many packets grow by accretion: a question from a template, another from a training, a third after a hard case. Nobody takes any out.
+
+Go through your intake questions one by one and ask: Do I need this before the first session? Would I use the answer? Could I ask it in person instead, where I can explain why I'm asking? **A question you can move to the first session is one less barrier before it.**
+
+You'll still need some things up front, like contact information, consent, and what the law or your payers require. Much of the rest, like full histories and long symptom checklists, often goes better as a conversation.

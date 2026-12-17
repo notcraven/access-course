@@ -87,7 +87,7 @@ lessons:
           feedback: It sits near the front of the path, it's fixable in two hours, and everything else depends on it.
           correct: true
         - text: Building a complete accessibility plan for the whole practice before changing anything
-          feedback: A plan helps, and Module 19 will cover one. Two hours of planning leaves the form broken for another week.
+          feedback: A plan helps, and Module 20 will cover one. Two hours of planning leaves the form broken for another week.
         - text: Adapting your homework handouts for clients you already see
           feedback: That's worth doing soon. If the front door is locked, though, fewer people will ever need the handouts.
 
@@ -133,7 +133,7 @@ practice:
         - text: “No worries at all! Don't even think about it.”
           feedback: It's generous, and it leaves Dana guessing about what happens the third time. It may also leave you resentful. A plan protects you both.
         - text: “I understand. My policy does have to apply equally to everyone, though.”
-          feedback: The same rule can land very differently on someone who can't predict her body 24 hours ahead. Module 10 will cover how to write a policy with that in mind.
+          feedback: The same rule can land very differently on someone who can't predict her body 24 hours ahead. Module 11 will cover how to write a policy with that in mind.
     - title: The consultation group
       setup: Renee, from the opening case, says in consultation, “I'd love to work with more autistic adults. They just don't seem to be reaching out.”
       options:

@@ -36,6 +36,6 @@ Here are patterns to watch for in your own images:
 
 A few free collections center people who are often missing from stock photography. Disabled And Here, from Affect the Verb, is a disability-led collection of images of disabled Black, Indigenous, and people of color (Affect the Verb, n.d.). Nappy offers photos of Black and Brown people for personal and commercial use (Nappy, n.d.). **Read each site's license or usage rules before you download, since some ask for credit.**
 
-Photos of your real office, your real waiting room chairs, and your real front door can also help. They show clients what to expect, which Module 11 will come back to.
+Photos of your real office, your real waiting room chairs, and your real front door can also help. They show clients what to expect, which Module 12 will come back to.
 
 Show people in everyday, joyful, complicated lives. Show disabled people as therapists and as clients. Show people doing things, as well as smiling at the camera.

@@ -1,25 +1,25 @@
-## Bodies That Change by the Day
+## Who Needs Cognitive Access
 
 !!! keypoints "Key points"
-    - About a quarter of U.S. adults had chronic pain in 2023.
-    - Many chronic illnesses change from day to day, or hour to hour.
-    - A client who could do something on Tuesday may not be able to on Thursday.
+    - Memory, attention, and processing differences are common and often invisible.
+    - Brain injury, long COVID, ADHD, intellectual and learning disabilities, and dementia can all affect them.
+    - The conditions you treat every day can affect them, too.
 
-Chronic pain and chronic illness are common. In 2023, 24.3% of U.S. adults had chronic pain, and 8.5% had high-impact chronic pain, meaning pain that frequently limited their life or work (Lucas & Sohi, 2024). CDC estimates that as many as 3.3 million people in the United States have myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS), and that most of them are undiagnosed (Centers for Disease Control and Prevention [CDC], 2024).
+Cognitive access is about how a client takes in, holds, and uses information. It's one of the most common access needs and one of the easiest to miss, because it rarely shows.
 
-What these conditions often share is change. A client with lupus, multiple sclerosis, ME/CFS, Ehlers-Danlos syndrome, or long COVID may function well one day and barely get out of bed the next. **The client you saw last week tells you only part of what this week will hold.**
+The causes vary. After a traumatic brain injury, people can have trouble with attention, concentration, memory, and thinking clearly, and can feel slowed down or foggy (Centers for Disease Control and Prevention [CDC], 2025). Long COVID can bring "difficulty thinking or concentrating," which people often call brain fog, and symptoms that get worse after physical or mental effort (CDC, 2026). ADHD, intellectual and learning disabilities, stroke, multiple sclerosis, and dementia all affect cognition in different ways.
 
-This module is about planning for that, in the session and around it.
+**Many of the clients you already see have cognitive access needs, whether or not they've named them.** Severe depression, trauma, chronic pain, and medication side effects can all make it harder to concentrate and remember.
 
-### Effort Has a Cost
+### Misreading the Signs
 
 !!! keypoints "Key points"
-    - In ME/CFS, symptoms get worse after physical, mental, or emotional effort.
-    - Therapy is mental and emotional effort.
-    - A hard session can cost a client days.
+    - Cognitive barriers can look like disinterest, avoidance, or resistance.
+    - Missed homework and forgotten sessions may be access problems.
+    - Ask before you interpret.
 
-CDC describes post-exertional malaise, or PEM, as "a hallmark of ME/CFS," with symptoms that worsen after physical, mental, or emotional effort (CDC, 2024). Long COVID can bring the same pattern (CDC, 2026).
+When a client forgets a session, loses track mid-sentence, or doesn't do the homework, it's tempting to read it clinically: avoidance, ambivalence, resistance. Sometimes that's right.
 
-That matters for therapy. A session that digs into painful material is effort, and so is the drive there, the waiting room, and the concentration it takes to talk for an hour. **For a client with PEM, a productive session and a crash the next day can be the same event.**
+Sometimes it's a memory problem. **A client with a brain injury who forgets a worksheet may be every bit as motivated as one who brings it back completed.** If you treat the forgetting as resistance, you'll work on the wrong problem, and the client may feel blamed for their disability.
 
-Ask about it directly: "How do you usually feel the day after our sessions?" The answer can change how you pace the work.
+Ask. "I noticed the worksheet didn't get done this week. What got in the way?" Then listen for whether the barrier was motivation, memory, energy, or the task itself.
