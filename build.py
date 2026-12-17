@@ -1,4 +1,4 @@
-"""Build the Access Is Ethical course site into _site/.
+"""Build the Accessible Practice course site into _site/.
 
     python build.py            # build
     python build.py --serve    # build, then serve at http://localhost:8000
@@ -196,17 +196,17 @@ AUTHOR_URL = "https://creativemodecounseling.com/about.html"
 CAPSTONE_MINUTES = (45, 60)  # keep in step with the time line in content/pages/capstone.md
 
 PAGE_DESCRIPTIONS = {
-    "start-here.html": "What Access Is Ethical covers, who it's for, how it handles law and evidence, and how to use the modules, reading settings, and saved progress.",
+    "start-here.html": "What Accessible Practice covers, who it's for, how it handles law and evidence, and how to use the modules, reading settings, and saved progress.",
     "index.html": "A self-paced course for therapists on building a practice disabled clients can find, enter, and use.",
     "capstone.html": "A capstone case for therapists: one client, Marcus, followed from finding a practice's website through months of therapy, with questions at each stage and sample responses drawn from the course.",
-    "final-assessment.html": "The Access Is Ethical final assessment: 40 questions across all 20 modules on building an accessible therapy practice.",
-    "accessibility.html": "How Access Is Ethical is built and tested for accessibility, its known limitations, and how to report a barrier.",
+    "final-assessment.html": "The Accessible Practice final assessment: 40 questions across all 20 modules on building an accessible therapy practice.",
+    "accessibility.html": "How Accessible Practice is built and tested for accessibility, its known limitations, and how to report a barrier.",
     "which-laws-apply.html": "A plain-language worksheet for therapists: how the ADA, Section 504, and Section 1557 apply to a private practice, with current compliance dates.",
     "website-first-steps.html": "First accessibility fixes for therapy websites on WordPress, Squarespace, and Wix, with a ten-minute keyboard and contrast check.",
     "glossary.html": "Key accessibility terms for therapists, with definitions, practice context, and links to the modules that cover each one.",
-    "progress.html": "Your progress through Access Is Ethical, saved in this browser, with options to save it to a file or move it to another device.",
-    "search.html": "Search every lesson and the glossary of Access Is Ethical.",
-    "references.html": "Every source cited in Access Is Ethical in one alphabetical list, with links to the modules that cite each one.",
+    "progress.html": "Your progress through Accessible Practice, saved in this browser, with options to save it to a file or move it to another device.",
+    "search.html": "Search every lesson and the glossary of Accessible Practice.",
+    "references.html": "Every source cited in Accessible Practice in one alphabetical list, with links to the modules that cite each one.",
 }
 STEP_DESC = {
     "practice.html": "Practice scenarios for Module {n}: {t}. Choose a response and see why it works or doesn’t.",
@@ -231,9 +231,9 @@ def describe(rel, ctx):
         if name in STEP_DESC:
             return STEP_DESC[name].format(n=n, t=t)
         if name == "index.html":
-            return f"Module {n} of Access Is Ethical: {t}. {m.get('subtitle', '')}".strip()
+            return f"Module {n} of Accessible Practice: {t}. {m.get('subtitle', '')}".strip()
     if rel.startswith("parts/") and ctx.get("title"):
-        return f"{ctx['title']}: an introduction to this part of Access Is Ethical."
+        return f"{ctx['title']}: an introduction to this part of Accessible Practice."
     return None
 
 
@@ -266,7 +266,7 @@ def render_references():
         first = sort_key(r["text"])[:1].upper()
         groups.setdefault(first if first.isalpha() else "#", []).append(r)
     total = len(ALL_REFS)
-    intro = (f"This page lists all {total} sources cited across Access Is Ethical's live modules, in alphabetical order. "
+    intro = (f"This page lists all {total} sources cited across Accessible Practice's live modules, in alphabetical order. "
              "Each entry links to the modules that cite it. Each module's own reference list is on its wrap-up page.")
     lines = ["Jump to: " + " · ".join(f"[{L}](#refs-{L.lower()})" for L in groups), ""]
     for L, items in groups.items():

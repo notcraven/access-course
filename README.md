@@ -1,4 +1,4 @@
-# Access Is Ethical
+# Accessible Practice
 
 A self-paced course for therapists on building a practice disabled clients can find, enter, and use. Created by Cort Craven, part of Creative Mode Counseling. Cort is a counselor, not a lawyer; nothing here is legal advice.
 

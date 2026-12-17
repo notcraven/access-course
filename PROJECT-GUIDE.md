@@ -1,4 +1,4 @@
-# Access Is Ethical: project guide
+# Accessible Practice: project guide
 
 Last updated: December 16, 2026.
 
@@ -27,7 +27,7 @@ A self-paced web course for therapists on accessible practice. It expands Cort C
 ## Decisions (December 16, 2026)
 
 - Whole practice, 20 modules in five parts. Added at Cort's request on December 16, 2026: Module 9 (social media, directories, and marketing; old 9 to 19 became 10 to 20, and site.js moves saved progress once, flagged by `aie-layout` = 2) and Module 17 (disabled therapists). Modules 1 and 2 first.
-- Course name: Access Is Ethical. Module 1 is "Who Gets In" so it doesn't share the course's name.
+- Course name: Accessible Practice (renamed from Access Is Ethical on December 17, 2026, at Cort's request; repo, web address, `aie-` storage prefix, and the `access-is-ethical` progress file ID were kept so saved progress and files still work). Module 1 is "Who Gets In" so it doesn't share the course's name.
 - Not-a-lawyer notice: site footer, Start Here, the Which Laws Apply page, and every page of any module with `legal: true`.
 - Browser storage keys start with `aie-`. The progress file ID is `access-is-ethical`.
 - `HIDE_FROM_SEARCH = True` in `build.py`, as on Co-op Mode. Change it when the course is ready to be found.

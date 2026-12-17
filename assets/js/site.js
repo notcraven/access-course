@@ -1,4 +1,4 @@
-/* Access Is Ethical: progress, checks, practice, quiz, notes, glossary search.
+/* Accessible Practice: progress, checks, practice, quiz, notes, glossary search.
    Everything is stored in this browser only. */
 {
   const STEPS = window.BA_STEPS || {};
@@ -355,7 +355,7 @@
     const asText = () => {
       const title = $("h1").textContent.trim();
       const mod = $(".mod-nav-t") ? $(".mod-nav-t").textContent.trim() : "";
-      return `Access Is Ethical · ${mod}\nReflection notes\n\n` + areas.map((t, i) =>
+      return `Accessible Practice · ${mod}\nReflection notes\n\n` + areas.map((t, i) =>
         `${i + 1}. ${t.dataset.q}\n\n${t.value.trim() || "(no notes)"}\n`).join("\n");
     };
     $("[data-notes-copy]", sec).addEventListener("click", async () => {
@@ -367,7 +367,7 @@
         const blob = new Blob([asText()], { type: "text/plain" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `access-is-ethical-module-${sec.dataset.reflect}-notes.txt`;
+        a.download = `accessible-practice-module-${sec.dataset.reflect}-notes.txt`;
         document.body.append(a); a.click(); a.remove();
         setTimeout(() => URL.revokeObjectURL(a.href), 1000);
         status.textContent = "Download started.";
@@ -567,7 +567,7 @@
       try {
         navigator.mediaSession.metadata = new MediaMetadata({
           title: sh ? sh.textContent.trim() : (h1 ? h1.textContent.trim() : document.title),
-          artist: "Access Is Ethical", album: h1 ? h1.textContent.trim() : "" });
+          artist: "Accessible Practice", album: h1 ? h1.textContent.trim() : "" });
       } catch (e) { /* ignore */ }
     }
     let state = "idle", queue = [], qi = 0, current = null, gen = 0, alive = null, watchdog = null;
@@ -884,7 +884,7 @@
         const blob = new Blob([JSON.stringify(file, null, 1)], { type: "application/json" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `access-is-ethical-progress-${today()}.json`;
+        a.download = `accessible-practice-progress-${today()}.json`;
         document.body.append(a); a.click(); a.remove();
         setTimeout(() => URL.revokeObjectURL(a.href), 2000);
         saveStatus.textContent = `Saved: ${summarize(data)}.`;
@@ -911,9 +911,9 @@
       const reader = new FileReader();
       reader.onload = () => {
         let parsed;
-        try { parsed = JSON.parse(reader.result); } catch (e) { return fail("That file isn't an Access Is Ethical progress file."); }
+        try { parsed = JSON.parse(reader.result); } catch (e) { return fail("That file isn't an Accessible Practice progress file."); }
         if (!parsed || parsed.app !== APP || typeof parsed.data !== "object" || parsed.data === null)
-          return fail("That file isn't an Access Is Ethical progress file.");
+          return fail("That file isn't an Accessible Practice progress file.");
         const data = {};
         for (const [k0, v] of Object.entries(parsed.data)) {
           const k = fromOld(k0);

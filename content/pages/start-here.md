@@ -1,10 +1,10 @@
-You already know how to make a room feel safe. You think about where the chairs go, how you greet someone, and what happens when a client goes quiet. Access Is Ethical asks you to bring that same care to everything that happens before a client sits down, and to the clients who haven't been able to sit down at all.
+You already know how to make a room feel safe. You think about where the chairs go, how you greet someone, and what happens when a client goes quiet. Accessible Practice asks you to bring that same care to everything that happens before a client sits down, and to the clients who haven't been able to sit down at all.
 
 The course grew out of one I first recorded in 2025 about accessible therapy websites, and out of more than 15 years of accessibility advocacy and training. This version covers the whole practice: your website, your paperwork, your office, your telehealth setup, and the session itself.
 
 ## Who It's For
 
-Access Is Ethical is written for counselors, therapists, social workers, psychologists, and students and interns in those fields. You don't need to know how to code. You don't need to own the practice, either, though some modules will be easier to act on if you do. All client examples are adults.
+Accessible Practice is written for counselors, therapists, social workers, psychologists, and students and interns in those fields. You don't need to know how to code. You don't need to own the practice, either, though some modules will be easier to act on if you do. All client examples are adults.
 
 If you didn't know any of this before, that's okay. Most of us weren't taught it.
 
