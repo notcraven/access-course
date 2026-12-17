@@ -26,7 +26,7 @@ A self-paced web course for therapists on accessible practice. It expands Cort C
 
 ## Decisions (December 16, 2026)
 
-- Whole practice, 18 modules in five parts. Modules 1 and 2 first.
+- Whole practice, 19 modules in five parts (Module 16, on disabled therapists, added December 16, 2026 at Cort's request). Modules 1 and 2 first.
 - Course name: Access Is Ethical. Module 1 is "Who Gets In" so it doesn't share the course's name.
 - Not-a-lawyer notice: site footer, Start Here, the Which Laws Apply page, and every page of any module with `legal: true`.
 - Browser storage keys start with `aie-`. The progress file ID is `access-is-ethical`.
