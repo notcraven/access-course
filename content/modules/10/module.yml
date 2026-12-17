@@ -1,247 +1,247 @@
 number: 10
 part: 3
-title: Scheduling, Policies, and Fees
-subtitle: Cancellation rules, booking, and fees that work for bodies that don't run on schedule.
+title: Forms, PDFs, and Intake
+subtitle: Paperwork people can finish, in formats that work with the tools they use.
 time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
 updated: 2026-12-16
 legal: true
 
 objectives:
-  - Explain how a neutral attendance policy can fall harder on clients with fluctuating conditions.
-  - Describe the ADA and HHS Section 504 duty to make reasonable modifications to policies.
-  - Write a cancellation policy that offers options before a fee.
-  - Document disability-related changes to policy clearly and briefly.
-  - Offer more than one accessible way to book and be reminded of sessions.
-  - Present fees and sliding scales in a way that doesn't require disclosure.
+  - Explain how intake paperwork can block disabled clients before the first session.
+  - Identify which ADA and HHS Section 504 rules reach a practice's forms and documents.
+  - Apply WCAG requirements for labels, errors, time limits, and logins to an intake form.
+  - Tell a scanned, untagged, and tagged PDF apart, and decide when to replace a PDF with a web page.
+  - Offer alternative ways to complete paperwork without requiring disclosure.
+  - Write specific accessibility questions for a portal or form vendor.
 
 opening: |
-  Aisha is 33 and has sickle cell disease. She's been seeing her therapist every Thursday at 10 for five months, and it's helping. She's finally talking about the year she spent in and out of the hospital in her twenties.
+  Denise is 58. Diabetic retinopathy has taken most of the detail out of her vision, and she reads her phone with the text zoomed way up and VoiceOver on for anything long. After her husband died in the spring, her doctor gave her the names of three therapists.
 
-  In October she had a pain crisis at 4 a.m. and spent two days in the emergency department. She texted her therapist from a hospital bed at 9:40. Two weeks later, another crisis. Then a bad morning when she couldn't get out of bed until noon.
+  The first one emails back within a day. Warm note. Attached: a 14-page intake packet. "Please print, complete, and bring to your first session."
 
-  Her therapist's policy is clear: less than 24 hours' notice means the full fee, and three late cancellations in 90 days means discharge. Aisha gets an invoice for $420 and a letter saying her spot will be given to someone on the waitlist.
+  Denise opens it. VoiceOver says nothing at all. She zooms in and the letters dissolve into gray blocks. She doesn't have a printer. Her daughter lives two hours away, and Denise doesn't want her daughter reading her answers about grief, sleep, and whether she's had thoughts of dying.
 
-  She reads the letter twice. Then she puts it in the drawer with the hospital bills.
+  She closes the email and doesn't answer it.
 
 lessons:
   - slug: lesson-1
-    title: One policy, different bodies
-    summary: Why the same attendance rule costs some clients far more, and what missed sessions can mean.
+    title: What intake asks of a client
+    summary: Paperwork before trust, what the ADA and the HHS rule say about your documents, and cutting what you don't need.
     check:
-      prompt: Aisha cancels with two hours' notice because of a pain crisis. What does that most likely tell you?
+      prompt: Your practice takes Medicaid and posted its intake PDF years ago. Does the HHS rule's exception for older documents cover it?
       options:
-        - text: Her health was unpredictable that morning
-          feedback: Right. A pain crisis doesn't arrive on a schedule.
+        - text: No. The exception doesn't cover documents clients still use to apply for or take part in your services.
+          feedback: Right. Intake forms are exactly what clients use to start care.
           correct: true
-        - text: She isn't committed to therapy
-          feedback: She texted from a hospital bed. That's a client trying hard.
-        - text: She's testing your boundaries
-          feedback: Nothing in the situation suggests that. Ask before you interpret.
+        - text: Yes. It was posted before the compliance date.
+          feedback: The exception has a condition. Documents still used to access your services aren't covered by it.
+        - text: Only if the practice has fewer than 15 employees
+          feedback: Practice size changes the compliance date. It doesn't change what the exception covers.
   - slug: lesson-2
-    title: What the law says about policies
-    summary: Reasonable modifications, fundamental alteration, and why you can't charge extra for access.
+    title: Web forms that work
+    summary: Labels, required fields, autofill, errors, time limits, logins, and choosing a form tool.
     check:
-      prompt: Under the ADA, which is true about a practice's policies?
+      prompt: Your portal logs clients out after 15 minutes without warning. Which WCAG requirement is that most likely to fail?
       options:
-        - text: A practice may need to make reasonable changes to them for a client with a disability
-          feedback: Right. Policies are covered, unless a change would fundamentally alter the service.
+        - text: Timing Adjustable
+          feedback: Right. Clients need a way to turn off, adjust, or extend the time limit.
           correct: true
-        - text: Policies are exempt as long as they apply to everyone
-          feedback: A neutral rule can still need adjusting for a particular client.
-        - text: A practice must waive every fee for disabled clients
-          feedback: The duty is to make reasonable modifications when they're necessary. It isn't a blanket waiver.
+        - text: Redundant Entry
+          feedback: That one's about asking for the same information twice.
+        - text: Error Suggestion
+          feedback: That one's about suggesting corrections for mistakes.
   - slug: lesson-3
-    title: Writing a policy with options
-    summary: A sample cancellation policy, consistency, records, and planning ahead for hard weeks.
+    title: PDFs
+    summary: Scanned, untagged, and tagged PDFs, how to check one, and when to make it a web page.
     check:
-      prompt: Why put options like switching to video before the late fee in your policy?
+      prompt: You can't highlight any text in your intake PDF. What does that tell you?
       options:
-        - text: Clients see a way to keep their session before they see a charge
-          feedback: Right. Many will take the option, and you keep your schedule full.
+        - text: It's probably a scan, so a screen reader will find nothing to read
+          feedback: Right. A scanned PDF is a picture of text.
           correct: true
-        - text: It hides the fee
-          feedback: The fee is still there. It just isn't the first thing a client reads.
-        - text: The law requires that order
-          feedback: The order is a writing choice. It isn't a legal rule.
+        - text: It's tagged, so it's accessible
+          feedback: Tagged PDFs have real text you can select.
+        - text: It just needs alt text added
+          feedback: Alt text describes images. A whole form needs real text, tags, and labeled fields.
   - slug: lesson-4
-    title: Booking and reminders
-    summary: Accessible online booking, more than one way to schedule, relay calls, reminders, and time of day.
+    title: Consent, signatures, and other formats
+    summary: Readable consent, e-signatures, and offering alternatives to everyone up front.
     check:
-      prompt: A caller says, “This is a relay call,” and a communications assistant starts speaking. What should you do?
+      prompt: What's the best way to offer paperwork alternatives?
       options:
-        - text: Stay on the line and talk to the caller as you would to anyone else
-          feedback: Right. The assistant relays what you and the caller say.
+        - text: Mention them to every client, where intake starts
+          feedback: Right. No one has to disclose a disability to get what they need.
           correct: true
-        - text: Hang up, since it's probably a telemarketer
-          feedback: The FCC notes this is a common mistake. It cuts off a client.
-        - text: Ask the caller to email instead
-          feedback: They've chosen a way to reach you. Use it.
+        - text: Wait until a client asks
+          feedback: Many clients won't ask. Module 3 covered why.
+        - text: Offer them only to clients who list a disability
+          feedback: That makes disclosure the price of access.
   - slug: lesson-5
-    title: Fees and your homework
-    summary: Fee pages, sliding scales without disclosure, access costs, and rewriting your own policy.
+    title: Rebuilding your intake
+    summary: Testing your own forms, cutting, fixing, offering alternatives, and questions for your vendors.
     check:
-      prompt: What should a sliding scale be based on?
+      prompt: What's the first step in rebuilding your intake?
       options:
-        - text: Income or ability to pay
-          feedback: Right. No one should have to prove a disability to get a lower fee.
+        - text: Fill out your own forms the way a client would, on a phone and by keyboard
+          feedback: Right. You'll find most of the barriers yourself.
           correct: true
-        - text: Diagnosis
-          feedback: That turns a fee into a disclosure requirement.
-        - text: How much you like the client
-          feedback: Fees should be consistent and fair.
+        - text: Buy a new portal
+          feedback: You may not need one. Test what you have first.
+        - text: Run an automated checker and stop there
+          feedback: Checkers miss a lot. Try it yourself, too.
 
 practice:
-  intro: Each scenario shows a decision about policies or scheduling and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  intro: Each scenario shows a paperwork decision and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
   scenarios:
-    - title: Aisha's invoice
-      setup: You're Aisha's therapist. You've just sent the invoice and discharge letter when you remember she texted from the emergency department.
+    - title: Denise's packet
+      setup: You're the therapist in the opening case. You realize Denise never replied after you sent the packet.
       options:
-        - text: Call or message her, withdraw the discharge, waive the fees tied to her hospital stays, and offer to work out a plan for future flares.
-          feedback: You repair the harm and keep a client who was doing the work.
+        - text: Email her again with a short note offering to go through the forms by phone or in the first session, and replace the scanned PDF with a web form this week.
+          feedback: You open a door for Denise and fix the barrier for the next client.
           best: true
-        - text: Keep the invoice but waive the discharge.
-          feedback: Better, but she's still paying for being in the hospital.
-        - text: Leave it. Policies only work if you enforce them.
-          feedback: A policy that charges someone for a pain crisis isn't doing the job you wrote it for.
-    - title: The morning-only schedule
-      setup: You only see clients from 8 to 1. A prospective client with chronic fatigue says mornings are her worst time.
+        - text: Assume she found someone else.
+          feedback: She might have. She also might have been stopped by your packet.
+        - text: Email the same PDF again, in case she missed it.
+          feedback: The PDF is the problem. Sending it twice doesn't change what VoiceOver finds.
+    - title: The required field
+      setup: Your intake form marks required fields only by turning their labels red.
       options:
-        - text: Ask what times work, and see whether you can offer one afternoon slot or a video session at a later hour.
-          feedback: You consult the client and look for a real option.
+        - text: Add an asterisk to each required field and a note at the top explaining what it means.
+          feedback: Now the meaning doesn't depend on seeing red.
           best: true
-        - text: Tell her you only have mornings.
-          feedback: That may be true for now. It's worth asking whether it has to be.
-        - text: Suggest she push through, since mornings get easier with routine.
-          feedback: That treats a symptom as a habit. Module 3 covered why that lands badly.
-    - title: The relay call
-      setup: Your front desk staff member tells you she hung up on a call that started with “This is a relay operator.”
+        - text: Make the red darker.
+          feedback: Some clients still won't perceive it, and screen readers won't announce it.
+        - text: Make every field required so it doesn't matter.
+          feedback: That makes the form longer and harder for everyone.
+    - title: The vendor reply
+      setup: You ask your portal vendor whether clients can sign with a screen reader. They reply, “We take accessibility seriously.”
       options:
-        - text: Explain what relay calls are, ask her to stay on the line next time, and check whether the caller left a message.
-          feedback: You fix the habit and try to reach the person who was cut off.
+        - text: Thank them and ask again for a direct answer and their Accessibility Conformance Report.
+          feedback: A specific question deserves a specific answer. The report will tell you more than a slogan.
           best: true
-        - text: Tell her it's fine, since relay calls are rare.
-          feedback: That one was someone trying to reach your practice.
-        - text: Turn off your phone line and use only email.
-          feedback: That removes an option for many other clients.
-    - title: The fee waiver request
-      setup: A client with lupus asks whether you'll waive late fees when she cancels because of a flare.
+        - text: Take that as a yes.
+          feedback: It's a statement of values. It doesn't tell you whether signing works.
+        - text: Cancel the portal immediately.
+          feedback: You don't know yet whether there's a problem. Ask again, and test it yourself.
+    - title: The history questionnaire
+      setup: Your intake includes a four-page history questionnaire you rarely look at before the first session.
       options:
-        - text: Say yes, agree on how she'll let you know, and note the arrangement briefly in her record.
-          feedback: Simple, clear, and documented. You both know the plan.
+        - text: Remove it from intake and cover the history in early sessions, where you can explain why you're asking.
+          feedback: Shorter intake, and better answers in context.
           best: true
-        - text: Ask her for a doctor's note every time.
-          feedback: That adds a medical task to every bad day. Consider whether you need it.
-        - text: Say no, because it wouldn't be fair to other clients.
-          feedback: Fairness can mean adjusting a rule. Talk with an attorney before you refuse a request like this.
-    - title: The interpreter cost
-      setup: A Deaf client needs an ASL interpreter. The interpreter costs more than your session fee.
+        - text: Keep it, since more information is always better.
+          feedback: Every question costs the client energy before they've met you.
+        - text: Keep it but make it optional without saying so.
+          feedback: Clients won't know they can skip it.
+    - title: The large-print request
+      setup: A new client asks for intake forms in large print. You've never made any.
       options:
-        - text: Book and pay for the interpreter, and treat it as a cost of running your practice.
-          feedback: That's what the law requires, and it's the right thing to do.
+        - text: Say yes, ask what size works best, and send them within a day or two without charging for it.
+          feedback: You consult the client, deliver on time, and treat the cost as part of running the practice.
           best: true
-        - text: Add the interpreter fee to the client's invoice.
-          feedback: Surcharges for required aids aren't allowed.
-        - text: Suggest the client bring a family member to interpret.
-          feedback: The ADA says you can't require that, and it affects confidentiality.
+        - text: Tell them to zoom in on the PDF.
+          feedback: They've told you what works for them. Zooming may not.
+        - text: Charge a small fee for the printing.
+          feedback: Clients can't be charged for an aid the ADA requires.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: About how many people in the United States have sickle cell disease, according to CDC?
+    - prompt: Under the ADA, what does effective communication include?
       options:
-        - {text: "About 100,000", correct: true}
-        - {text: "About 10,000"}
-        - {text: "About 1 million"}
-        - {text: "About 5 million"}
-      explanation: CDC cites an estimate of about 100,000.
-    - prompt: What does the ADA require of a practice's policies?
+        - {text: "Written materials, like forms, in formats that work for the client", correct: true}
+        - {text: "Spoken conversation only"}
+        - {text: "Only materials on your website"}
+        - {text: "Only materials for Deaf clients"}
+      explanation: The regulation lists methods of making visually delivered materials available to blind and low-vision people.
+    - prompt: When does the HHS web rule apply to a practice with 6 employees that takes Medicare?
       options:
-        - {text: "Reasonable modifications when needed for a client with a disability, unless they'd fundamentally alter the service", correct: true}
-        - {text: "Nothing, since policies aren't covered"}
-        - {text: "Identical treatment for every client in every case"}
-        - {text: "Written approval from a doctor before any change"}
-      explanation: Policies, practices, and procedures are all covered.
-    - prompt: Which rule covers reasonable modifications for practices that receive HHS funding?
+        - {text: "May 10, 2028", correct: true}
+        - {text: "May 11, 2027"}
+        - {text: "It already applies"}
+        - {text: "Never, because it's under 15 employees"}
+      explanation: Recipients with fewer than 15 employees have until May 10, 2028.
+    - prompt: What's wrong with placeholder text as the only label?
       options:
-        - {text: "45 C.F.R. § 84.68(b)(7)", correct: true}
-        - {text: "45 C.F.R. § 164.504"}
-        - {text: "28 C.F.R. § 36.104"}
-        - {text: "There isn't one"}
-      explanation: The HHS Section 504 rule uses almost the same words as the ADA.
-    - prompt: Can a practice charge a disabled client extra to cover the cost of a required access measure?
+        - {text: "It disappears once the client starts typing", correct: true}
+        - {text: "It's too large"}
+        - {text: "Screen readers read it twice"}
+        - {text: "Nothing, it's fine"}
+      explanation: Labels need to stay visible.
+    - prompt: An intake form asks for the client's address on page one and again on page four. Which WCAG 2.2 criterion is that?
       options:
-        - {text: "No", correct: true}
+        - {text: "Redundant Entry", correct: true}
+        - {text: "Timing Adjustable"}
+        - {text: "Accessible Authentication"}
+        - {text: "Identify Input Purpose"}
+      explanation: Information already given in the same process should be filled in or available to select.
+    - prompt: Why can a login screen that blocks pasting be a barrier?
+      options:
+        - {text: "Clients with memory or motor disabilities may need to paste passwords or codes", correct: true}
+        - {text: "Pasting is a security risk for clients"}
+        - {text: "Screen readers can't read login screens"}
+        - {text: "It slows down the portal"}
+      explanation: Accessible Authentication allows pasting and browser autofill as ways around memory tests.
+    - prompt: What does a consent form with legal weight need under WCAG AA?
+      options:
+        - {text: "A way to undo, check, or review and confirm the submission", correct: true}
+        - {text: "A drawn signature"}
+        - {text: "A PDF version"}
+        - {text: "A time limit"}
+      explanation: Error Prevention asks for at least one of those safeguards.
+    - prompt: What does a tagged PDF have that an untagged one lacks?
+      options:
+        - {text: "Structure, such as headings, reading order, and labeled fields", correct: true}
+        - {text: "Real text"}
+        - {text: "Color"}
+        - {text: "A password"}
+      explanation: Untagged PDFs can have real text without the structure assistive technology needs.
+    - prompt: When does HIPAA usually require a business associate agreement with a form vendor?
+      options:
+        - {text: "When the vendor stores or handles client health information for you", correct: true}
+        - {text: "Never, for online forms"}
+        - {text: "Only when the vendor is in another state"}
+        - {text: "Only for paper forms"}
+      explanation: HHS lists cloud services that store electronic health information as an example of a business associate.
+    - prompt: What does the ADA say to do when choosing an aid, whenever possible?
+      options:
+        - {text: "Consult with the person", correct: true}
+        - {text: "Choose the cheapest option"}
+        - {text: "Ask their family"}
+        - {text: "Use whatever you already have"}
+      explanation: The regulation says to consult with individuals with disabilities whenever possible.
+    - prompt: A client asks for large-print forms. Can you charge for printing them?
+      options:
+        - {text: "No. Clients can't be charged for an aid the ADA requires", correct: true}
         - {text: "Yes, at cost"}
-        - {text: "Yes, if the client agrees"}
-        - {text: "Only for interpreters"}
-      explanation: Both the ADA and the HHS rule prohibit surcharges.
-    - prompt: In the sample policy, what comes before the late fee?
-      options:
-        - {text: "Options like switching to video, a shorter session, or rescheduling", correct: true}
-        - {text: "A request for a doctor's note"}
-        - {text: "A warning about discharge"}
-        - {text: "Nothing"}
-      explanation: Options first, fee last.
-    - prompt: Why offer the policy's options to every client?
-      options:
-        - {text: "No one has to disclose a disability to use them", correct: true}
-        - {text: "It's required by HIPAA"}
-        - {text: "It reduces your income"}
-        - {text: "It means you never have to make individual changes"}
-      explanation: Universal options reduce the need for disclosure. Individual requests can still come up.
-    - prompt: What should you record when you agree to a disability-related change?
-      options:
-        - {text: "What was asked, what you agreed to, and when", correct: true}
-        - {text: "The client's full diagnosis history"}
-        - {text: "Nothing"}
-        - {text: "Your opinion of whether the request was reasonable"}
-      explanation: Brief and factual.
-    - prompt: Who pays for telecommunications relay services?
-      options:
-        - {text: "There's no cost to the user", correct: true}
-        - {text: "The therapist"}
-        - {text: "The caller, per minute"}
-        - {text: "The client's insurance"}
-      explanation: The FCC says there's no cost to the TRS user.
-    - prompt: Why might morning-only appointments be a barrier?
-      options:
-        - {text: "Some clients with pain, fatigue, or medication schedules can't reliably function early", correct: true}
-        - {text: "Mornings are always busier"}
-        - {text: "Insurance doesn't cover morning sessions"}
-        - {text: "They aren't a barrier"}
-      explanation: Time of day is part of access.
-    - prompt: What's a disclosure-free basis for a sliding scale?
-      options:
-        - {text: "Income or ability to pay", correct: true}
-        - {text: "Proof of disability"}
-        - {text: "Diagnosis"}
-        - {text: "Number of sessions missed"}
-      explanation: Leave diagnosis out of fees.
+        - {text: "Yes, if you tell them first"}
+        - {text: "Only if they're self-pay"}
+      explanation: The ADA prohibits surcharges for required aids.
 
 case_return:
-  intro: Aisha's invoice and discharge letter are in the drawer with her hospital bills.
+  intro: Denise never answered the email with the 14-page packet.
   questions:
-    - What would have needed to be in the policy for Aisha to keep her Thursday slot?
-    - What would you say to Aisha if you were her therapist and realized what had happened?
-    - How would you plan with her for the next pain crisis?
+    - What would Denise have needed to get through intake without asking her daughter?
+    - Which parts of the packet could have waited for the first session?
+    - What would you write to Denise if you were that therapist, a week later?
 
 takeaways:
-  - Attendance policies can fall hardest on clients whose bodies change without warning.
-  - The ADA and the HHS rule require reasonable modifications to policies, unless they'd fundamentally alter the service.
-  - You can't charge disabled clients extra for what the law requires.
-  - Write options into your cancellation policy, before the fee, and offer them to everyone.
-  - Offer more than one way to book, stay on the line for relay calls, and offer a range of times.
-  - Make fees clear, and base sliding scales on income without asking for a diagnosis.
+  - Intake paperwork is often the first test of whether your practice works for a client, and many who fail it won't tell you.
+  - The ADA's effective communication duty covers written materials. The HHS rule covers intake documents however old they are.
+  - Web forms need visible labels, clear required markers, text error messages, adjustable time limits, and logins that allow pasting.
+  - Scanned PDFs can't be read by screen readers. Many PDFs are better as web pages.
+  - Offer other ways to complete paperwork to everyone, up front, and don't charge for them.
+  - Ask your vendors specific questions in writing, and keep the answers.
 
 closing: |
-  A policy is a promise about how you'll treat people when things go wrong. Writing flexibility into it means clients with unpredictable bodies don't have to negotiate on their worst days. The next module leaves the paperwork behind and walks into the office itself.
+  Paperwork rarely feels like part of therapy, and it's often the first thing a client does for you. Making it finishable tells a client something true about how you'll work together. The next module turns to the rules around the paperwork: scheduling, cancellations, and fees.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
   questions:
-    - What was your cancellation policy designed to protect? Is it doing that?
-    - Have you ever discharged or charged a client for missed sessions that might have been related to a disability?
-    - What feelings come up when a client cancels at the last minute? Where do they come from?
-    - How many ways can a client book with you today?
-    - What access cost would worry you most, and how could you plan for it?
+    - How long does your intake take to complete? How did you find out?
+    - Which question on your intake would you least like to answer yourself, on a hard day?
+    - Have you ever lost a client between the first contact and the first session? What might have happened?
+    - What would it take for you to offer large print or phone intake this month?
+    - Which vendor do you know least about, and what would you ask them first?

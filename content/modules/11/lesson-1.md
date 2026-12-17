@@ -1,38 +1,38 @@
-## The Space Before the Therapy
+## Same Rule, Different Bodies
 
 !!! keypoints "Key points"
-    - Clients experience your office before they experience you.
-    - Light, sound, scent, visual clutter, and temperature all affect how settled a client can be.
-    - Many of these barriers are invisible to the people who don't feel them.
+    - Attendance policies assume clients can predict their bodies a day ahead.
+    - For clients with fluctuating conditions, that assumption often fails.
+    - A neutral rule can land much harder on some clients than others.
 
-Before a client says a word to you, they've already been through your office. They found parking, or didn't. They opened a heavy door, climbed or didn't climb stairs, and sat under your waiting room lights listening to whatever was playing.
+Most cancellation policies rest on a quiet assumption: if a client knows a day ahead whether they can come, they can tell you in time. For many clients, that's true.
 
-For many clients, that's background. For others, it decides how the session goes. Lighting, noise, smells, visual clutter, and temperature all affect how regulated a person feels, and stress from the environment can make it harder to settle into the work. **A client who spends the first 20 minutes recovering from your waiting room has 30 minutes left for therapy.**
+For others, it isn't. About 100,000 people in the United States have sickle cell disease (Centers for Disease Control and Prevention [CDC], 2024). Most of them have serious pain events, sometimes called pain crises, and those often need treatment in a clinic or hospital (National Heart, Lung, and Blood Institute [NHLBI], 2024). Migraine, multiple sclerosis, lupus, Crohn's disease, long COVID, and many psychiatric conditions can also change from one day to the next. **A client can't give you 24 hours' notice of a pain crisis that started at 3 a.m.**
 
-You may not notice any of this. You've adapted to your own office, and you don't have a migraine, a sensory processing difference, or a chemical sensitivity. Your clients might.
+The rule is the same for everyone. What it costs isn't. A healthy client who forgets an appointment pays a fee once. A client with a fluctuating condition can pay it again and again, for things that were never in their control.
 
-### Walk the Route
-
-!!! keypoints "Key points"
-    - Trace a client's path from the parking lot to your chair.
-    - Look for steps, heavy doors, narrow halls, and long waits.
-    - Each point on the route is a place to fix or to explain.
-
-Start where a client starts. Where do they park, or where does the bus stop? Is there a curb cut? How far is it to the door, and is the route lit at night?
-
-Then the door. Is it heavy? Is there a step at the threshold? Is there a buzzer, and can a client who's Deaf or uses a wheelchair use it? Inside: stairs or an elevator, hallway width, the waiting room, the restroom, and finally your office. **Every point on that path is either open to a client or a problem they have to solve alone.**
-
-Write down what you find. Some things you can fix. Others belong to your landlord, which Lesson 11.2 covers. Everything else you can at least describe, so clients know what to expect.
-
-### Show People What to Expect
+### Attendance Isn't Engagement
 
 !!! keypoints "Key points"
-    - Describe your office's access features on your website.
-    - Photos of the entrance, waiting room, and office help clients plan.
-    - Say what you can't offer, too.
+    - Missed sessions can reflect illness, access barriers, or both.
+    - Discharge-after-three-no-shows rules fall hardest on disabled clients.
+    - Ask what got in the way before you decide what it means.
 
-Module 8 suggested a "What to expect" page. For your physical office, add the details clients need to plan a visit: parking, the entrance, stairs or elevator, restroom access, lighting, and whether the space is fragrance-free.
+Many practices discharge clients after a set number of missed sessions. The logic is understandable. Your schedule is your income, and an empty slot is lost time.
 
-Photos help a lot. Module 6 covered how to describe them. A picture of the front door and the waiting room tells a client more than a paragraph can.
+But missed sessions don't mean the same thing for every client. A client in a flare, without a ride, or newly out of the hospital may be very engaged in therapy and still not get there. **If you treat every missed session as a sign of low motivation, you'll misread the clients who are trying hardest under the most strain.**
 
-**Be honest about what isn't accessible.** "There are four steps at the entrance and no ramp. I offer video sessions, or we can meet at the library down the street, which has step-free access" lets a client make a real choice.
+Before you charge a fee or end treatment, ask what happened. The answer may point to an access barrier you can fix, like an in-person-only rule or a morning-only schedule.
+
+### Your Schedule Matters Too
+
+!!! keypoints "Key points"
+    - Lost income from cancellations is real, and you can plan for it.
+    - Flexible policies work best when they're planned ahead.
+    - Building flexibility into the policy is easier than making exceptions one at a time.
+
+None of this means you should absorb unlimited cancellations. Private practice runs on a schedule, and you're allowed to protect it.
+
+The point is to plan for flexibility up front. A policy with options built in, like switching to video or rescheduling within the week, lets you keep your schedule full and keep clients whose bodies don't run on time. **Exceptions made one at a time depend on a client asking and you agreeing, and both are harder than they sound.**
+
+The rest of this module covers what the law says, how to write that kind of policy, and how scheduling and fees fit in.

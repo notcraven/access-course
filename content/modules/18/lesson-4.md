@@ -1,25 +1,34 @@
-## If a Demand Letter Arrives
+## When You Can't Say Yes
 
 !!! keypoints "Key points"
-    - Don't ignore it, and don't panic.
-    - Call an attorney before you reply.
-    - Buying an overlay in response won't fix the problems the letter describes.
+    - Sometimes a request isn't possible, or isn't possible yet.
+    - Say so honestly, explain why, and look for another way.
+    - Talk to an attorney before you refuse something the law may require.
 
-I'm not a lawyer, and this is general information. If a letter arrives saying your website violates the ADA, take it to an attorney before you respond. Some letters come from real people who ran into a real barrier. Some may be sent in bulk to many businesses. An attorney can tell which, and what your options are.
+Some requests won't be possible. You may not be able to move to a ground-floor office, or offer evening hours, or keep a session at 30 minutes if a payer won't cover it.
 
-**Whatever the letter says, the barriers it describes are worth checking.** Open your site and try what it describes. If the form really can't be used with a keyboard, that's a problem for clients whatever happens with the letter.
+Be honest, and keep going: "I can't do evenings right now. Could a 4:30 video session work on your bad days?" **A "no" followed by an alternative keeps the relationship. A "no" followed by silence usually ends it.**
 
-What usually helps your attorney: a record of what you've checked and fixed and when, as Module 2 suggested, along with any audit reports and your accessibility statement. Module 19 covers the statement.
+If the request involves communication aids, interpreters, or policy changes, and you're inclined to refuse, talk with an attorney first. The legal limits, like undue burden or fundamental alteration, are narrower than many people assume.
 
-Don't install an overlay as a response. As Lesson 1 covered, it leaves the barriers in place.
-
-### Buying Other Tools
+### Not Yet
 
 !!! keypoints "Key points"
-    - The same questions apply to every tool your clients touch.
-    - Ask for an Accessibility Conformance Report, and read it.
-    - Test it yourself before you commit.
+    - Some requests take time to arrange.
+    - Say what you'll do and by when.
+    - Offer something in the meantime.
 
-Most of what your clients use wasn't built by you: the portal, the booking tool, the payment page, the video platform. Module 7 covered Accessibility Conformance Reports. Module 9 had questions for form vendors, and Module 13 covered telehealth platforms.
+Some requests are possible but not immediate: an interpreter, a large-print packet, a new chair. Say what you'll do and by when. "I'll have an interpreter booked by next Thursday. For this week, would you like to meet by video with captions, or reschedule?"
 
-Before you sign up for anything new, ask for its report, try the client side with only a keyboard, and run a free checker on it. **A free trial is a free accessibility test.** If a vendor says accessibility is "on the roadmap," ask when, and get the answer in writing.
+**Then do it by when you said.** Missed deadlines on access requests feel personal to clients, because they often are.
+
+### When It's Not a Fit
+
+!!! keypoints "Key points"
+    - Sometimes another provider can meet a need you can't.
+    - When you refer, help with the handoff.
+    - Check that your reason isn't really discomfort.
+
+Occasionally, another provider really is a better fit, for example, a therapist who signs, or one whose office has an elevator when yours doesn't.
+
+If you refer, help with the handoff. Call the other provider, confirm they can meet the need, and keep seeing the client until the transition happens, if they want that. **Before you refer, ask yourself honestly whether the barrier is the request or your own discomfort with it.**

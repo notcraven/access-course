@@ -1,27 +1,25 @@
-## Scent
+## Booking That Works
 
 !!! keypoints "Key points"
-    - About a third of U.S. adults in one national survey reported health problems from fragranced products.
-    - Over half said they'd prefer fragrance-free health care.
-    - Candles, diffusers, air fresheners, and cleaning products all count.
+    - Online booking helps many clients, if it's accessible.
+    - Phone-only booking shuts out some Deaf, hard-of-hearing, and speech-disabled clients.
+    - Offer more than one way to schedule.
 
-Scent is easy to overlook, because many people find it pleasant. For others, it's a barrier.
+Online scheduling can be a big help. A client can book at 2 a.m. without making a phone call. But the booking tool needs to work by keyboard and with a screen reader, without timing out, and without a login that asks the client to remember a code (World Wide Web Consortium [W3C], 2024). Test yours the same way you tested your forms in Module 10.
 
-In a national survey of 1,136 U.S. adults, Steinemann (2016) found that 34.7% reported at least one kind of health problem from fragranced products, like headaches or breathing difficulties. In the same survey, 54.8% said they'd prefer that health care facilities and professionals be fragrance-free.
+Phone-only scheduling is a barrier of its own. **Offer at least two ways to book, such as phone, email, text, or an online form.** List them on your contact page and in your email signature.
 
-Candles, plug-in air fresheners, essential oil diffusers, scented cleaning products, and perfume on you or your staff all count. **A diffuser meant to be calming can send some clients home with a migraine.** Remember my story from Module 3, about the candle warmers in Anne's apartment and how hard that was to bring up.
+Some clients will call you through a relay service. Telecommunications relay services let people with hearing or speech disabilities make and receive phone calls, at no cost to the user (Federal Communications Commission [FCC], 2019). A communications assistant may come on the line to relay what the caller types or signs. The FCC notes that some people hang up on relay calls because they think the assistant is a telemarketer (FCC, 2019). Don't hang up.
 
-### Going Fragrance-Free
+### Reminders and Timing
 
 !!! keypoints "Key points"
-    - Remove scented products from your office.
-    - Ask staff and yourself to skip perfume and scented lotion on work days.
-    - Say it on your website so clients know before they come.
+    - Ask clients how they'd like to be reminded.
+    - Offer a choice of times, including later in the day.
+    - Leave buffer time when you can.
 
-Going fragrance-free is mostly removal. Take out the candles, diffusers, and air fresheners. Switch to unscented soap and cleaning products. Ask yourself and any staff to skip perfume, cologne, and scented lotions on work days.
+Reminders help clients with memory, attention, or fluctuating conditions. Ask each client whether they'd like reminders by text, email, or phone, and how far ahead. Many portals let clients choose.
 
-Then tell clients. A line on your "What to expect" page, like "This office is fragrance-free," lets people with chemical sensitivities know they can come in.
+Time of day matters, too. Some clients are at their best in the morning. Others, including some with chronic pain, fatigue, or medication schedules, can't reliably function before noon. **If all your openings are at 9 a.m., you may be offering appointments some clients can't use.**
 
-**You can't control everything, like a shared hallway or another client's perfume.** If your building isn't fragrance-free, say so honestly and offer video sessions as an option.
-
-If you run a group practice, remember that your clinicians breathe the same air all day. Module 16 covers fragrance-free workspaces for staff.
+When you can, leave a few minutes between sessions. A client who uses a wheelchair, needs extra time to get settled, or arrives a little late because of a ride service shouldn't lose half their session.

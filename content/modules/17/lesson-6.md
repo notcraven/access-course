@@ -33,7 +33,7 @@ Then check in. Accommodations sometimes need adjusting, and conditions change.
 
 This week:
 
-1. Walk your office the way you did in Module 11, but as a clinician spending a full day there. Notice chairs, scent, light, breaks, and where someone could rest.
+1. Walk your office the way you did in Module 12, but as a clinician spending a full day there. Notice chairs, scent, light, breaks, and where someone could rest.
 2. Write a one-page accommodation process: how to ask, who to ask, what happens next.
 3. If you pay clinicians as contractors, ask an employment attorney how your arrangements are likely to be treated.
 4. Ask your team, anonymously if you can, what would make the workday easier on their bodies.

@@ -1,249 +1,245 @@
 number: 12
-part: 4
-title: Communication Access
-subtitle: Interpreters, captions, AAC, and alternative formats in the therapy room.
+part: 3
+title: The Physical and Sensory Office
+subtitle: Parking, doors, light, sound, scent, and seating, from the client's side of the door.
 time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
 updated: 2026-12-16
 legal: true
 
 objectives:
-  - Describe the range of ways Deaf, hard-of-hearing, and DeafBlind clients communicate.
-  - Explain what makes an interpreter qualified and how to work with one in session.
-  - State the ADA's rules on family members interpreting and on video remote interpreting.
-  - Compare live captioning (CART) with automatic captions for therapy.
-  - Adjust pace and turn-taking for clients who use AAC.
-  - Provide session materials in formats that work for blind and low-vision clients.
+  - Trace a client's route from arrival to the therapy chair and identify barriers along it.
+  - Explain the ADA's barrier removal duty and how landlords and tenants share it.
+  - Describe the federal tax credit and deduction for access costs.
+  - Adjust light, sound, clutter, and temperature to reduce sensory load.
+  - Make an office fragrance-free and tell clients about it.
+  - Apply the ADA's service animal rules, including the two permitted questions.
 
 opening: |
-  *Content note: this case mentions a car crash and panic attacks.*
+  Elena is 46 and autistic, and she gets migraines. It took her three months to book a first appointment, and she's spent the morning rehearsing what she'll say.
 
-  Malik is 38 and Deaf. ASL is his first language. He's been having panic attacks since a car crash in the spring, and his doctor referred him to a therapist who said yes, she'd arrange an interpreter.
+  The parking lot is full, so she parks on the street and walks past a loud construction site. The building door is heavy and sticks. The waiting room has a humming fluorescent light, a television tuned to cable news, and a diffuser on the side table puffing lavender into the air.
 
-  On the day, the therapist sets a laptop on the coffee table and connects to a video interpreting service. The picture freezes every few seconds. When it moves, the interpreter is a small square, and she keeps asking Malik to repeat himself because she can't see his hands.
-
-  Twenty minutes in, Malik is trying to describe the moment the other car hit his. The screen freezes again. The therapist slides a legal pad across the table and says, slowly and loudly, "Let's just write."
-
-  Malik writes, "I'm fine," and checks the time.
+  By the time the therapist opens the door, Elena's head is pounding and she can barely track the questions. She answers in single words. At the end of the hour, the therapist gently suggests that she may not be ready for therapy yet.
 
 lessons:
   - slug: lesson-1
-    title: Who comes through the door
-    summary: Deaf, hard of hearing, late-deafened, and DeafBlind clients, ASL as a language, and asking well.
+    title: The space before the therapy
+    summary: How the office environment affects clients, walking the route, and showing people what to expect.
     check:
-      prompt: Why might writing notes back and forth fall short for a Deaf client whose first language is ASL?
+      prompt: Why did Elena struggle in her first session?
       options:
-        - text: Written English may be a second language for them
-          feedback: Right. ASL has its own grammar, and English is a different language.
+        - text: The route and waiting room used up her capacity before the session started
+          feedback: Right. Noise, light, and scent were doing their own work on her.
           correct: true
-        - text: Deaf people can't read
-          feedback: That's false. Reading in a second language under stress is a different matter.
-        - text: Notes are always fine for therapy
-          feedback: Notes can work for logistics. Therapy needs more.
+        - text: She wasn't ready for therapy
+          feedback: She'd been preparing for months. The environment got in the way.
+        - text: She didn't like the therapist
+          feedback: Nothing suggests that. She never had a fair chance to find out.
   - slug: lesson-2
-    title: Working with interpreters
-    summary: Qualified interpreters, certification, Deaf interpreters, session habits, family members, and VRI standards.
+    title: What the ADA asks of an office
+    summary: Readily achievable barrier removal, landlord and tenant responsibilities, and tax help for access costs.
     check:
-      prompt: What did the VRI setup in Malik's session fail to provide?
+      prompt: Who has ADA responsibilities for a rented therapy office?
       options:
-        - text: Real-time video with an image large enough to show the interpreter's face, arms, hands, and fingers
-          feedback: Right. Those are part of the ADA's VRI standards.
+        - text: Both the landlord and the tenant, and a lease can divide them
+          feedback: Right. Read your lease.
           correct: true
-        - text: A written transcript
-          feedback: That's a different service.
-        - text: A family member to back it up
-          feedback: Relying on family members is limited, and a poor fit for therapy.
+        - text: Only the landlord
+          feedback: Tenants who run a practice there have obligations, too.
+        - text: No one, because it's a private office
+          feedback: A health care provider's office open to the public is covered.
   - slug: lesson-3
-    title: Captioning
-    summary: CART, automatic captions and their limits, and planning access for groups.
+    title: Light, sound, clutter, and temperature
+    summary: Lamps and dimmers, sound machines and TVs, calmer rooms, and simple comfort options.
     check:
-      prompt: When are automatic captions most likely to cause a clinical problem?
+      prompt: What's a simple way to make lighting more accessible?
       options:
-        - text: When they mis-caption something important, like a disclosure about medication or suicide
-          feedback: Right. Errors in high-stakes moments matter most.
+        - text: Use lamps or a dimmer, and ask clients what they'd like
+          feedback: Right. Choice is the accommodation.
           correct: true
-        - text: Never, since they're accurate
-          feedback: They still make mistakes, especially with names and specialized words.
-        - text: Only in groups
-          feedback: Groups make errors more likely, and they can happen one-on-one too.
+        - text: Keep the overhead lights on for safety
+          feedback: You can keep enough light to see by and still offer softer options.
+        - text: Turn every light off
+          feedback: Some clients need more light. Ask.
   - slug: lesson-4
-    title: AAC and speech disabilities
-    summary: What AAC is, time and turn-taking, support people, relay, and text options.
+    title: Scent and fragrance-free offices
+    summary: What one national survey found about fragranced products, and how to go fragrance-free.
     check:
-      prompt: A client using a speech-generating device pauses mid-sentence. What should you do?
+      prompt: In Steinemann's 2016 national survey, about what share of adults reported health problems from fragranced products?
       options:
-        - text: Wait, unless you've agreed together that guessing is OK
-          feedback: Right. Guessing wrong makes them start over.
+        - text: About a third
+          feedback: Right. 34.7% reported at least one adverse health effect.
           correct: true
-        - text: Finish the sentence for them to save time
-          feedback: That can derail what they were going to say.
-        - text: Ask their support person what they meant
-          feedback: Talk to the client.
+        - text: About 5%
+          feedback: It was much higher.
+        - text: About 90%
+          feedback: It was high. It wasn't that high.
   - slug: lesson-5
-    title: Blind and low-vision clients, and your homework
-    summary: Session materials in other formats, narrating what you do, and preparing before the first request.
+    title: Service animals, seating, and your walk-through
+    summary: The ADA's service animal rules, chairs and space, the restroom, and a walk-through checklist.
     check:
-      prompt: You use a feeling wheel in session. A client is blind. What's the best approach?
+      prompt: A client arrives with a dog, and it isn't obvious what the dog does. What can you ask?
       options:
-        - text: Read the options aloud or send it as accessible text, after asking what works
-          feedback: Right. The tool still works in another format.
+        - text: Whether it's required because of a disability, and what work or task it's trained to do
+          feedback: Right. Those are the two questions.
           correct: true
-        - text: Skip the exercise
-          feedback: It can still be useful. Change the format.
-        - text: Describe it as "a colorful wheel" and move on
-          feedback: The value is in the words on it.
+        - text: What the client's disability is
+          feedback: That question isn't allowed.
+        - text: For documentation from a doctor
+          feedback: You can't require documentation.
 
 practice:
-  intro: Each scenario shows a communication decision and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  intro: Each scenario shows a decision about your office and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
   scenarios:
-    - title: Malik's session
-      setup: You're Malik's therapist. The VRI keeps freezing.
+    - title: Elena's session
+      setup: You're Elena's therapist. After she leaves, you notice the diffuser, the TV, and the humming light.
       options:
-        - text: Pause, apologize, reschedule with an in-person interpreter as soon as possible, and don't charge for the session.
-          feedback: You stop a session that isn't working and fix the access before going on.
+        - text: Remove the diffuser and TV, add a lamp, and reach out to Elena to ask how the space felt and whether she'd like to try again.
+          feedback: You fix what you can and give her a second chance at a first session.
           best: true
-        - text: Keep going in writing.
-          feedback: Malik is describing a trauma in his second language. That's a lot to ask.
-        - text: Ask Malik to bring his sister next time to interpret.
-          feedback: You can't require that, and it would change what he can say.
-    - title: The certification question
-      setup: An agency offers you an interpreter who “knows a lot of sign” and costs less.
+        - text: Note that she may not be ready for therapy.
+          feedback: That puts the barrier on her. The room was doing a lot of the damage.
+        - text: Wait for her to bring it up.
+          feedback: Many clients won't. Module 3 covered why.
+    - title: The steps at the door
+      setup: Your office has three steps at the entrance and no ramp. The building is owned by someone else.
       options:
-        - text: Ask whether they're certified and have mental health experience, and choose a qualified interpreter.
-          feedback: The ADA requires qualified interpreters, and therapy needs the skill.
+        - text: Check your lease, talk with your landlord about a ramp, and meanwhile describe the steps on your website and offer video or another meeting place.
+          feedback: You work on the barrier and give clients a real choice now.
           best: true
-        - text: Take the cheaper one.
-          feedback: Knowing some sign isn't the same as interpreting effectively and accurately.
-        - text: Learn some sign yourself and skip the interpreter.
-          feedback: Learning some ASL is a kind gesture. It won't replace a qualified interpreter.
-    - title: The auto captions
-      setup: A hard-of-hearing client says auto captions on video are fine for most sessions, but she's about to talk about her abuse history.
+        - text: Assume it's the landlord's problem.
+          feedback: Both of you have responsibilities, and clients are shut out either way.
+        - text: Say nothing on your website, since it might discourage clients.
+          feedback: Clients who can't climb steps need to know before they arrive.
+    - title: The emotional support dog
+      setup: A client asks whether she can bring her emotional support dog to sessions.
       options:
-        - text: Offer to book CART for those sessions, and keep auto captions for the rest.
-          feedback: You follow her lead and match the tool to the stakes.
+        - text: Explain that it isn't a service animal under the ADA, then decide whether you're comfortable welcoming it anyway, and tell her honestly.
+          feedback: You're accurate about the law and thoughtful about the choice.
           best: true
-        - text: Tell her auto captions are good enough.
-          feedback: She's told you they might not be for this.
-        - text: Suggest she write it down instead.
-          feedback: That changes how she can tell her story.
-    - title: The support person
-      setup: A client who uses AAC comes with a support worker. You notice you keep making eye contact with the worker.
+        - text: Say yes and ask her to prove the dog is trained.
+          feedback: Emotional support dogs aren't required to have task training, and the question isn't the right one here.
+        - text: Tell her the ADA requires you to allow it.
+          feedback: Under the ADA, dogs whose only role is emotional support don't qualify as service animals.
+    - title: The scented office
+      setup: You share a suite with a colleague who loves scented candles. A client says the smell gives her headaches.
       options:
-        - text: Turn to the client, ask them directly, and wait for their answer.
-          feedback: The session is with your client.
+        - text: Thank her, talk with your colleague about a fragrance-free policy for the suite, and offer video sessions until it's settled.
+          feedback: You take the report seriously and give her a way to keep coming.
           best: true
-        - text: Keep going. The worker knows the client well.
-          feedback: Talking past someone tells them who matters in the room.
-        - text: Ask the worker to leave.
-          feedback: The client may need help with the device. Ask the client what they want.
-    - title: The worksheet
-      setup: A low-vision client says your thought record worksheet is too small to read, even zoomed.
+        - text: Open a window during her sessions.
+          feedback: That may help a little. The scent is still in the room.
+        - text: Tell her you can't control your colleague.
+          feedback: You may not control everything, but you can ask and offer options.
+    - title: The new office
+      setup: You're about to sign a lease on a second-floor office. The building has no elevator.
       options:
-        - text: Ask what format works, and send an accessible digital version or large print before the next session.
-          feedback: You consult the client and deliver in a usable format.
+        - text: Look for a ground-floor or elevator-access space before you sign.
+          feedback: Choosing an accessible space is much easier than changing an inaccessible one.
           best: true
-        - text: Tell her to try harder to read it.
-          feedback: Zoom isn't working. Effort won't change that.
-        - text: Do the worksheet aloud in session from now on, without asking.
-          feedback: That might work, and she might prefer a version she can use at home. Ask.
+        - text: Sign it and offer video to anyone who can't climb stairs.
+          feedback: Video is a useful option. It shouldn't be the only option for some clients when you could choose otherwise.
+        - text: Sign it and plan to install an elevator later.
+          feedback: That's rarely realistic for a tenant.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: How does NIDCD describe ASL?
+    - prompt: What does “readily achievable” mean in the ADA's barrier removal rule?
       options:
-        - {text: "A complete, natural language with grammar that differs from English", correct: true}
-        - {text: "A signed version of English"}
-        - {text: "A set of gestures"}
-        - {text: "A temporary communication aid"}
-      explanation: ASL has the same linguistic properties as spoken languages.
-    - prompt: What does the HHS Section 504 rule say about choosing an aid?
+        - {text: "Easy to do without much difficulty or expense", correct: true}
+        - {text: "Required regardless of cost"}
+        - {text: "Only required in new buildings"}
+        - {text: "Optional for small practices"}
+      explanation: The regulation describes it as easily accomplishable without much difficulty or expense.
+    - prompt: Which is one of the ADA's own examples of barrier removal?
       options:
-        - {text: "Give primary consideration to the person's request", correct: true}
-        - {text: "Choose the least expensive option"}
-        - {text: "Let the provider decide alone"}
-        - {text: "Use whatever the last client used"}
-      explanation: Primary consideration goes to the requests of individuals with disabilities.
-    - prompt: What makes an interpreter qualified, according to DOJ?
+        - {text: "Rearranging furniture", correct: true}
+        - {text: "Buying a new building"}
+        - {text: "Hiring an architect"}
+        - {text: "Installing an elevator"}
+      explanation: The regulation lists rearranging tables, chairs, and other furniture.
+    - prompt: According to DOJ, which businesses can claim the disabled access credit?
       options:
-        - {text: "Interpreting effectively, accurately, and impartially, both ways", correct: true}
-        - {text: "Knowing some sign language"}
-        - {text: "Being related to the client"}
-        - {text: "Working for free"}
-      explanation: Skill and impartiality are both part of it.
-    - prompt: Who holds RID's CDI certification?
+        - {text: "Those with 30 or fewer employees or $1 million or less in revenue", correct: true}
+        - {text: "Any business"}
+        - {text: "Only nonprofits"}
+        - {text: "Only businesses with more than 50 employees"}
+      explanation: The deduction is open to businesses of any size. The credit is for small businesses.
+    - prompt: Which costs can count toward the disabled access credit?
       options:
-        - {text: "Interpreters who are deaf or hard of hearing", correct: true}
-        - {text: "Hearing interpreters only"}
-        - {text: "Speech-language pathologists"}
-        - {text: "CART providers"}
-      explanation: Certified Deaf Interpreters are deaf or hard of hearing.
-    - prompt: When can you rely on a client's minor child to interpret?
+        - {text: "Barrier removal, interpreters, and alternate formats", correct: true}
+        - {text: "Rent"}
+        - {text: "Your own continuing education"}
+        - {text: "Website hosting"}
+      explanation: DOJ lists those as eligible costs.
+    - prompt: In Steinemann's 2016 survey, what share preferred fragrance-free health care?
       options:
-        - {text: "Only in an emergency", correct: true}
-        - {text: "Whenever the client agrees"}
-        - {text: "For routine sessions"}
-        - {text: "Whenever an interpreter is too expensive"}
-      explanation: The ADA limits it to emergencies.
-    - prompt: Which is one of the ADA's VRI performance standards?
+        - {text: "54.8%", correct: true}
+        - {text: "5%"}
+        - {text: "20%"}
+        - {text: "95%"}
+      explanation: Over half preferred fragrance-free health care facilities and professionals.
+    - prompt: Which is a source of fragrance in an office?
       options:
-        - {text: "An image large enough to show the interpreter's face, arms, hands, and fingers", correct: true}
-        - {text: "A connection over a phone line"}
-        - {text: "Audio only"}
-        - {text: "A recording of the session"}
-      explanation: Clear video and audio, the right image size, and training are all required.
-    - prompt: What is CART?
+        - {text: "All of these: candles, diffusers, and scented cleaning products", correct: true}
+        - {text: "Candles only"}
+        - {text: "Diffusers only"}
+        - {text: "Cleaning products only"}
+      explanation: They all count.
+    - prompt: Under the ADA, what is a service animal?
       options:
-        - {text: "Real-time captioning by a trained transcriber", correct: true}
-        - {text: "An automatic caption app"}
-        - {text: "A type of sign language"}
-        - {text: "A hearing aid"}
-      explanation: DOJ describes a transcriber typing what's said onto a screen.
-    - prompt: How does ASHA define AAC?
+        - {text: "A dog individually trained to do work or perform tasks for a person with a disability", correct: true}
+        - {text: "Any animal that provides comfort"}
+        - {text: "Any dog with a vest"}
+        - {text: "Any animal with a doctor's letter"}
+      explanation: Dogs whose only role is emotional support don't qualify.
+    - prompt: When can you ask that a service animal be removed?
       options:
-        - {text: "All of the ways someone communicates besides talking", correct: true}
-        - {text: "Only speech-generating devices"}
-        - {text: "Sign language only"}
-        - {text: "A type of hearing aid"}
-      explanation: It ranges from gestures and writing to apps and devices.
-    - prompt: In speech-to-speech relay, what does the communications assistant do?
+        - {text: "When it's out of control and the handler doesn't control it, or it isn't housebroken", correct: true}
+        - {text: "When another client is uncomfortable"}
+        - {text: "Whenever you prefer"}
+        - {text: "When the client can't show documentation"}
+      explanation: Those are the two reasons DOJ gives.
+    - prompt: Why offer a firm chair with arms?
       options:
-        - {text: "Repeats the caller's words for the other person", correct: true}
-        - {text: "Types captions"}
-        - {text: "Signs in ASL"}
-        - {text: "Translates to Spanish"}
-      explanation: It helps people whose speech is hard for others to understand.
-    - prompt: What should you do when drawing a diagram for a blind client?
+        - {text: "Some clients can't get out of low, soft seating without help", correct: true}
+        - {text: "It's required in every office"}
+        - {text: "It looks more professional"}
+        - {text: "It takes up less space"}
+      explanation: Seating choice is part of access.
+    - prompt: What should you do about barriers you can't fix?
       options:
-        - {text: "Narrate what you're drawing, and offer an accessible version", correct: true}
-        - {text: "Skip it"}
-        - {text: "Hand them the paper"}
-        - {text: "Describe it as a picture"}
-      explanation: Say what you're doing and what it shows.
+        - {text: "Describe them honestly on your website and offer alternatives", correct: true}
+        - {text: "Leave them off your website"}
+        - {text: "Wait for clients to ask"}
+        - {text: "Nothing"}
+      explanation: Clients can plan when they know what to expect.
 
 case_return:
-  intro: Malik wrote “I'm fine” on a legal pad and checked the time.
+  intro: Elena left her first session with a headache and a suggestion that she might not be ready for therapy.
   questions:
-    - What went wrong before the session even started?
-    - What would you need to have in place to give Malik an effective session?
-    - How would you repair things with Malik if you were his therapist?
+    - Which parts of Elena's route could the therapist have changed? Which could they only have described?
+    - What might Elena's first session have looked like in a quieter, unscented room with a lamp?
+    - How would you reach out to Elena afterward?
 
 takeaways:
-  - Deaf, hard-of-hearing, and DeafBlind clients communicate in many ways. Ask each one, and treat their answer as expertise.
-  - ASL is a complete language. Written notes aren't enough for therapy with a Deaf client who signs.
-  - Use qualified interpreters, brief them, keep them consistent, and talk to your client.
-  - Don't rely on family members to interpret. VRI has to meet real standards or it doesn't count.
-  - Offer CART when captions matter, and let clients decide when auto captions are enough.
-  - Give AAC users time, and provide session materials in formats blind and low-vision clients can use.
+  - Clients go through your office before they meet you. Light, sound, scent, clutter, and temperature all affect how a session goes.
+  - The ADA requires removing barriers in existing offices when it's readily achievable. Landlords and tenants share that duty.
+  - A federal tax credit and a deduction can help with some access costs.
+  - Offer lamps, quiet, comfortable temperatures, and different chairs, and ask clients what works.
+  - Go fragrance-free and say so on your website.
+  - Service animals are dogs trained to do tasks. You can ask two questions, and nothing more.
 
 closing: |
-  Therapy is made of communication, so communication access is the whole session. Getting it right takes preparation, and the preparation is mostly a few phone calls you can make this week. The next module takes the session online.
+  This ends Part 3, Getting in the Door. You've followed the client from your paperwork through your policies and into your office. Part 4 moves into the session itself, starting with how you and your client communicate.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
   questions:
-    - How do you react to silence or slow pacing in session? How might that affect an AAC user?
-    - Have you ever worked with an interpreter? What surprised you?
-    - Which of your therapy tools are visual? How could you adapt them?
-    - What would it take for you to say yes to an interpreter request tomorrow?
-    - How might a small Deaf community change how you think about confidentiality?
+    - What did you notice on your walk-through that you'd never seen before?
+    - Which parts of your office did you design for yourself? How might they land for a client?
+    - How do you feel about going fragrance-free? What would you miss?
+    - Has a client ever seemed "not ready" in a way that might have been about the room?
+    - What one change could you make this week?

@@ -1,34 +1,38 @@
-## Fees People Can Plan For
+## Rebuild Your Intake
 
 !!! keypoints "Key points"
-    - Clients need to know your fees before they reach out.
-    - Say clearly what you accept and how to ask about a sliding scale.
-    - Don't make clients disclose a disability to get a lower fee.
+    - Start by filling out your own forms the way a client would.
+    - Cut, then fix, then offer alternatives.
+    - Ask your vendors specific questions in writing.
 
-Module 8 covered how to write a fee page. Clients on fixed incomes, including those living on disability benefits, need to plan carefully. A clear fee page lets them decide before investing the energy to call.
+This lesson is the homework. Set aside an hour.
 
-If you offer a sliding scale, say so on the same page as your fees. Say how to ask for it, and keep the process simple. **Base a sliding scale on income or ability to pay, and leave diagnosis out of it.** Asking a client to prove a disability to get a lower fee is another disclosure tax.
+*Step 1: Be Your Own Client.* Open your intake process as a new client would: from your website, on your phone. Then do it again on a computer using only the keyboard. Time yourself. Notice every place you got stuck, scrolled sideways, or weren't sure what was being asked.
 
-Keep payment methods flexible where you can. A payment portal that doesn't work with a screen reader is as much a barrier as an intake form that doesn't.
+*Step 2: Cut.* Go through every question and ask whether you need the answer before the first session. Move what you can to the session itself.
 
-### Costs You Carry
+*Step 3: Fix the Format.* Replace scanned PDFs. Move forms into your portal or an accessible form builder. Add visible labels, clear required markers, and plain instructions. Turn on review before submission for consent and payment forms.
 
-!!! keypoints "Key points"
-    - Interpreters, alternative formats, and access changes are part of your costs.
-    - Planning for them ahead of time makes the first request easier.
-    - Check whether tax credits apply to your practice.
+*Step 4: Offer Alternatives.* Add a short note, like the one in Lesson 9.4, to the email or page where clients start intake. **Then make sure you can deliver what you've offered.** Practice producing a large-print version before someone asks for it.
 
-Some access costs will land on you: an interpreter, a large-print packet, a ramp at your office. As Lesson 10.2 covered, you can't pass those costs on to the client who needs them.
-
-**Budget for access the way you budget for liability insurance.** You hope you'll need it rarely, and you plan as though you will. Module 11 covers a federal tax credit that can help small practices with some access costs.
-
-### Your Homework
+### Questions for Your Vendors
 
 !!! keypoints "Key points"
-    - Rewrite your cancellation policy with options built in.
-    - List every way a client can book with you.
-    - Check your fee page for clarity and a sliding scale note.
+    - Ask about keyboard access, screen reader support, time limits, and signatures.
+    - Ask for an Accessibility Conformance Report.
+    - Keep the answers. They tell you what you can promise clients.
 
-Pull up your current cancellation policy. Rewrite it so the options come before the fee, using the sample in Lesson 10.3 as a starting point.
+Send something like this to your portal or form vendor:
 
-Then list every way a client can reach you to book. If there's only one, add a second. **Finally, look at your fee page as Aisha would: Can she tell what a session costs, and what happens if she can't come?**
+!!! letter "Sample vendor email"
+    I'm reviewing my intake process for accessibility. Could you tell me:
+
+    1. Can clients complete and sign your intake forms using only a keyboard, and with a screen reader such as NVDA, JAWS, or VoiceOver?
+    2. Do your forms log clients out, and if so, are they warned and given a way to extend the time?
+    3. Can clients sign by typing their name or checking a box, as well as by drawing?
+    4. Can clients paste a password or code when logging in?
+    5. Do you have a current Accessibility Conformance Report (VPAT) for the client side of your product?
+
+    Thank you.
+
+**Save the replies.** They tell you which barriers you can fix, which you need to work around, and whether it's time to look at another vendor.

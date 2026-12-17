@@ -41,4 +41,4 @@ Try asking about what would help instead:
 !!! note "Sample intake question"
     Is there anything that would make it easier to attend or take part in sessions? For example, video instead of in person, written summaries, breaks, a different time of day, or changes to lighting or sound. You can skip this or come back to it anytime.
 
-Ask every client the same thing, so nobody feels singled out. Then ask again around the third or fourth session. **Trust grows, and so does what a client is willing to tell you.** Module 17 covers these conversations in more depth.
+Ask every client the same thing, so nobody feels singled out. Then ask again around the third or fourth session. **Trust grows, and so does what a client is willing to tell you.** Module 18 covers these conversations in more depth.

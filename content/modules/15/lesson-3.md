@@ -1,25 +1,32 @@
-## Being Believed
+## Memory Supports
 
 !!! keypoints "Key points"
-    - Many clients with chronic illness have been told their symptoms are in their heads.
-    - Therapists can easily become one more provider who doubts them.
-    - You don't need a diagnosis to believe someone's experience.
+    - A short written summary at the end of each session helps many clients.
+    - Send it in the format the client prefers.
+    - Keep it brief and plain.
 
-Clients with chronic pain and illness often come to therapy after years of being doubted. They've been told it's stress, it's anxiety, it's weight, it's depression, or that tests are normal so nothing's wrong. Module 3 covered what it means to be believed, and Jordan's story showed how fast a therapist can lose a client by doubting.
+Many clients forget much of what happened in a session by the next day. For clients with memory difficulties, that can mean starting over every week.
 
-A therapist's referral can feel like confirmation of the worst version of that story: "They think it's all in my head." **Say early and plainly that you believe the client's symptoms are real.** You can work with how illness affects mood, relationships, and identity without suggesting that the illness is a mood problem.
+A short written summary helps. At the end of a session, write down two or three main points and anything the client plans to do. Send it by portal message, email, or text, whichever the client prefers and your privacy practices allow. **Keep it short enough to read on a hard day.**
 
-That doesn't require a diagnosis. Many clients are still waiting for one. Their experience is enough to work with.
+!!! note "Sample session summary"
+    What we talked about: how tired you've been at work, and the conversation with your sister.
 
-### Medical Trauma
+    What you're going to try: text your sister on Saturday morning, when you have the most energy.
+
+    Next session: Thursday at 4:00.
+
+Module 8's plain language advice applies here. The W3C's guidance for cognitive accessibility recommends clear words and putting each instruction on its own line (World Wide Web Consortium [W3C], 2021).
+
+### Reminders and Recordings
 
 !!! keypoints "Key points"
-    - Repeated dismissal, painful procedures, and frightening hospital stays can be traumatic.
-    - Clients may react strongly to anything that feels like being doubted.
-    - Your office can feel like a medical setting.
+    - Offer appointment reminders in the client's chosen format.
+    - Some clients benefit from recording key parts of a session.
+    - Check your state rules and get consent before recording.
 
-Some clients carry real trauma from medical care: being dismissed, restrained, rushed, hurt during procedures, or left alone in a hospital. That history comes into the room with them.
+Module 11 covered reminders. For clients with memory difficulties, reminders the day before and the morning of can make the difference.
 
-You may notice it in small reactions. A client bristles at an intake question that sounds like a doctor's. They tense when you take notes. They brace for disbelief. **Name what you notice gently, and give the client more control: what to talk about, when to pause, and where to sit.**
+Some clients find it helpful to record part of a session, like a breathing exercise or the summary at the end, and listen again later. **If you or a client want to record, talk about consent and privacy first,** and check your state's rules and your licensing board's guidance about recordings.
 
-Your office may look more like a clinic than you realize. Module 11's sensory changes help here too.
+Consistency helps, too. The same day, time, room, and opening routine each week mean the client has less to track.

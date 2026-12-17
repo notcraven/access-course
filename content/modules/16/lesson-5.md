@@ -1,36 +1,36 @@
-## Chairs for a Sitting Job
+## Grief and Identity
 
 !!! keypoints "Key points"
-    - Therapy is almost entirely sitting, often for hours at a time.
-    - A chair that's fine for one session can hurt by the fifth.
-    - Let clinicians choose and adjust their own seating.
+    - Chronic illness often brings grief for the life and self that came before.
+    - That grief can return with each new loss or flare.
+    - Disability can also become part of a meaningful identity.
 
-Therapists sit for a living. Six or seven sessions a day can mean five or more hours in the same chair, holding still and leaning forward to listen. For a clinician with back pain, hypermobility, arthritis, fibromyalgia, or a body that just isn't shaped like the chair, that adds up.
+Many clients with chronic illness are grieving. They've lost a career, a sport, a social life, or the person they expected to be. The grief isn't one event. It can come back with every flare, every canceled plan, and every new limit.
 
-Let clinicians choose their own chair, and budget for it. Adjustable height, seat depth, lumbar support, and armrests help. So do footrests, cushions, and a place to put their feet up. The Job Accommodation Network lists ergonomic and adjustable office chairs, stand-lean stools, and adjustable workstations among accommodation ideas for fibromyalgia (JAN, n.d.-b). **A good chair costs less than a clinician's sick days, and much less than replacing them.**
+Make room for it. Grief for a former life is a normal response to real loss. **It doesn't need fixing, and it doesn't mean the client is stuck.**
 
-Some clinicians work better standing for part of a session, or alternating. A stand-lean stool or a higher chair can make that possible without looming over clients.
+Some clients also find their way to a disability identity and a community of others who understand. Module 3 covered identity-first and person-first language. Follow the client's lead on how they talk about themselves, and stay curious about what disability means to them.
 
-### Schedules That Bend
-
-!!! keypoints "Key points"
-    - Back-to-back sessions leave no time to move, eat, or recover.
-    - Modified schedules and breaks are recognized accommodations.
-    - Fluctuating conditions need flexibility week to week.
-
-Many group practices fill every hour. For clinicians with fluctuating conditions, that's often the hardest part of the job.
-
-The EEOC lists modified schedules, including adjusted arrival and departure times and periodic breaks, as possible reasonable accommodations (U.S. Equal Employment Opportunity Commission [EEOC], 2002). JAN lists flexible schedules, rest breaks, and modified break schedules for fatigue and pain (JAN, n.d.-b).
-
-In practice, that might mean a 15-minute gap after every two sessions, a later start, a lighter day after a heavy one, or a cap on sessions per day. **Module 15's advice for clients applies here too: plan for bad days on a good one.** A clinician who knows they can move a day to telehealth during a flare is less likely to cancel it.
-
-### Telehealth Days
+### Goals That Bend
 
 !!! keypoints "Key points"
-    - Telework can be a reasonable accommodation.
-    - Telehealth days let clinicians work through flares without commuting.
-    - Make sure the telehealth setup is accessible for clinicians, too.
+    - Goals based on output can turn into one more measure of failure.
+    - Goals based on values can flex with the client's capacity.
+    - Revisit goals when health changes.
 
-The EEOC says an employer must modify its policy on where work is done if that change is needed as an accommodation, unless it would be an undue hardship and as long as it's effective (EEOC, 2002). For many therapists, that means telehealth from home on some days.
+Therapy goals often measure output: go to work three days a week, exercise four times, see friends every weekend. For a client whose capacity changes, those goals can become another way to fail.
 
-Telehealth from home removes the commute, the office environment, and the energy cost of being in the building. **Your platform also needs to work for the clinician,** including screen readers, captions, and keyboard access, as Module 13 covered for clients.
+Try goals that bend. "Stay connected to the people I love" can mean dinner out on a good week and a text on a bad one. "Do something creative" can mean painting for an afternoon or humming a song in bed. **A goal that fits a bad day as well as a good one is a goal the client can keep.**
+
+### Your Homework
+
+!!! keypoints "Key points"
+    - Review your session format options.
+    - Add a flare plan to your toolkit.
+    - Think of one client whose goals could bend.
+
+This week:
+
+1. Write down every session format you could offer: length, position, camera, phone. Which could you add?
+2. Adapt the sample flare plan in Lesson 15.4 for your practice.
+3. Think of a client with a fluctuating condition. **Ask them how they usually feel the day after a session.**

@@ -1,36 +1,32 @@
-## Live Captioning
+## Light
 
 !!! keypoints "Key points"
-    - CART is real-time captioning by a trained person.
-    - Many hard-of-hearing and late-deafened clients who don't sign rely on captions.
-    - CART can be on site or remote.
+    - Harsh or flickering light is hard on clients with migraine, sensory differences, and some brain injuries.
+    - Lamps and adjustable light give clients a choice.
+    - Ask what works.
 
-Not every client who doesn't hear well uses sign language. Many hard-of-hearing and late-deafened clients rely on reading speech as text.
+Overhead fluorescent light bothers some people, and for some clients it's a real barrier. A flicker you barely notice can be the first sign of a migraine for someone else.
 
-Communication Access Realtime Translation, or CART, is real-time captioning by a trained person. DOJ describes it as a service in which "a transcriber types what is being said" into a computer that shows the words on a screen (DOJ, 2020). CART providers can work in the room or remotely.
+You don't need to rewire your office. Lamps with warm bulbs, a dimmer, and natural light from a window give you options. **Ask a client whether they'd like the light brighter or dimmer, and change it.** That small question tells them their body's information matters here.
 
-The ADA lists "real-time computer-aided transcription services" among its auxiliary aids (28 C.F.R. § 36.303(b)(1)). **For a client who reads captions in daily life, CART in a session can be the difference between following the conversation and guessing.**
-
-### Automatic Captions
+### Sound
 
 !!! keypoints "Key points"
-    - Automatic captions are improving and still make mistakes.
-    - Errors cluster around names, accents, and specialized words.
-    - Ask the client whether auto captions are good enough for them.
+    - Noise can make it hard to focus, follow speech, or stay regulated.
+    - Sound machines protect privacy and can also bother some clients.
+    - Quiet waiting areas and adjustable sound help.
 
-Many video platforms and phones now offer automatic captions. They're free and fast, and for some clients in some situations they're enough.
+Sound works both ways. A sound machine outside your door protects confidentiality, and for some clients it's an irritant that never stops. A TV or radio in the waiting room fills silence, and for others it makes waiting unbearable.
 
-They also make mistakes, especially with names, accents, crosstalk, and the kind of specialized vocabulary therapy uses. A mis-captioned word in small talk is a nuisance. **A mis-captioned word in a disclosure about trauma, medication, or suicide is a clinical problem.**
+Look for a balance. Place sound machines where they protect privacy without filling the waiting room. Skip the TV. If your building is loud, offer quieter times or a different room if you have one. **For clients who are hard of hearing, background noise can make speech much harder to follow.** Module 13 covers communication access in more detail.
 
-Ask the client. Some will find auto captions fine for routine sessions and want CART for intense ones. Others will want CART every time. Let them decide, and check in about how it's going.
-
-### Groups and Workshops
+### Clutter and Temperature
 
 !!! keypoints "Key points"
-    - Groups are harder to follow than one-on-one conversation.
-    - Plan captioning or interpreting before the group starts.
-    - Ask participants to speak one at a time.
+    - Busy walls and crowded rooms can be overwhelming.
+    - Temperature affects pain, fatigue, and focus.
+    - Offer choices where you can: a blanket, a fan, a different chair.
 
-Groups add difficulty. More voices, more crosstalk, and faster turn-taking make lipreading and auto captions much less reliable.
+Visual clutter adds load. Walls covered with art, shelves packed with objects, and patterned rugs can be a lot to take in for some clients. A calmer room helps more people than it bothers.
 
-If you run groups or workshops, ask about communication needs during registration and book interpreters or CART well ahead. Set ground rules everyone can follow: one person speaks at a time, and say your name before you talk. **Those rules help every participant, including the ones who'd never ask for them.**
+Temperature matters, too. Some chronic illnesses and medications affect how the body handles heat and cold. **A fan, a space heater, and a blanket are cheap ways to say "make yourself comfortable" and mean it.**

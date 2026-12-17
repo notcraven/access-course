@@ -1,25 +1,23 @@
-## Who Needs Cognitive Access
+## What Video Opens Up
 
 !!! keypoints "Key points"
-    - Memory, attention, and processing differences are common and often invisible.
-    - Brain injury, long COVID, ADHD, intellectual and learning disabilities, and dementia can all affect them.
-    - The conditions you treat every day can affect them, too.
+    - Telehealth removes some of the biggest barriers: travel, parking, stairs, and a sensory office.
+    - It adds new ones: platforms, devices, connections, and screens.
+    - The same laws apply online.
 
-Cognitive access is about how a client takes in, holds, and uses information. It's one of the most common access needs and one of the easiest to miss, because it rarely shows.
+For many disabled clients, telehealth changed what therapy could be. No drive, no parking lot, no heavy door, no fluorescent waiting room. A client in a flare can attend lying down. A client who uses a wheelchair doesn't have to find out whether your building has an elevator.
 
-The causes vary. After a traumatic brain injury, people can have trouble with attention, concentration, memory, and thinking clearly, and can feel slowed down or foggy (Centers for Disease Control and Prevention [CDC], 2025). Long COVID can bring "difficulty thinking or concentrating," which people often call brain fog, and symptoms that get worse after physical or mental effort (CDC, 2026). ADHD, intellectual and learning disabilities, stroke, multiple sclerosis, and dementia all affect cognition in different ways.
+Telehealth also brings its own barriers. A platform that doesn't work with a screen reader shuts out blind clients. Video without captions shuts out many hard-of-hearing clients. A join process with five steps and a timeout can stop a client with a brain injury before they start. **Moving a session online moves the access questions with it.**
 
-**Many of the clients you already see have cognitive access needs, whether or not they've named them.** Severe depression, trauma, chronic pain, and medication side effects can all make it harder to concentrate and remember.
-
-### Misreading the Signs
+### The Law Online
 
 !!! keypoints "Key points"
-    - Cognitive barriers can look like disinterest, avoidance, or resistance.
-    - Missed homework and forgotten sessions may be access problems.
-    - Ask before you interpret.
+    - HHS and DOJ have said the ADA, Section 504, and Section 1557 apply to telehealth.
+    - Communication aids must be provided at no cost, unless that would be an undue burden.
+    - Refusing telehealth to a whole group of disabled clients is discrimination.
 
-When a client forgets a session, loses track mid-sentence, or doesn't do the homework, it's tempting to read it clinically: avoidance, ambivalence, resistance. Sometimes that's right.
+I'm not a lawyer, and this is general information.
 
-Sometimes it's a memory problem. **A client with a brain injury who forgets a worksheet may be every bit as motivated as one who brings it back completed.** If you treat the forgetting as resistance, you'll work on the wrong problem, and the client may feel blamed for their disability.
+In 2022, HHS and DOJ issued joint guidance on telehealth. It says the ADA, Section 504, and Section 1557, among other laws, apply to telehealth. It gives examples: a blind patient needs a platform that works with a screen reader, a hard-of-hearing patient may need real-time captioning, and a Deaf patient's interpreter must be able to join the call (U.S. Department of Health and Human Services [HHS] & U.S. Department of Justice [DOJ], 2022).
 
-Ask. "I noticed the worksheet didn't get done this week. What got in the way?" Then listen for whether the barrier was motivation, memory, energy, or the task itself.
+The guidance also says that a blanket policy refusing telehealth to patients with intellectual disabilities would violate the law, and that reasonable modifications can include extra time, longer appointments, and letting a support person join (HHS & DOJ, 2022). **The rules from Modules 2, 11, and 13 come with you onto the screen.**

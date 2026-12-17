@@ -26,7 +26,7 @@ Then say plainly what you accept: "I'm in network with Blue Cross Blue Shield an
 
 Cancellation policies are often written like contracts: "Clients who fail to provide 24 hours' notice of cancellation will be responsible for the full session fee." Compare: "If you need to cancel, let me know at least 24 hours ahead and there's no charge. If it's less than 24 hours, I'll charge the full fee. If you're sick or having a flare, ask me about switching to video."
 
-The second version says what happens, when, and what the client can do about it. **It also tells clients with fluctuating conditions that you've thought about them.** Module 10 goes deeper into policies for bodies that don't run on schedule.
+The second version says what happens, when, and what the client can do about it. **It also tells clients with fluctuating conditions that you've thought about them.** Module 11 goes deeper into policies for bodies that don't run on schedule.
 
 ### What to Expect
 
@@ -43,4 +43,4 @@ For many clients, especially anxious and autistic ones, not knowing what will ha
 - What if I'm late, or need to leave early?
 - How do I ask for something to be different?
 
-**Every question you answer on the page is one a client doesn't have to ask out loud.** Modules 9 and 11 will help you fill in the details about forms and your physical space.
+**Every question you answer on the page is one a client doesn't have to ask out loud.** Modules 10 and 12 will help you fill in the details about forms and your physical space.

@@ -1,34 +1,42 @@
-## What the ADA Asks of Your Office
+## Reasonable Modifications
 
 !!! keypoints "Key points"
-    - The ADA requires removing physical barriers in existing offices when it's readily achievable.
-    - Readily achievable means easy to do, without much difficulty or expense.
-    - What counts depends on your resources.
+    - The ADA requires reasonable changes to policies when a client's disability makes them necessary.
+    - A practice doesn't have to make a change that would fundamentally alter its services.
+    - The HHS rule for practices that take Medicaid or Medicare says the same.
 
-I'm not a lawyer, and this is general information. Physical access law has many details, and an attorney or an accessibility specialist can tell you what applies to your space.
+I'm not a lawyer, and this is general information. Ask an attorney about your own policies.
 
-Under Title III, a public accommodation has to remove architectural barriers in existing facilities where that's readily achievable. The regulation describes readily achievable as easy to accomplish "without much difficulty or expense" (28 C.F.R. § 36.304(a)). Its examples include installing ramps, rearranging furniture, installing grab bars, widening doors, and installing accessible door hardware (28 C.F.R. § 36.304(b)).
+Under Title III of the ADA, a public accommodation must make reasonable modifications in its policies, practices, or procedures when they're necessary to give people with disabilities equal access. It doesn't have to make a change that would fundamentally alter the nature of its services (28 C.F.R. § 36.302(a)). The HHS Section 504 rule uses almost the same words for practices that receive HHS funding (45 C.F.R. § 84.68(b)(7)).
 
-**What's readily achievable for a group practice may not be for a solo therapist in a rented room, and the law accounts for that.** It still expects you to do what you reasonably can. Renovations and new construction have stricter requirements, so talk to someone who knows the ADA Standards before you build.
+In plain terms, your policies are part of what the law covers, along with your building and your website. **A rule that's fair on paper can still need adjusting for a particular client.**
 
-### Your Landlord's Role
-
-!!! keypoints "Key points"
-    - Both the landlord and the tenant have ADA responsibilities.
-    - A lease can divide those responsibilities between them.
-    - Read your lease, and ask before you sign one.
-
-Many therapists rent. Under the ADA, both the landlord who owns the building and the tenant who runs a practice in it have obligations. A lease or other contract can decide who handles what (28 C.F.R. § 36.201(b)).
-
-If the entrance has steps or the restroom is too small, start with your lease. **If you're looking for a new office, ask about access before you sign.** It's much easier to choose an accessible space than to change an inaccessible one.
-
-### Help With the Cost
+### What That Might Look Like
 
 !!! keypoints "Key points"
-    - Eligible small businesses can claim a federal tax credit for some access costs.
-    - Businesses of any size can deduct some barrier removal costs.
-    - Check current rules with a tax professional.
+    - Whether a change is required depends on the client, the policy, and your practice.
+    - Many possible changes are small and cheap.
+    - Talk with the client first, then with an attorney if you're unsure.
 
-Two federal tax provisions can help. The disabled access credit is for eligible small businesses, claimed on IRS Form 8826 (Internal Revenue Service [IRS], 2026). According to DOJ, it's available to businesses with 30 or fewer employees or $1 million or less in revenue. It covers half of eligible costs above $250, up to a $5,000 credit a year. Eligible costs include barrier removal, sign language interpreters, and materials in alternate formats like large print (U.S. Department of Justice [DOJ], n.d.).
+The law doesn't list which changes count as reasonable for a therapist. That depends on the facts. Here are some changes a client might ask for:
 
-There's also a barrier removal deduction of up to $15,000 a year, for businesses of any size (DOJ, n.d.). **Ask a tax professional how these apply to you, since tax rules and amounts can change.**
+- Waiving a late-cancellation fee when a cancellation is caused by a disability flare
+- Switching a session to video or phone on short notice
+- Holding a regular time slot during a hospital stay
+- Allowing a support person or service animal in the room
+- Extending the number of missed sessions before discharge
+
+**Most of these cost little or nothing, and saying yes protects the relationship.** If a request would truly change the nature of what you offer, talk it through with the client. There may be another option that works.
+
+When you're unsure whether you have to make a particular change, that's a question for an attorney. Whether you want to make it is a clinical and ethical question, and you can answer that one yourself.
+
+### No Extra Charges
+
+!!! keypoints "Key points"
+    - You can't charge disabled clients extra to cover the cost of what the law requires.
+    - That includes interpreters, alternative formats, and access changes.
+    - The cost belongs to the practice as a whole.
+
+Module 2 covered this for interpreters, and it applies more broadly. A public accommodation can't impose a surcharge on people with disabilities to cover the cost of measures the ADA requires (28 C.F.R. § 36.301(c)). The HHS rule says the same (45 C.F.R. § 84.68(f)).
+
+**If you have to provide it, you can't bill the client for it.** Build those costs into your overall rates and budget instead.

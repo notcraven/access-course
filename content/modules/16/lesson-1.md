@@ -1,25 +1,25 @@
-## The Therapist in the Other Chair
+## Bodies That Change by the Day
 
 !!! keypoints "Key points"
-    - Some of the clinicians in your practice are disabled, whether or not they've told you.
-    - The barriers in Module 11 affect the people who work in your office all day.
-    - Accessibility covers your staff as well as your clients.
+    - About a quarter of U.S. adults had chronic pain in 2023.
+    - Many chronic illnesses change from day to day, or hour to hour.
+    - A client who could do something on Tuesday may not be able to on Thursday.
 
-Most of this course has looked at your practice from the client's side. This module turns the chair around.
+Chronic pain and chronic illness are common. In 2023, 24.3% of U.S. adults had chronic pain, and 8.5% had high-impact chronic pain, meaning pain that frequently limited their life or work (Lucas & Sohi, 2024). CDC estimates that as many as 3.3 million people in the United States have myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS), and that most of them are undiagnosed (Centers for Disease Control and Prevention [CDC], 2024).
 
-If you run a group practice, some of your clinicians are probably disabled or chronically ill. Some have told you. Others haven't, for the same reasons Module 3 described for clients: past dismissal, worry about being seen as less capable, and the risk of telling someone who has power over them. **In a practice, that someone is you.**
+What these conditions often share is change. A client with lupus, multiple sclerosis, ME/CFS, Ehlers-Danlos syndrome, or long COVID may function well one day and barely get out of bed the next. **The client you saw last week tells you only part of what this week will hold.**
 
-The scented candle a client notices for an hour, a clinician breathes for a whole workday. The low couch a client sits on for 50 minutes, a clinician sits on for six or seven sessions in a row. The barriers are the same ones. The exposure is much longer.
+This module is about planning for that, in the session and around it.
 
-### What Hiding Costs
+### Effort Has a Cost
 
 !!! keypoints "Key points"
-    - Clinicians who hide a disability often push through until something gives.
-    - The cost shows up as fatigue, sick days, turnover, and burnout.
-    - A practice that makes asking safe keeps good clinicians.
+    - In ME/CFS, symptoms get worse after physical, mental, or emotional effort.
+    - Therapy is mental and emotional effort.
+    - A hard session can cost a client days.
 
-When a clinician doesn't feel safe asking for what they need, they usually don't stop needing it. They push through back-to-back sessions, sit in chairs that hurt, and take headache medicine for the air freshener. Then they get sicker, cut their caseload, or leave.
+CDC describes post-exertional malaise, or PEM, as "a hallmark of ME/CFS," with symptoms that worsen after physical, mental, or emotional effort (CDC, 2024). Long COVID can bring the same pattern (CDC, 2026).
 
-Research on hidden identities helps explain the choice. People who expect stigma for a concealable identity report more psychological distress, and how others respond to a first disclosure shapes whether disclosing helps or harms (Chaudoir & Fisher, 2010; Quinn & Chaudoir, 2009). **How you respond the first time a clinician asks for something sets the tone for everyone who's watching.**
+That matters for therapy. A session that digs into painful material is effort, and so is the drive there, the waiting room, and the concentration it takes to talk for an hour. **For a client with PEM, a productive session and a crash the next day can be the same event.**
 
-The rest of this module covers what the law asks of you as an employer, how to handle a request, and the workspace changes that come up most often.
+Ask about it directly: "How do you usually feel the day after our sessions?" The answer can change how you pace the work.

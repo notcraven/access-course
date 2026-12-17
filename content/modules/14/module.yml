@@ -1,246 +1,245 @@
 number: 14
 part: 4
-title: Cognitive Access
-subtitle: Pacing, memory supports, homework, and consent for clients who process information differently.
+title: Accessible Telehealth
+subtitle: What video opens up for disabled clients, and the barriers it brings with it.
 time: About 40 to 60 minutes (15 to 20 reading, 25 to 40 practice and reflection)
 updated: 2026-12-16
+legal: true
 
 objectives:
-  - Identify conditions that affect memory, attention, and processing, including ones you already treat.
-  - Distinguish cognitive barriers from avoidance or resistance by asking.
-  - Structure and pace sessions to reduce cognitive load, and use teach-back.
-  - Provide written summaries, reminders, and other memory supports.
-  - Design between-session tasks that fit a client's memory and energy.
-  - Support consent and decision-making for clients with cognitive disabilities.
+  - Describe the access benefits and new barriers that telehealth brings.
+  - Summarize what HHS and DOJ have said about disability law and telehealth.
+  - Evaluate a telehealth platform and its join process for accessibility.
+  - Set up interpreters and captions on video so clients can use them.
+  - Offer phone, camera-off, and text options, and plan for privacy.
+  - Test your own telehealth setup by keyboard and with a screen reader.
 
 opening: |
-  Dev is 44. Eighteen months ago he fell from a ladder at work and hit his head. He can do his job again, mostly, but he loses words, forgets appointments, and gets overwhelmed by noise. His wife suggested therapy because he's been so irritable.
+  Theo is 52 and blind. He's used the JAWS screen reader for twenty years and is faster with it than most people are with a mouse. His therapist switched to telehealth last month and emailed him a link.
 
-  His therapist likes cognitive behavioral therapy and assigns a thought record each week. Dev means to do it. He puts the worksheet on the counter, and by Wednesday it's under the mail. Three weeks in a row, he comes back empty-handed and apologizes.
+  The link opens a page with a button JAWS reads as "button, graphic 47." He tabs around and finds nothing else useful. After a few minutes the page says the session link has expired. He calls the office and leaves a message.
 
-  One night, he reads his therapy notes in the patient portal. "Client continues to be noncompliant with homework. Possible avoidance. Consider readiness for change."
-
-  Dev closes the laptop. He doesn't book the next session.
+  His therapist calls back an hour later, apologetic and a little puzzled. "Just click the green button," she says. "It's right in the middle."
 
 lessons:
   - slug: lesson-1
-    title: Who needs cognitive access
-    summary: Conditions that affect memory and attention, and how cognitive barriers can be mistaken for resistance.
+    title: What video opens up
+    summary: The barriers telehealth removes, the ones it adds, and what HHS and DOJ have said about the law online.
     check:
-      prompt: Dev keeps forgetting his worksheet. What's the most useful first step?
+      prompt: According to the 2022 HHS and DOJ guidance, what would a blanket policy refusing telehealth to patients with intellectual disabilities be?
       options:
-        - text: Ask what got in the way, and listen for memory, energy, or task barriers
-          feedback: Right. Asking tells you which problem you're solving.
+        - text: A violation of disability law
+          feedback: Right. The guidance uses that example.
           correct: true
-        - text: Note that he's avoiding treatment
-          feedback: That may be wrong, and he may read it.
-        - text: Assign more homework so he practices more
-          feedback: That makes the barrier bigger.
+        - text: A reasonable safety precaution
+          feedback: The guidance says otherwise. Individual needs call for individual answers.
+        - text: Required by HIPAA
+          feedback: HIPAA has no such rule.
   - slug: lesson-2
-    title: Pacing, structure, and teach-back
-    summary: Agendas, fewer topics, breaks, and checking your explanations with teach-back.
+    title: Platforms and joining
+    summary: What to look for in a platform, asking for accessibility reports, and making the join process short and clear.
     check:
-      prompt: What does teach-back check?
+      prompt: What went wrong for Theo?
       options:
-        - text: How well you explained something
-          feedback: Right. AHRQ stresses that it doesn't test the patient.
+        - text: The join button had no useful name for his screen reader, and the link timed out
+          feedback: Right. Both are platform and process barriers.
           correct: true
-        - text: How smart the client is
-          feedback: That isn't the point, and it isn't how it should feel.
-        - text: Whether the client was listening
-          feedback: It checks the explanation.
+        - text: He didn't try hard enough
+          feedback: He's an expert screen reader user. The page didn't give him what he needed.
+        - text: Blind clients can't use telehealth
+          feedback: They can, when the platform works with screen readers.
   - slug: lesson-3
-    title: Memory supports
-    summary: Session summaries, reminders, recordings, and consistent routines.
+    title: Interpreters and captions on video
+    summary: Letting interpreters join, giving them a large view, testing ahead, and captions on calls.
     check:
-      prompt: What makes a good session summary for a client with memory difficulties?
+      prompt: What should you do before an interpreted video session?
       options:
-        - text: Two or three plain points and any plan, in the client's preferred format
-          feedback: Right. Short enough to read on a hard day.
+        - text: Run a short test call with the interpreter
+          feedback: Right. Check camera, lighting, connection, and a backup plan.
           correct: true
-        - text: A full transcript
-          feedback: That's a lot to wade through.
-        - text: Your clinical notes
-          feedback: Those are written for a different purpose.
+        - text: Ask the client to find an interpreter
+          feedback: Providers can't require clients to bring their own.
+        - text: Nothing, it'll work out
+          feedback: Video interpreting fails in predictable ways. Test it.
   - slug: lesson-4
-    title: Homework that fits
-    summary: Smaller tasks, chosen formats, reviewing without shame, and accurate chart language.
+    title: Phone, camera off, text, and privacy
+    summary: Phone sessions, camera-off options, secure chat, and privacy at home.
     check:
-      prompt: Which chart note is most accurate for Dev?
+      prompt: A client with chronic migraine asks to do sessions by phone. What's the best response?
       options:
-        - text: “Did not complete thought record. Reports difficulty remembering tasks since injury. Will try a phone reminder.”
-          feedback: Right. It describes what happened and what's next.
+        - text: Agree, treat it as a full session, and check how your payer covers it
+          feedback: Right. Phone can be the most accessible option.
           correct: true
-        - text: “Noncompliant with homework. Possible avoidance.”
-          feedback: That interprets without checking, and it can follow him.
-        - text: “Unmotivated.”
-          feedback: Nothing suggests that, and it's not a description.
+        - text: Insist on video so you can see her
+          feedback: Video may be the barrier.
+        - text: Refuse, since phone isn't real therapy
+          feedback: For some clients, phone is what makes therapy possible.
   - slug: lesson-5
-    title: Capacity, consent, and supported decision-making
-    summary: Presuming capacity, building consent over time, supported decision-making, and this module's homework.
+    title: Your end of the call, and your homework
+    summary: Lighting, sound, describing shared screens, and testing your own setup.
     check:
-      prompt: A client with an intellectual disability brings a trusted friend to help with decisions. Who decides?
+      prompt: Why light your face from the front?
       options:
-        - text: The client, with support from the friend they chose
-          feedback: Right. That's supported decision-making.
+        - text: So clients who lipread or follow expressions can see you clearly
+          feedback: Right. Backlighting turns your face into a shadow.
           correct: true
-        - text: The friend
-          feedback: The friend supports. The client decides.
-        - text: You
-          feedback: Your job is to explain clearly and check understanding.
+        - text: It looks more professional
+          feedback: Maybe, and access is the main reason.
+        - text: It improves internet speed
+          feedback: Lighting doesn't affect the connection.
 
 practice:
-  intro: Each scenario shows a decision about cognitive access and three possible responses. Choose one to see how it holds up.
+  intro: Each scenario shows a telehealth decision and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
   scenarios:
-    - title: Dev's note
-      setup: You're Dev's therapist. You realize he's read your note and canceled.
+    - title: Theo's callback
+      setup: You're Theo's therapist. He's just told you the button is unlabeled and the link expired.
       options:
-        - text: Reach out, apologize for the note, ask about what's been hard, and offer a different kind of between-session task.
-          feedback: You repair the harm and fix the actual problem.
+        - text: Apologize, hold today's session by phone, and test the platform with a screen reader before your next video session.
+          feedback: You keep the session and fix the barrier.
           best: true
-        - text: Wait to see whether he comes back.
-          feedback: He may not. The note gave him a reason to leave.
-        - text: Delete the note and say nothing.
-          feedback: He's already read it, and your records need to stay honest.
-    - title: The long session
-      setup: A client with long COVID is clearly fading 30 minutes into a 50-minute session.
+        - text: Tell him where the green button is.
+          feedback: He can't see it, and his screen reader can't name it.
+        - text: Suggest he ask someone sighted to help him join.
+          feedback: That puts the fix on him and brings another person into his therapy.
+    - title: The platform choice
+      setup: You're choosing between two telehealth platforms. One is cheaper. The other has a current accessibility report and built-in captions.
       options:
-        - text: Name it gently, offer a break or to end early, and ask whether shorter sessions might work better.
-          feedback: You respond to what's happening and ask about the future.
+        - text: Ask the cheaper one for its accessibility report and test both before deciding.
+          feedback: You base the choice on evidence and test what clients will use.
           best: true
-        - text: Push through, since the work matters.
-          feedback: The CDC notes that symptoms can get worse after mental effort.
-        - text: Say nothing and keep going.
-          feedback: She may not feel able to ask.
-    - title: The safety plan
-      setup: You've just made a safety plan with a client who has a brain injury.
+        - text: Choose the cheaper one.
+          feedback: You may end up paying for it in lost clients or workarounds.
+        - text: Choose whichever looks nicer.
+          feedback: Looks don't tell you whether it works with a screen reader.
+    - title: The interpreter square
+      setup: In an interpreted video session, the interpreter's video is a tiny tile in the corner.
       options:
-        - text: Ask him to tell you, in his own words, what he'll do if things get bad, and give him a written copy.
-          feedback: Teach-back plus a written copy makes the plan more likely to be used.
+        - text: Pause and pin, spotlight, or move the interpreter's video so the client can see it clearly.
+          feedback: The interpreter has to be readable for the session to work.
           best: true
-        - text: Ask, “Do you understand?”
-          feedback: Most people say yes. It doesn't tell you much.
-        - text: Trust that he'll remember.
-          feedback: For a client with memory difficulties, that's a risk.
-    - title: The recording request
-      setup: A client with ADHD asks whether she can record the last five minutes of each session.
+        - text: Keep going, since the interpreter is there.
+          feedback: Being present isn't the same as being visible.
+        - text: Switch to typing in the chat.
+          feedback: That changes the language of the session. Fix the view.
+    - title: The camera
+      setup: A client with fibromyalgia keeps apologizing for looking tired on camera.
       options:
-        - text: Talk through consent and privacy, check your state rules and board guidance, and agree on how it'll work.
-          feedback: You take the request seriously and handle it carefully.
+        - text: Tell her she's welcome to turn her camera off anytime, and ask how she'd like to check in when she does.
+          feedback: You remove a demand and keep a way to stay connected.
           best: true
-        - text: Say no, since recordings are risky.
-          feedback: They can be managed. Find out what's possible.
-        - text: Say yes without discussing it.
-          feedback: Privacy and consent need a conversation.
-    - title: The supporter
-      setup: A client with an intellectual disability brings his sister to a session. You notice you're explaining things to her.
+        - text: Reassure her that she looks fine.
+          feedback: Kind, and it doesn't remove the effort of being on camera.
+        - text: Ask her to keep it on so you can read her body language.
+          feedback: That may be useful to you. It costs her.
+    - title: The shared house
+      setup: A client who lives in a group home keeps whispering during video sessions.
       options:
-        - text: Turn to the client, explain to him directly, and check his understanding.
-          feedback: The session is with him.
+        - text: Ask whether she can be overheard, and work out options like headphones, chat, or a different time.
+          feedback: You treat privacy as an access need.
           best: true
-        - text: Keep explaining to the sister, since she understands faster.
-          feedback: That takes the decision away from him.
-        - text: Ask the sister to wait outside.
-          feedback: He brought her for a reason. Ask him what he wants.
+        - text: Ask her to speak up.
+          feedback: She may be whispering for a reason.
+        - text: Ask the staff to give her privacy without asking her first.
+          feedback: Ask her what she wants before you involve anyone.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: Which is a cognitive symptom of TBI that CDC lists?
+    - prompt: Which laws did HHS and DOJ say apply to telehealth?
       options:
-        - {text: "Problems with short- or long-term memory", correct: true}
-        - {text: "Improved concentration"}
-        - {text: "Faster thinking"}
-        - {text: "None"}
-      explanation: CDC also lists attention problems, feeling slowed down, and trouble thinking clearly.
-    - prompt: What does CDC say can happen to Long COVID symptoms after mental effort?
+        - {text: "The ADA, Section 504, and Section 1557, among others", correct: true}
+        - {text: "Only HIPAA"}
+        - {text: "None, since telehealth is new"}
+        - {text: "Only state law"}
+      explanation: The 2022 guidance lists those and other federal laws.
+    - prompt: What did the guidance say about a blind patient's telehealth platform?
       options:
-        - {text: "They can get worse", correct: true}
-        - {text: "They always improve"}
+        - {text: "It must work with a screen reader", correct: true}
+        - {text: "Blind patients should use the phone only"}
+        - {text: "A family member should help them join"}
         - {text: "Nothing"}
-        - {text: "They disappear"}
-      explanation: CDC lists symptoms that get worse after physical or mental effort.
-    - prompt: Why can missed homework be misleading?
+      explanation: It used screen reader compatibility as an example.
+    - prompt: Which can be a reasonable modification in telehealth, according to the guidance?
       options:
-        - {text: "It can reflect a memory or energy barrier instead of low motivation", correct: true}
-        - {text: "It always means avoidance"}
-        - {text: "Clients never forget"}
-        - {text: "Homework doesn't matter"}
-      explanation: Ask before you interpret.
-    - prompt: What's a simple way to reduce cognitive load at the start of a session?
+        - {text: "Extra time or letting a support person join", correct: true}
+        - {text: "Charging for an interpreter"}
+        - {text: "Refusing telehealth to certain groups"}
+        - {text: "Requiring video for everyone"}
+      explanation: The guidance lists extra time, longer appointments, and support persons.
+    - prompt: What does a VPAT or accessibility conformance report tell you?
       options:
-        - {text: "Share a short agenda", correct: true}
-        - {text: "Cover as many topics as possible"}
-        - {text: "Speed up"}
-        - {text: "Skip breaks"}
-      explanation: Predictable structure helps.
-    - prompt: According to AHRQ, what is teach-back?
+        - {text: "What the vendor says about how its product meets accessibility standards", correct: true}
+        - {text: "That the product is legally compliant"}
+        - {text: "How much the product costs"}
+        - {text: "Nothing useful"}
+      explanation: It's a claim worth reading and testing.
+    - prompt: What's the most important line in join instructions?
       options:
-        - {text: "Asking patients to say in their own words what they need to know or do", correct: true}
-        - {text: "A quiz"}
-        - {text: "Repeating yourself louder"}
-        - {text: "A type of homework"}
-      explanation: It checks your explanation.
-    - prompt: What should a session summary include?
-      options:
-        - {text: "A few main points and any plan, in plain language", correct: true}
-        - {text: "Your full notes"}
-        - {text: "Clinical terms"}
-        - {text: "Nothing, since clients remember"}
-      explanation: Short and plain.
-    - prompt: What should you do before recording part of a session?
-      options:
-        - {text: "Discuss consent and privacy, and check your state and board rules", correct: true}
-        - {text: "Nothing"}
-        - {text: "Ask the client's family"}
-        - {text: "Record secretly"}
-      explanation: Recordings need care.
-    - prompt: What's a good way to make homework easier to remember?
-      options:
-        - {text: "Link it to something the client already does every day", correct: true}
-        - {text: "Make it longer"}
-        - {text: "Give three tasks at once"}
-        - {text: "Use only paper worksheets"}
-      explanation: Routines help.
-    - prompt: Does a cognitive disability by itself mean a client can't consent?
+        - {text: "What to do if something doesn't work", correct: true}
+        - {text: "Your credentials"}
+        - {text: "The platform's name"}
+        - {text: "Your cancellation policy"}
+      explanation: A backup plan keeps clients from giving up.
+    - prompt: Can a provider require a Deaf patient to bring their own interpreter to a video session?
       options:
         - {text: "No", correct: true}
         - {text: "Yes"}
-        - {text: "Only with a guardian"}
-        - {text: "Only if the client is over 65"}
-      explanation: Start from the client's right to decide, and explain in ways they can understand.
-    - prompt: How does ACL describe supported decision-making?
+        - {text: "Only for new patients"}
+        - {text: "Only if the platform is free"}
+      explanation: The guidance says providers can't require that.
+    - prompt: What does Zoom's sign language interpretation view let participants do?
       options:
-        - {text: "An alternative to guardianship in which people keep the right to decide", correct: true}
-        - {text: "A type of guardianship"}
-        - {text: "A diagnosis"}
-        - {text: "A therapy technique"}
-      explanation: People choose trusted supporters to help them decide.
+        - {text: "Resize and move the interpreter's video on their own", correct: true}
+        - {text: "Turn off captions"}
+        - {text: "Record the interpreter"}
+        - {text: "Replace the interpreter with AI"}
+      explanation: It gives interpreters a separate panel.
+    - prompt: Who might benefit from phone sessions instead of video?
+      options:
+        - {text: "Some blind clients and clients with migraine or photosensitivity", correct: true}
+        - {text: "No one"}
+        - {text: "Only clients without internet"}
+        - {text: "Only new clients"}
+      explanation: Video isn't always the most accessible option.
+    - prompt: Before using platform chat for clinical content, what should you check?
+      options:
+        - {text: "That it's covered by your business associate agreement", correct: true}
+        - {text: "That it has emojis"}
+        - {text: "Nothing"}
+        - {text: "That the client has a printer"}
+      explanation: Clinical content needs HIPAA protections.
+    - prompt: What should you do when you share your screen?
+      options:
+        - {text: "Describe what's on it and send an accessible version afterward", correct: true}
+        - {text: "Share it silently"}
+        - {text: "Make it as colorful as possible"}
+        - {text: "Avoid it entirely"}
+      explanation: Describe it, then follow up.
 
 case_return:
-  intro: Dev read “noncompliant” and “possible avoidance” in his notes and didn't book again.
+  intro: Theo's therapist told him to click the green button.
   questions:
-    - What might Dev's therapist have learned by asking about the worksheet?
-    - What kind of between-session task might work for Dev?
-    - How would you rewrite the chart note?
+    - What should the therapist have tested before sending Theo the link?
+    - What could Theo's join instructions have said?
+    - What would you ask Theo's platform vendor?
 
 takeaways:
-  - Cognitive access needs are common, often invisible, and present in many clients you already see.
-  - Forgotten tasks can be memory barriers. Ask before you call it resistance.
-  - Use short agendas, fewer topics, breaks, and teach-back.
-  - Send short plain summaries and reminders in the client's chosen format.
-  - Make homework small, linked to routines, and reviewed without shame. Describe it accurately in your notes.
-  - Adults with cognitive disabilities decide for themselves. Explain clearly and support their choices.
+  - Telehealth removes some barriers and adds others. The same disability laws apply.
+  - Choose platforms that work by keyboard, with screen readers, and with captions. Ask for accessibility reports, and test.
+  - Keep the join process short, send plain instructions, and always include a backup.
+  - Let interpreters join, make them easy to see, and test before the first session.
+  - Phone, camera-off, and chat options can make therapy possible for some clients. Plan for privacy together.
+  - Light your face, use a good microphone, and describe what you share.
 
 closing: |
-  Cognitive access asks you to slow down and check yourself as much as the client. Many of these habits make therapy clearer for everyone. The next and last module of Part 4 takes up clients whose capacity changes from day to day.
+  Telehealth can be one of the most accessible ways to offer therapy, when the platform and the process work. The next module turns from the technology to the mind, and to clients whose access needs are about memory, attention, and processing.
 
 reflection:
-  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
+  intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
   questions:
-    - When have you called something resistance that might have been a barrier?
-    - How do you react when a client forgets something you discussed? What do you notice in yourself?
-    - What happened when you tried teach-back?
-    - Which of your homework assignments would be hardest with a memory problem?
-    - How do you decide whether a client can consent? What would you want to do differently?
+    - How did you choose your telehealth platform? Did accessibility come up?
+    - What happened when you tried to join your own session by keyboard?
+    - How do you feel about camera-off sessions? Where does that feeling come from?
+    - Which clients might have trouble finding privacy for video sessions?
+    - What would you do if a session's technology failed halfway through a hard conversation?

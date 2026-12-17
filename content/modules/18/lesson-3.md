@@ -1,48 +1,40 @@
-## Who to Hire
+## When a Client Asks
 
 !!! keypoints "Key points"
-    - Accessibility credentials exist, and you can check them.
-    - Ask to see a sample report and how they test.
-    - Disabled testers and consultants bring knowledge no checklist has.
+    - Thank the client for telling you.
+    - Clarify what would help, and how.
+    - Decide quickly, follow through, and check in.
 
-The International Association of Accessibility Professionals (IAAP) offers certifications. The CPACC covers foundational knowledge of disability and accessibility. The Web Accessibility Specialist (WAS) covers designing, building, and fixing accessible digital content. The CPWA goes to people who hold both (IAAP, n.d.-a, n.d.-b, n.d.-c). IAAP issues these as digital badges on Credly, so you can ask for the link and check it yourself.
+When a client asks for something, a simple sequence helps:
 
-A credential is one signal. Experience with small business sites, a sample report you can read, and a clear answer about how they test count just as much. **Ask whether disabled people do any of the testing, and whether they're paid for it.**
+1. Thank them. "Thanks for telling me." It acknowledges the risk they just took.
+2. Clarify. "What would that look like? When does it matter most?" The client usually knows exactly what works.
+3. Decide. Say yes when you can, right away. If you need time, say when you'll answer.
+4. Follow through. Do it next session without being reminded.
+5. Check in. "Is the lower light still working?"
 
-### Questions to Ask
+The fourth step is the one that builds trust. **A client who has to ask twice learns that asking doesn't work.**
 
-!!! keypoints "Key points"
-    - Ask what standard, version, and level they'll test against.
-    - Ask what you'll get, and whether they'll recheck after fixes.
-    - Ask who will make the fixes.
-
-Before you hire anyone for an audit or a fix:
-
-1. What standard will you test against? Which version and level?
-2. Which pages and processes will you test? Will you include my forms and booking?
-3. How do you test? Which screen readers and browsers? Do disabled people test?
-4. What will I get, and can I see a sample?
-5. Who makes the fixes: you, my web designer, or me?
-6. Will you retest after the fixes? Is that included?
-
-If your practice is covered by the HHS Section 504 rule, for example because you take Medicaid, ask for WCAG 2.1 Level AA at minimum, because that's the level the rule names (Requirements for web and mobile accessibility, 2026). **Get the standard, version, and level in writing.**
-
-### Red Flags
+### Writing It Down
 
 !!! keypoints "Key points"
-    - Guarantees against lawsuits are a warning sign.
-    - Ask who issued any certificate, and against what standard.
-    - Pressure to decide today is a sales tactic.
+    - Note access arrangements so you remember them.
+    - Keep the note practical and factual.
+    - Put recurring arrangements where you'll see them before each session.
 
-Be wary when a vendor:
+Write down what you agreed to, so you remember next time. "Prefers lights off and the chair by the window. Types responses for part of sessions via chat." That's enough.
 
-- Promises you'll be "lawsuit-proof" or offers a legal guarantee
-- Sells a "certified ADA compliant" badge without saying who certified it, or against what. The Department of Justice says it "does not have a regulation setting out detailed standards" for websites under the ADA's general requirements (DOJ, 2022)
-- Says an overlay or a scan is all you need
-- Won't show a sample report or explain how they test
-- Gives you a deadline to decide
+Put recurring arrangements where you'll see them before each session, like the top of your notes or your schedule. **The goal is that the client never has to re-explain.**
 
-**Fear is a sales tactic, and it's a poor basis for any decision about your practice.**
+As Module 11 covered, a brief record also helps if a question ever comes up about a change to your policies.
 
-!!! quote "From the first version of this course"
-    A real accessibility expert will be happy to walk you through what they're doing and *why*.
+### The Law in the Background
+
+!!! keypoints "Key points"
+    - The ADA requires reasonable modifications to policies and effective communication.
+    - The HHS rule gives primary consideration to the client's request for communication aids.
+    - Most requests are simple enough that the law never comes up.
+
+I'm not a lawyer, and this is general information. Modules 2, 11, and 13 covered the legal duties: reasonable modifications to policies (28 C.F.R. § 36.302(a)), effective communication (28 C.F.R. § 36.303), and, for practices that receive HHS funding, primary consideration to the client's choice of communication aid (45 C.F.R. § 84.77(b)(2)).
+
+**Most access requests are small enough that you'll never need to think about the law.** It matters most when you're inclined to say no.

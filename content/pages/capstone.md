@@ -29,7 +29,7 @@ You learn all this two weeks later, because Marcus tries again and gets through.
 
 **First fixes.** Start at the front door. Give the booking button a text label, add visible labels to the form fields, and list a phone number and email next to the form so one broken path doesn't block everyone. Then test the site at high zoom and with only a keyboard to see what else turns up (Modules 4, 5, and 7).
 
-**This week.** Clear the voicemail box and set a reminder to keep it clear. Put your phone number and email in plain text on every page. Check your directory profiles too, since that's where Marcus started (Modules 5 and 19).
+**This week.** Clear the voicemail box and set a reminder to keep it clear. Put your phone number and email in plain text on every page. Check your directory profile too, since that's where Marcus started: does your intro video have accurate captions, and does your profile list more than one way to reach you? See Modules 5, 9, and 20.
 
 **The HHS rule.** Because you take Medicaid, your practice likely receives HHS funding, so the rule's WCAG 2.1 Level AA standard would apply to your website. With fewer than 15 employees, the current date is May 10, 2028. Check the current rule before you rely on that date, and ask an attorney how it applies to you. Either way, the ADA already applies, and Marcus needed another way in when he tried (Module 2).
 
@@ -50,11 +50,11 @@ At the first session, he brings the packet half-filled in, in large, uneven hand
 <details class="model" markdown="1">
 <summary>Compare with a sample response</summary>
 
-**Before the session.** Offer everyone other ways to complete paperwork, up front: an accessible web form, a large-print copy, going through it together by phone or in session. Don't wait for clients to ask, and don't charge for any of it. “I'll figure it out” can mean “I don't want to be a bother” (Modules 9 and 17).
+**Before the session.** Offer everyone other ways to complete paperwork, up front: an accessible web form, a large-print copy, going through it together by phone or in session. Don't wait for clients to ask, and don't charge for any of it. “I'll figure it out” can mean “I don't want to be a bother” (Modules 10 and 18).
 
-**The packet and portal.** Scanned PDFs can't be read by screen readers or enlarged cleanly. Move intake to an accessible web form or tagged documents, and ask your portal vendor, in writing, whether it can warn clients before a timeout and let them extend it. Keep their answers (Module 9).
+**The packet and portal.** Scanned PDFs can't be read by screen readers or enlarged cleanly. Move intake to an accessible web form or tagged documents, and ask your portal vendor, in writing, whether it can warn clients before a timeout and let them extend it. Keep their answers (Module 10).
 
-**The apology.** Thank him for doing it, and say plainly that the problem was your packet. Then ask what format would work better next time. A short, warm repair at the start sets the tone for the access conversations to come (Modules 3 and 17).
+**The apology.** Thank him for doing it, and say plainly that the problem was your packet. Then ask what format would work better next time. A short, warm repair at the start sets the tone for the access conversations to come (Modules 3 and 18).
 
 </details>
 
@@ -73,11 +73,11 @@ In the second month, he cancels the morning of a session, apologizing again.
 <details class="model" markdown="1">
 <summary>Compare with a sample response</summary>
 
-**Scheduling.** Say yes if you can, and hold a regular late-morning slot. Offering a range of times helps clients whose bodies follow their own clock (Modules 10 and 17).
+**Scheduling.** Say yes if you can, and hold a regular late-morning slot. Offering a range of times helps clients whose bodies follow their own clock (Modules 11 and 18).
 
-**The cancellation.** This is a good moment to make a flare plan together, on a better day: how he'll let you know, and what counts as attending. Switching to a shorter session, video, or phone on a flare day may work better than canceling. A change to your fee policy can be a reasonable modification. Write down what you agreed to (Modules 10 and 15).
+**The cancellation.** This is a good moment to make a flare plan together, on a better day: how he'll let you know, and what counts as attending. Switching to a shorter session, video, or phone on a flare day may work better than canceling. A change to your fee policy can be a reasonable modification. Write down what you agreed to (Modules 11 and 16).
 
-**Your policy.** Write options into the policy, before the fee: switching to telehealth, a shorter session, or rescheduling within the week. Offer them to every client, so no one has to disclose a disability to use them (Module 10).
+**Your policy.** Write options into the policy, before the fee: switching to telehealth, a shorter session, or rescheduling within the week. Offer them to every client, so no one has to disclose a disability to use them (Module 11).
 
 </details>
 
@@ -94,11 +94,11 @@ In the second month, he cancels the morning of a session, apologizing again.
 <details class="model" markdown="1">
 <summary>Compare with a sample response</summary>
 
-**Changes.** Remove the air freshener and go fragrance-free, and say so on your website. Add a firm chair with arms to the waiting room and your office, offer lamps as an option to the overhead lights, and keep a fan or the thermostat within reach. Then ask Marcus, and other clients, what works (Module 11).
+**Changes.** Remove the air freshener and go fragrance-free, and say so on your website. Add a firm chair with arms to the waiting room and your office, offer lamps as an option to the overhead lights, and keep a fan or the thermostat within reach. Then ask Marcus, and other clients, what works (Module 12).
 
-**Who does what.** The ADA expects barriers in existing offices to be removed when that's readily achievable, and landlords and tenants share that duty. Talk to your landlord about the parking and the route to the elevator. A federal tax credit and a deduction may help with some costs. Ask an attorney or tax professional what applies to you (Module 11).
+**Who does what.** The ADA expects barriers in existing offices to be removed when that's readily achievable, and landlords and tenants share that duty. Talk to your landlord about the parking and the route to the elevator. A federal tax credit and a deduction may help with some costs. Ask an attorney or tax professional what applies to you (Module 12).
 
-**Right now.** Stop and ask what would help: cooling the room, a cold drink, a break, or ending early. Believe him. Then add his temperature needs to your notes, where you'll see them before every session (Modules 15 and 17).
+**Right now.** Stop and ask what would help: cooling the room, a cold drink, a break, or ending early. Believe him. Then add his temperature needs to your notes, where you'll see them before every session (Modules 16 and 18).
 
 </details>
 
@@ -117,11 +117,11 @@ One week you forget to send the summary. He doesn't mention it.
 <details class="model" markdown="1">
 <summary>Compare with a sample response</summary>
 
-**Sessions and homework.** Put the most important work early, keep a short agenda, build in a break, and use teach-back at the end. Consider shorter sessions if long ones cost him too much. Shrink homework to one small task tied to something he already does. Treat the missed weeks as information about memory and energy before you call it resistance (Modules 14 and 15).
+**Sessions and homework.** Put the most important work early, keep a short agenda, build in a break, and use teach-back at the end. Consider shorter sessions if long ones cost him too much. Shrink homework to one small task tied to something he already does. Treat the missed weeks as information about memory and energy before you call it resistance (Modules 15 and 16).
 
-**Summaries.** Say yes, and agree on the format: large print, by email, or on paper. For the week you forgot, name it at the next session, apologize briefly, and say what you've changed so it won't happen again. He didn't mention it, and he probably noticed (Modules 12, 14, and 17).
+**Summaries.** Say yes, and agree on the format: large print, by email, or on paper. For the week you forgot, name it at the next session, apologize briefly, and say what you've changed so it won't happen again. He didn't mention it, and he probably noticed (Modules 13, 15, and 18).
 
-**His health care.** Tell him you believe his symptoms. Listen for medical trauma, like being doubted or dismissed by providers, and make room for grief about what's changed. Set goals that bend with his energy (Module 15).
+**His health care.** Tell him you believe his symptoms. Listen for medical trauma, like being doubted or dismissed by providers, and make room for grief about what's changed. Set goals that bend with his energy (Module 16).
 
 </details>
 
@@ -138,11 +138,11 @@ One week you forget to send the summary. He doesn't mention it.
 <details class="model" markdown="1">
 <summary>Compare with a sample response</summary>
 
-**Dana.** Thank her, and treat it as a request worth acting on. Talk through what would help, ask only what you need, and keep her medical information confidential. Making shared rooms fragrance-free protects her without singling her out, and it helps clients like Marcus too. Write down an accommodation process so the next request is routine. Whether Title I or a state law covers your practice depends on its size and your state, so check with an attorney (Module 16).
+**Dana.** Thank her, and treat it as a request worth acting on. Talk through what would help, ask only what you need, and keep her medical information confidential. Making shared rooms fragrance-free protects her without singling her out, and it helps clients like Marcus too. Write down an accommodation process so the next request is routine. Whether Title I or a state law covers your practice depends on its size and your state, so check with an attorney (Module 17).
 
-**The vendor.** Delete it. No widget can make a site compliant, and “lawsuit-proof” is a red flag. If you want outside help, look for an audit that combines automated tools, manual review, and testing with disabled people, and ask for a sample report (Modules 2 and 18).
+**The vendor.** Delete it. No widget can make a site compliant, and “lawsuit-proof” is a red flag. If you want outside help, look for an audit that combines automated tools, manual review, and testing with disabled people, and ask for a sample report (Modules 2 and 19).
 
-**Your plan and statement.** Take inventory of every point where clients meet your practice, starting with the barriers you've already found: the website at high zoom, the booking calendar, the intake packet, the voicemail, the office. Fix the front door first, with a name and a date beside each item. Your statement should name your goal, what you've tested, what isn't working yet, and more than one way to reach you. Thank Marcus's friend if you can, and offer booking by phone while you fix the calendar (Module 19).
+**Your plan and statement.** Take inventory of every point where clients meet your practice, starting with the barriers you've already found: the website at high zoom, the booking calendar, the intake packet, the voicemail, the office. Fix the front door first, with a name and a date beside each item. Your statement should name your goal, what you've tested, what isn't working yet, and more than one way to reach you. Thank Marcus's friend if you can, and offer booking by phone while you fix the calendar (Module 20).
 
 </details>
 

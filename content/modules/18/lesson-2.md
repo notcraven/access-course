@@ -1,46 +1,31 @@
-## Three Kinds of Testing
+## Asking About Access
 
 !!! keypoints "Key points"
-    - Automated tools find some problems quickly and miss many others.
-    - Manual review by a skilled person catches what tools can't.
-    - Testing with disabled users finds problems the other two miss.
+    - Ask everyone, at more than one point.
+    - Ask what would help. Leave diagnoses out of it.
+    - Make it easy to say "nothing right now" and come back later.
 
-An audit is a structured check of how well something meets an accessibility standard. Good ones combine three kinds of testing.
+Module 3 introduced a sample intake question. **Asking once, on a form, isn't enough.** Needs change, and trust builds over time. Here's one rhythm that works:
 
-Automated tools, like the WAVE checker from Module 4, scan code for known patterns. The W3C, which publishes WCAG, says such tools "can not *determine* accessibility, they can only *assist* in doing so," and that human judgment is required (W3C Web Accessibility Initiative [WAI], 2024b). The Department of Justice says the same: a clean report doesn't necessarily mean everything is accessible (U.S. Department of Justice [DOJ], 2022).
+- At intake: a written question about anything that would make sessions easier, with examples
+- In the first session: a spoken version, briefly: "Is there anything about the room, the time, or how we talk that I can adjust?"
+- Around the third or fourth session: "Now that we've met a few times, is there anything you'd like to be different?"
+- When something changes: a new diagnosis, a move to telehealth, a hard season
 
-Manual review means a trained person works through the site with a keyboard, a screen reader, zoom, and the WCAG success criteria. User testing means people with disabilities try real tasks, like booking a consultation. The W3C says involving users finds usability problems that a conformance check alone won't find, and also that it can't, by itself, tell you whether a site conforms (WAI, 2024a). **You need both kinds of human testing, plus the tools.**
-
-### How a Careful Audit Works
-
-!!! keypoints "Key points"
-    - The W3C publishes a free method for evaluating a site against WCAG.
-    - It defines the scope, samples pages, tests them, and reports.
-    - A small site can be tested in full.
-
-The W3C's WCAG Evaluation Methodology, called WCAG-EM, describes how a careful evaluator works. Version 2.0, published in July 2026, has five steps (World Wide Web Consortium [W3C], 2026):
-
-1. Define the scope: which site, which WCAG version and level.
-2. Explore the site: its common pages, key functions, and technologies.
-3. Choose a representative sample of pages, plus some random ones.
-4. Evaluate the sample.
-5. Report the findings.
-
-**A therapy practice's website is usually small enough to test every page.** WCAG-EM says small products can skip sampling and be evaluated in full (W3C, 2026). Make sure "every page" includes your contact form, your booking flow, and the intake forms clients reach from your site.
-
-### What a Good Report Looks Like
+### Wording That Works
 
 !!! keypoints "Key points"
-    - It names the standard, version, and level it tested against.
-    - It lists each problem, where it is, who it affects, and how to fix it.
-    - It's dated and says how testing was done.
+    - Offer examples so clients know what's possible.
+    - Keep it brief and matter-of-fact.
+    - Treat any answer, including none, as fine.
 
-A useful report tells you what to fix, in what order, and why. Look for these:
+Examples help. Many clients don't know what they're allowed to ask for. A list makes it concrete and signals that these requests are normal:
 
-- The standard, version, and level tested, such as WCAG 2.1 Level AA
-- Which pages and processes were tested, and the date
-- How testing was done: tools, assistive technology, and whether disabled people took part
-- Each problem with its location, the WCAG criterion, who it affects, and a suggested fix
-- Some sense of priority
+!!! script "Sample check-in"
+    **Therapist:** I check in with everyone about this every so often. Is there anything that would make our sessions easier? Some people like the lights lower, a different chair, breaks, written notes afterward, or switching to video or phone on hard days.
 
-**A one-page certificate with a badge is a sales document, and it tells you very little.**
+    **Client:** I don't know. Maybe the light? It's a lot.
+
+    **Therapist:** Let's try it lower. Tell me if that's better or worse.
+
+**Keep your tone light and practical, the way you'd ask whether the room is too warm.** If the client says nothing comes to mind, say, "That's fine. The offer stands anytime."

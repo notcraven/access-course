@@ -1,34 +1,34 @@
-## Phone Sessions
+## AAC and Speech Disabilities
 
 !!! keypoints "Key points"
-    - Phone sessions can be the most accessible option for some clients.
-    - HHS and DOJ give the example of a patient with a visual disability asking for a phone consultation.
-    - Coverage for audio-only sessions depends on the payer, so check yours.
+    - AAC means all the ways someone communicates besides talking.
+    - It ranges from pointing and writing to apps and speech-generating devices.
+    - People use AAC for a lifetime or for a short time.
 
-Video isn't always the most accessible option. For some blind clients, clients with migraine or photosensitivity, and clients on a poor connection, a phone call works better. The 2022 guidance gives the example of a patient with a visual disability who asks for a phone consultation instead of video (HHS & DOJ, 2022).
+The American Speech-Language-Hearing Association defines augmentative and alternative communication, or AAC, as "all of the ways that someone communicates besides talking." It includes gestures, writing, drawing, pointing to letters or pictures, apps on a tablet, and computers with a voice, sometimes called speech-generating devices (American Speech-Language-Hearing Association [ASHA], n.d.).
 
-**Offer phone as an option, and treat it as a full session.** Whether insurance covers audio-only therapy depends on the payer and on current rules, which can change. Check with each payer you bill.
+Your clients might use AAC because of autism, cerebral palsy, ALS, a stroke, a brain injury, or a temporary condition. **AAC users have plenty to say. It takes longer to say it, and the pace of a session needs to make room.**
 
-### Camera Off and Text
-
-!!! keypoints "Key points"
-    - Being on camera takes energy, and some clients have less of it on some days.
-    - Camera-off sessions can help clients with fatigue, pain, or sensory overload.
-    - Secure chat can help clients who communicate better in writing.
-
-Being on camera takes effort. You're watching yourself, holding your face still, and managing what's behind you. For a client in pain, in a flare, or overwhelmed by visual input, turning the camera off can make a session possible.
-
-Talk about it openly. "If you'd rather have your camera off today, that's fine. Just let me know how you're doing now and then." **Some clients will need permission before they'll ask.**
-
-For clients who communicate better in writing, including some autistic clients and some AAC users, a secure chat feature can carry part or all of a session. Check that your platform's chat is covered by your business associate agreement before you use it for clinical content.
-
-### The Client's Space
+### Time and Turn-Taking
 
 !!! keypoints "Key points"
-    - Clients may not have a private, quiet place to talk.
-    - Disabled clients may live with caregivers or in group settings.
-    - Plan for privacy together.
+    - Give clients time to finish, and don't finish their sentences.
+    - Ask how they'd like you to handle pauses.
+    - Talk to the client, even if someone else is in the room.
 
-A client in a group home, a client who lives with a caregiver, or a client in a small apartment may not have a private room. That affects what they can safely say.
+Typical conversation runs fast, and silence makes people uneasy. With an AAC user, resist the urge to fill the gap or guess the end of a sentence. If you guess wrong, the client has to correct you and start over.
 
-Ask early: "Is there a place you can talk where you won't be overheard?" If not, problem-solve together. Headphones, chat, a session from a parked car, or a phone call during a time the house is empty can all help. **Privacy is an access need, too.**
+Ask at the start how they'd like to handle it: "Would you like me to wait until you're done, or is it OK if I guess?" Some clients like guesses for common words. Many don't. **Agree on how the client will show yes, no, and "stop," and how they'll let you know they need a break.**
+
+If a support person comes along, talk to the client anyway. Their communication partner may help with the device, but the session is with your client.
+
+### Phone and Text
+
+!!! keypoints "Key points"
+    - Some clients will reach you through relay services.
+    - Speech-to-speech relay helps people whose speech is hard for others to understand.
+    - Text or chat sessions can be an option for some clients.
+
+Module 11 covered relay calls. One type matters here: in speech-to-speech relay, a specially trained communications assistant repeats the caller's words for the other person (Federal Communications Commission [FCC], 2019).
+
+For some clients, text-based communication works better than speech, in sessions or between them. **If your platform supports secure chat, ask whether typing for part of a session would help.** Module 14 covers telehealth options in more detail.

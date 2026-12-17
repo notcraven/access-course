@@ -1,36 +1,34 @@
-## Planning for Bad Days
+## Homework That Fits
 
 !!! keypoints "Key points"
-    - Make a plan together, early, for days the client's body won't cooperate.
-    - Agree on how they'll tell you, what options they have, and what you'll do.
-    - A plan made on a good day saves negotiating on a bad one.
+    - Design homework around the client's memory and energy.
+    - Smaller steps and fewer tasks work better than ambitious plans.
+    - Choose the format with the client.
 
-Module 10 covered cancellation policies with options built in. For clients whose health often changes, go further: make a plan together.
+Between-session work can be useful. It can also become one more thing a client fails at, which is the opposite of what you want.
 
-!!! letter "Sample flare plan"
-    **When I'm having a bad day**
+Start small. One task is better than three. A task linked to something the client already does every day, like "after you brush your teeth," is easier to remember than one that needs its own reminder. **Ask the client what they think they can actually do, and believe the answer.**
 
-    How I'll let you know: text "flare" to your work number. No explanation needed.
+Choose the format together. A paper worksheet works for some clients. Others do better with a phone reminder, a voice memo, a photo, or a single sentence typed into their notes app.
 
-    What I might want instead of a full session:
-
-    - A 20-minute phone check-in
-    - Camera-off video
-    - Rescheduling to later in the week
-
-    What would help during a session on a low day: lying down, shorter answers, and focusing on getting through the week.
-
-    What to watch for: if I miss two weeks in a row without a message, please check in by text.
-
-**The client writes it, in their words, and you both keep a copy.** Review it every few months, or whenever things change.
-
-### What Counts as Attending
+### Reviewing Without Shame
 
 !!! keypoints "Key points"
-    - Decide together what participation looks like on low days.
-    - A short check-in can keep the relationship going.
-    - Discharge rules need room for illness.
+    - Ask about homework with curiosity.
+    - Treat an undone task as information about the task.
+    - Adjust, and try again.
 
-For some clients, showing up for 15 minutes on a bad day is real engagement. Decide together what counts. A brief phone call, a text exchange, or a camera-off session where the client mostly listens can all keep the relationship going through a hard stretch.
+When homework doesn't happen, how you respond matters. "Did you do the worksheet?" can feel like a test. "How did the week go with what we planned?" leaves room for anything.
 
-If your practice has a rule about discharge after missed sessions, make sure it has room for illness, as Module 10 covered. **A client in a long flare needs to know their place in your schedule isn't at risk.**
+If the task didn't get done, treat that as information about the task, and redesign it together. Was it too big? Did the client forget it existed? Did a flare take their energy? **The goal is a task that works for this client, and it may take a few tries to find it.**
+
+### Chart Language
+
+!!! keypoints "Key points"
+    - Describe what happened, and leave out interpretations you haven't checked.
+    - Words like "noncompliant" and "resistant" can follow a client for years.
+    - Clients may read your notes.
+
+Module 3 covered language in chart notes. It matters especially here. A note that says "client noncompliant with homework, resistant to treatment" can follow a client with a brain injury into every future record.
+
+Describe what happened instead: "Client did not complete the thought record. Reports difficulty remembering tasks since injury. Agreed to try a phone reminder." **That note is more accurate and more useful, and the client may read it someday.**

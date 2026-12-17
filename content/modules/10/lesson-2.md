@@ -1,42 +1,53 @@
-## Reasonable Modifications
+## Labels and Instructions
 
 !!! keypoints "Key points"
-    - The ADA requires reasonable changes to policies when a client's disability makes them necessary.
-    - A practice doesn't have to make a change that would fundamentally alter its services.
-    - The HHS rule for practices that take Medicaid or Medicare says the same.
+    - Every field needs a visible label that stays put.
+    - Group related questions and keep instructions next to the field they're about.
+    - Mark required fields in words, with more than color.
 
-I'm not a lawyer, and this is general information. Ask an attorney about your own policies.
+Module 5 covered contact forms. Intake forms follow the same rules, with more at stake and many more fields.
 
-Under Title III of the ADA, a public accommodation must make reasonable modifications in its policies, practices, or procedures when they're necessary to give people with disabilities equal access. It doesn't have to make a change that would fundamentally alter the nature of its services (28 C.F.R. § 36.302(a)). The HHS Section 504 rule uses almost the same words for practices that receive HHS funding (45 C.F.R. § 84.68(b)(7)).
+WCAG requires labels or instructions whenever content asks for input (World Wide Web Consortium [W3C], 2024). That means a visible label for every field, one that doesn't vanish when the client starts typing the way placeholder text does. The W3C's forms tutorial adds a few practical habits: group related questions under a heading, like "Emergency contact," and put instructions such as "MM/DD/YYYY" right next to the field they're about (W3C, 2026).
 
-In plain terms, your policies are part of what the law covers, along with your building and your website. **A rule that's fair on paper can still need adjusting for a particular client.**
+Mark required fields with a word or symbol that's explained at the top of the form, such as "Required fields are marked with an asterisk." **Red text alone tells some clients nothing** (W3C, 2024).
 
-### What That Might Look Like
+Let browsers fill in the basics. Name, address, phone, and email can be filled in automatically by most browsers and password managers, if the form is built to allow it. WCAG calls this identifying input purpose, at Level AA (W3C, 2024). Most form builders handle it when you use their built-in name, email, and address fields. **For a client with a tremor or limited energy, that can save dozens of keystrokes.**
 
-!!! keypoints "Key points"
-    - Whether a change is required depends on the client, the policy, and your practice.
-    - Many possible changes are small and cheap.
-    - Talk with the client first, then with an attorney if you're unsure.
-
-The law doesn't list which changes count as reasonable for a therapist. That depends on the facts. Here are some changes a client might ask for:
-
-- Waiving a late-cancellation fee when a cancellation is caused by a disability flare
-- Switching a session to video or phone on short notice
-- Holding a regular time slot during a hospital stay
-- Allowing a support person or service animal in the room
-- Extending the number of missed sessions before discharge
-
-**Most of these cost little or nothing, and saying yes protects the relationship.** If a request would truly change the nature of what you offer, talk it through with the client. There may be another option that works.
-
-When you're unsure whether you have to make a particular change, that's a question for an attorney. Whether you want to make it is a clinical and ethical question, and you can answer that one yourself.
-
-### No Extra Charges
+### Errors and Time Limits
 
 !!! keypoints "Key points"
-    - You can't charge disabled clients extra to cover the cost of what the law requires.
-    - That includes interpreters, alternative formats, and access changes.
-    - The cost belongs to the practice as a whole.
+    - When something's wrong, say which field and how to fix it, in words.
+    - Let clients review their answers before a form with legal or financial weight is submitted.
+    - Time limits need a way to turn them off, adjust them, or extend them.
 
-Module 2 covered this for interpreters, and it applies more broadly. A public accommodation can't impose a surcharge on people with disabilities to cover the cost of measures the ADA requires (28 C.F.R. § 36.301(c)). The HHS rule says the same (45 C.F.R. § 84.68(f)).
+When a client makes a mistake, the form should say which field has the problem and describe it in text (W3C, 2024). "Please enter a date like 03/14/1985" helps. A red outline around the field doesn't help screen reader users or anyone who can't see red. And if the form knows how to fix the problem, WCAG AA says it should suggest the fix (W3C, 2024).
 
-**If you have to provide it, you can't bill the client for it.** Build those costs into your overall rates and budget instead.
+Consent forms and payment authorizations carry legal and financial weight. For those, WCAG AA asks for at least one safeguard: the submission can be undone, errors are checked and can be corrected, or the client can review and confirm before it's final (W3C, 2024). A review page before "Sign and submit" does the job.
+
+Time limits are a common trap in portals. WCAG's Level A rule says that for each time limit, the user can turn it off, adjust it to at least ten times the default, or get a warning with at least 20 seconds to extend it with a simple action (W3C, 2024). **If your portal logs clients out mid-form with no warning, ask your vendor about it.**
+
+### Logins and Repeated Questions
+
+!!! keypoints "Key points"
+    - Don't make clients type the same information twice in one process.
+    - Logging in shouldn't depend on remembering or retyping a code from memory.
+    - Ask your portal vendor how they meet these.
+
+Two newer WCAG 2.2 criteria matter for portals. The first is Redundant Entry: information a client already gave in the same process should be filled in for them or available to select (W3C, 2024). An intake that asks for the client's address on page one and again on page four fails it.
+
+The second is Accessible Authentication, at Level AA. Logging in shouldn't require a memory or puzzle test, like remembering a password or solving a puzzle, unless there's an alternative or a helper. Letting the browser fill in a password counts, and so does pasting a code (W3C, 2024). **A login screen that blocks pasting can lock out clients with memory or motor disabilities.**
+
+You may not control your portal's login. You can ask, and Lesson 9.5 has questions you can send.
+
+### Choosing a Form Tool
+
+!!! keypoints "Key points"
+    - Your client portal is often the best place for intake, if its forms are accessible.
+    - General form builders can be accessible and may need a HIPAA business associate agreement.
+    - Test any tool yourself by keyboard before clients use it.
+
+Your options are usually your client portal's built-in forms, or a general form builder like Jotform. Either can work. Either can fail.
+
+If a form collects health information on your behalf, HIPAA usually requires a business associate agreement with the company that hosts it. HHS lists a cloud service that stores electronic health information as an example of a business associate (U.S. Department of Health and Human Services [HHS], 2026). Jotform says it signs one for customers who've turned on its HIPAA features (Jotform, 2026). Check the current terms with any vendor before you rely on them, since plans and terms change.
+
+**Then test the form yourself, by keyboard, before a client ever sees it.** Tab through every field, make an error on purpose, and submit. If you get stuck, a client will too.

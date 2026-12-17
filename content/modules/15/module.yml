@@ -1,246 +1,246 @@
 number: 15
 part: 4
-title: Fluctuating Capacity
-subtitle: Pain, fatigue, and chronic illness, and therapy that bends with the body.
+title: Cognitive Access
+subtitle: Pacing, memory supports, homework, and consent for clients who process information differently.
 time: About 40 to 60 minutes (15 to 20 reading, 25 to 40 practice and reflection)
 updated: 2026-12-16
 
 objectives:
-  - Describe how common chronic pain and fluctuating illness are, using current federal data.
-  - Explain post-exertional malaise and why therapy itself can trigger it.
-  - Adapt session length, format, and pacing to a client's energy on the day.
-  - Respond to clients with chronic illness in ways that convey belief, and recognize medical trauma.
-  - Build a flare plan with a client before it's needed.
-  - Set therapy goals based on values that hold up on bad days.
+  - Identify conditions that affect memory, attention, and processing, including ones you already treat.
+  - Distinguish cognitive barriers from avoidance or resistance by asking.
+  - Structure and pace sessions to reduce cognitive load, and use teach-back.
+  - Provide written summaries, reminders, and other memory supports.
+  - Design between-session tasks that fit a client's memory and energy.
+  - Support consent and decision-making for clients with cognitive disabilities.
 
 opening: |
-  Rosa is 37 and has ME/CFS. Before she got sick she was a middle school science teacher. Now she works four hours a week from home, on good weeks.
+  Dev is 44. Eighteen months ago he fell from a ladder at work and hit his head. He can do his job again, mostly, but he loses words, forgets appointments, and gets overwhelmed by noise. His wife suggested therapy because he's been so irritable.
 
-  Her therapist is kind and energetic. In their third session, they dig into the loss of her teaching career, and Rosa cries for most of the hour. It feels important. Her therapist suggests she try a little more activity each week, starting with a walk around the block.
+  His therapist likes cognitive behavioral therapy and assigns a thought record each week. Dev means to do it. He puts the worksheet on the counter, and by Wednesday it's under the mail. Three weeks in a row, he comes back empty-handed and apologizes.
 
-  Rosa spends the next four days in bed. She cancels the following session by text. The therapist writes back, "No worries! Remember, the more we avoid, the harder it gets."
+  One night, he reads his therapy notes in the patient portal. "Client continues to be noncompliant with homework. Possible avoidance. Consider readiness for change."
 
-  Rosa doesn't answer.
+  Dev closes the laptop. He doesn't book the next session.
 
 lessons:
   - slug: lesson-1
-    title: Bodies that change by the day
-    summary: How common chronic pain and fluctuating illness are, and how effort, including therapy, can cost clients days.
+    title: Who needs cognitive access
+    summary: Conditions that affect memory and attention, and how cognitive barriers can be mistaken for resistance.
     check:
-      prompt: What happened to Rosa after her third session?
+      prompt: Dev keeps forgetting his worksheet. What's the most useful first step?
       options:
-        - text: She likely had post-exertional malaise after an emotionally intense session and a walk
-          feedback: Right. Both physical and emotional effort can trigger it.
+        - text: Ask what got in the way, and listen for memory, energy, or task barriers
+          feedback: Right. Asking tells you which problem you're solving.
           correct: true
-        - text: She was avoiding therapy
-          feedback: She was in bed. Her body set the limit.
-        - text: She didn't want to work on grief
-          feedback: She did the work. It cost her.
+        - text: Note that he's avoiding treatment
+          feedback: That may be wrong, and he may read it.
+        - text: Assign more homework so he practices more
+          feedback: That makes the barrier bigger.
   - slug: lesson-2
-    title: Shaping the session
-    summary: Shorter sessions, position and camera choices, energy check-ins, and caution with activity increases.
+    title: Pacing, structure, and teach-back
+    summary: Agendas, fewer topics, breaks, and checking your explanations with teach-back.
     check:
-      prompt: A client with ME/CFS rates her energy at 3 out of 10 at the start of a session. What's the best plan?
+      prompt: What does teach-back check?
       options:
-        - text: Focus on support and grounding, and end before she's drained
-          feedback: Right. Match the session to the day.
+        - text: How well you explained something
+          feedback: Right. AHRQ stresses that it doesn't test the patient.
           correct: true
-        - text: Push through the planned material
-          feedback: That risks a crash.
-        - text: Cancel the session
-          feedback: A lighter session can still help. Ask her.
+        - text: How smart the client is
+          feedback: That isn't the point, and it isn't how it should feel.
+        - text: Whether the client was listening
+          feedback: It checks the explanation.
   - slug: lesson-3
-    title: Being believed and medical trauma
-    summary: Why clients expect doubt, saying you believe them, and recognizing medical trauma in the room.
+    title: Memory supports
+    summary: Session summaries, reminders, recordings, and consistent routines.
     check:
-      prompt: Does a therapist need a diagnosis to believe a client's symptoms?
+      prompt: What makes a good session summary for a client with memory difficulties?
       options:
-        - text: No. The client's experience is enough to work with.
-          feedback: Right. Many clients are still waiting for a diagnosis.
+        - text: Two or three plain points and any plan, in the client's preferred format
+          feedback: Right. Short enough to read on a hard day.
           correct: true
-        - text: Yes, to avoid colluding
-          feedback: Believing someone's experience isn't collusion.
-        - text: Only if a doctor confirms it
-          feedback: That repeats what many clients have already been through.
+        - text: A full transcript
+          feedback: That's a lot to wade through.
+        - text: Your clinical notes
+          feedback: Those are written for a different purpose.
   - slug: lesson-4
-    title: Planning for bad days
-    summary: A sample flare plan, and deciding together what counts as attending.
+    title: Homework that fits
+    summary: Smaller tasks, chosen formats, reviewing without shame, and accurate chart language.
     check:
-      prompt: When is the best time to make a flare plan?
+      prompt: Which chart note is most accurate for Dev?
       options:
-        - text: Early, on a good day
-          feedback: Right. Then no one has to negotiate in a crisis.
+        - text: “Did not complete thought record. Reports difficulty remembering tasks since injury. Will try a phone reminder.”
+          feedback: Right. It describes what happened and what's next.
           correct: true
-        - text: During a flare
-          feedback: That's when the client has the least energy to plan.
-        - text: Only after three missed sessions
-          feedback: By then, the relationship may already be strained.
+        - text: “Noncompliant with homework. Possible avoidance.”
+          feedback: That interprets without checking, and it can follow him.
+        - text: “Unmotivated.”
+          feedback: Nothing suggests that, and it's not a description.
   - slug: lesson-5
-    title: Grief, identity, and goals that bend
-    summary: Grief for a former life, disability identity, values-based goals, and this module's homework.
+    title: Capacity, consent, and supported decision-making
+    summary: Presuming capacity, building consent over time, supported decision-making, and this module's homework.
     check:
-      prompt: Which goal bends with a fluctuating condition?
+      prompt: A client with an intellectual disability brings a trusted friend to help with decisions. Who decides?
       options:
-        - text: “Stay connected to the people I love”
-          feedback: Right. It can be dinner out or a text.
+        - text: The client, with support from the friend they chose
+          feedback: Right. That's supported decision-making.
           correct: true
-        - text: “See friends every weekend”
-          feedback: That's output, and it'll fail on bad weekends.
-        - text: “Go back to work full-time by June”
-          feedback: That may not be in the client's control.
+        - text: The friend
+          feedback: The friend supports. The client decides.
+        - text: You
+          feedback: Your job is to explain clearly and check understanding.
 
 practice:
-  intro: Each scenario shows a decision about fluctuating capacity and three possible responses. Choose one to see how it holds up.
+  intro: Each scenario shows a decision about cognitive access and three possible responses. Choose one to see how it holds up.
   scenarios:
-    - title: Rosa's text
-      setup: You're Rosa's therapist. You've just read her cancellation and realized what you wrote back.
+    - title: Dev's note
+      setup: You're Dev's therapist. You realize he's read your note and canceled.
       options:
-        - text: Write again, apologize, ask how she's doing, and ask how she usually feels after sessions.
-          feedback: You repair the misstep and start learning about her limits.
+        - text: Reach out, apologize for the note, ask about what's been hard, and offer a different kind of between-session task.
+          feedback: You repair the harm and fix the actual problem.
           best: true
-        - text: Wait for her to reach out.
-          feedback: Your last message may have been the reason she didn't.
-        - text: Send her an article about avoidance.
-          feedback: That doubles down on the wrong reading.
-    - title: The hour
-      setup: A client with chronic pain says sitting for 50 minutes is the hardest part of therapy.
+        - text: Wait to see whether he comes back.
+          feedback: He may not. The note gave him a reason to leave.
+        - text: Delete the note and say nothing.
+          feedback: He's already read it, and your records need to stay honest.
+    - title: The long session
+      setup: A client with long COVID is clearly fading 30 minutes into a 50-minute session.
       options:
-        - text: Offer options like standing, reclining, moving, or a shorter session, and ask which she'd like to try.
-          feedback: You change the setup to fit her body.
+        - text: Name it gently, offer a break or to end early, and ask whether shorter sessions might work better.
+          feedback: You respond to what's happening and ask about the future.
           best: true
-        - text: Tell her the time goes faster once she's used to it.
-          feedback: Pain doesn't adapt to the schedule.
-        - text: Suggest she take more pain medication before sessions.
-          feedback: That's not your call, and it misses easier options.
-    - title: “It's probably stress”
-      setup: A client describes new symptoms her doctor called “probably stress.” She looks at you as if waiting for you to agree.
+        - text: Push through, since the work matters.
+          feedback: The CDC notes that symptoms can get worse after mental effort.
+        - text: Say nothing and keep going.
+          feedback: She may not feel able to ask.
+    - title: The safety plan
+      setup: You've just made a safety plan with a client who has a brain injury.
       options:
-        - text: Say you believe her symptoms are real, and ask how it felt to hear that.
-          feedback: You avoid becoming one more provider who doubts her.
+        - text: Ask him to tell you, in his own words, what he'll do if things get bad, and give him a written copy.
+          feedback: Teach-back plus a written copy makes the plan more likely to be used.
           best: true
-        - text: Agree that stress can cause physical symptoms.
-          feedback: It can, and in this moment she'll hear it as doubt.
-        - text: Change the subject to something you can work on.
-          feedback: She may read that as agreement with the doctor.
-    - title: The long flare
-      setup: A client with lupus has missed three weeks during a flare. Your policy says discharge after three missed sessions.
+        - text: Ask, “Do you understand?”
+          feedback: Most people say yes. It doesn't tell you much.
+        - text: Trust that he'll remember.
+          feedback: For a client with memory difficulties, that's a risk.
+    - title: The recording request
+      setup: A client with ADHD asks whether she can record the last five minutes of each session.
       options:
-        - text: Reach out, tell her her spot is safe, and offer short check-ins until she's able to do more.
-          feedback: You keep the relationship going through the hard stretch.
+        - text: Talk through consent and privacy, check your state rules and board guidance, and agree on how it'll work.
+          feedback: You take the request seriously and handle it carefully.
           best: true
-        - text: Follow the policy.
-          feedback: Your policy needs room for illness.
-        - text: Wait to see whether she comes back.
-          feedback: She may be wondering whether she still has a therapist.
-    - title: The activation plan
-      setup: You'd like to use behavioral activation with a client who has long COVID and gets worse after effort.
+        - text: Say no, since recordings are risky.
+          feedback: They can be managed. Find out what's possible.
+        - text: Say yes without discussing it.
+          feedback: Privacy and consent need a conversation.
+    - title: The supporter
+      setup: A client with an intellectual disability brings his sister to a session. You notice you're explaining things to her.
       options:
-        - text: Talk with her about her energy limits first, keep activities within them, and coordinate with her medical team.
-          feedback: You adapt the approach to her body.
+        - text: Turn to the client, explain to him directly, and check his understanding.
+          feedback: The session is with him.
           best: true
-        - text: Increase activity a little each week, as usual.
-          feedback: For a client with PEM, that can make things worse.
-        - text: Skip behavioral approaches entirely.
-          feedback: Some can still help, adapted to her limits.
+        - text: Keep explaining to the sister, since she understands faster.
+          feedback: That takes the decision away from him.
+        - text: Ask the sister to wait outside.
+          feedback: He brought her for a reason. Ask him what he wants.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: In 2023, about what share of U.S. adults had chronic pain?
+    - prompt: Which is a cognitive symptom of TBI that CDC lists?
       options:
-        - {text: "About 24%", correct: true}
-        - {text: "About 5%"}
-        - {text: "About 50%"}
-        - {text: "About 75%"}
-      explanation: NCHS reported 24.3%.
-    - prompt: What does high-impact chronic pain mean?
+        - {text: "Problems with short- or long-term memory", correct: true}
+        - {text: "Improved concentration"}
+        - {text: "Faster thinking"}
+        - {text: "None"}
+      explanation: CDC also lists attention problems, feeling slowed down, and trouble thinking clearly.
+    - prompt: What does CDC say can happen to Long COVID symptoms after mental effort?
       options:
-        - {text: "Pain that frequently limits life or work activities", correct: true}
-        - {text: "Pain from an injury"}
-        - {text: "Pain that lasts a week"}
-        - {text: "Pain treated with surgery"}
-      explanation: 8.5% of adults had it in 2023.
-    - prompt: How many people in the United States may have ME/CFS, according to CDC?
-      options:
-        - {text: "As many as 3.3 million, mostly undiagnosed", correct: true}
-        - {text: "About 1,000"}
-        - {text: "About 50,000"}
-        - {text: "About 30 million"}
-      explanation: CDC says the vast majority are undiagnosed.
-    - prompt: What can trigger post-exertional malaise?
-      options:
-        - {text: "Physical, mental, or emotional effort", correct: true}
-        - {text: "Only physical exercise"}
-        - {text: "Only sleep loss"}
-        - {text: "Nothing predictable"}
-      explanation: That includes the effort of therapy.
-    - prompt: What's a useful question for a client with PEM?
-      options:
-        - {text: "How do you usually feel the day after our sessions?", correct: true}
-        - {text: "Why do you keep canceling?"}
-        - {text: "Have you tried pushing through?"}
-        - {text: "Are you sure it's not anxiety?"}
-      explanation: The answer can change how you pace the work.
-    - prompt: Why be careful with steadily increasing activity for clients with PEM?
-      options:
-        - {text: "Pushing past their energy limit can make symptoms worse", correct: true}
-        - {text: "Activity never helps anyone"}
-        - {text: "It's against the law"}
-        - {text: "Clients don't like it"}
-      explanation: Staying within the energy limit is often the goal.
-    - prompt: What should you say early to a client with chronic illness?
-      options:
-        - {text: "That you believe their symptoms are real", correct: true}
-        - {text: "That stress causes most symptoms"}
-        - {text: "That they should get a diagnosis first"}
-        - {text: "Nothing about it"}
-      explanation: Many clients expect doubt.
-    - prompt: Who writes a flare plan?
-      options:
-        - {text: "The client, in their own words, with you", correct: true}
-        - {text: "The therapist alone"}
-        - {text: "The client's doctor"}
-        - {text: "The insurance company"}
-      explanation: You both keep a copy.
-    - prompt: What can count as attending on a low day?
-      options:
-        - {text: "Whatever you and the client agree on, such as a short call", correct: true}
-        - {text: "Only a full in-person session"}
+        - {text: "They can get worse", correct: true}
+        - {text: "They always improve"}
         - {text: "Nothing"}
-        - {text: "Only a video session"}
-      explanation: Decide together.
-    - prompt: What makes a goal bend with fluctuating capacity?
+        - {text: "They disappear"}
+      explanation: CDC lists symptoms that get worse after physical or mental effort.
+    - prompt: Why can missed homework be misleading?
       options:
-        - {text: "It's based on values and can be met on a bad day", correct: true}
-        - {text: "It's measured in hours"}
-        - {text: "It has a deadline"}
-        - {text: "It's set by the therapist"}
-      explanation: Output goals can become one more way to fail.
+        - {text: "It can reflect a memory or energy barrier instead of low motivation", correct: true}
+        - {text: "It always means avoidance"}
+        - {text: "Clients never forget"}
+        - {text: "Homework doesn't matter"}
+      explanation: Ask before you interpret.
+    - prompt: What's a simple way to reduce cognitive load at the start of a session?
+      options:
+        - {text: "Share a short agenda", correct: true}
+        - {text: "Cover as many topics as possible"}
+        - {text: "Speed up"}
+        - {text: "Skip breaks"}
+      explanation: Predictable structure helps.
+    - prompt: According to AHRQ, what is teach-back?
+      options:
+        - {text: "Asking patients to say in their own words what they need to know or do", correct: true}
+        - {text: "A quiz"}
+        - {text: "Repeating yourself louder"}
+        - {text: "A type of homework"}
+      explanation: It checks your explanation.
+    - prompt: What should a session summary include?
+      options:
+        - {text: "A few main points and any plan, in plain language", correct: true}
+        - {text: "Your full notes"}
+        - {text: "Clinical terms"}
+        - {text: "Nothing, since clients remember"}
+      explanation: Short and plain.
+    - prompt: What should you do before recording part of a session?
+      options:
+        - {text: "Discuss consent and privacy, and check your state and board rules", correct: true}
+        - {text: "Nothing"}
+        - {text: "Ask the client's family"}
+        - {text: "Record secretly"}
+      explanation: Recordings need care.
+    - prompt: What's a good way to make homework easier to remember?
+      options:
+        - {text: "Link it to something the client already does every day", correct: true}
+        - {text: "Make it longer"}
+        - {text: "Give three tasks at once"}
+        - {text: "Use only paper worksheets"}
+      explanation: Routines help.
+    - prompt: Does a cognitive disability by itself mean a client can't consent?
+      options:
+        - {text: "No", correct: true}
+        - {text: "Yes"}
+        - {text: "Only with a guardian"}
+        - {text: "Only if the client is over 65"}
+      explanation: Start from the client's right to decide, and explain in ways they can understand.
+    - prompt: How does ACL describe supported decision-making?
+      options:
+        - {text: "An alternative to guardianship in which people keep the right to decide", correct: true}
+        - {text: "A type of guardianship"}
+        - {text: "A diagnosis"}
+        - {text: "A therapy technique"}
+      explanation: People choose trusted supporters to help them decide.
 
 case_return:
-  intro: Rosa spent four days in bed and didn't answer her therapist's text about avoidance.
+  intro: Dev read “noncompliant” and “possible avoidance” in his notes and didn't book again.
   questions:
-    - What did Rosa's therapist miss about effort and ME/CFS?
-    - How might the third session have been paced differently?
-    - What would a flare plan for Rosa include?
+    - What might Dev's therapist have learned by asking about the worksheet?
+    - What kind of between-session task might work for Dev?
+    - How would you rewrite the chart note?
 
 takeaways:
-  - Chronic pain and fluctuating illness are common. The client you saw last week tells you only part of this week.
-  - Post-exertional malaise means physical, mental, and emotional effort, including therapy, can cost clients days.
-  - Adjust session length, format, and pacing to the client's energy, and be careful asking for more activity.
-  - Tell clients you believe their symptoms. Watch for medical trauma.
-  - Make a flare plan together on a good day, and decide what counts as attending.
-  - Make room for grief, and set goals that bend.
+  - Cognitive access needs are common, often invisible, and present in many clients you already see.
+  - Forgotten tasks can be memory barriers. Ask before you call it resistance.
+  - Use short agendas, fewer topics, breaks, and teach-back.
+  - Send short plain summaries and reminders in the client's chosen format.
+  - Make homework small, linked to routines, and reviewed without shame. Describe it accurately in your notes.
+  - Adults with cognitive disabilities decide for themselves. Explain clearly and support their choices.
 
 closing: |
-  This ends Part 4, In the Session. You've followed clients from how they communicate and connect through how they think and how their bodies change. Part 5 turns to keeping all of this going: talking about accommodations, choosing vendors, and writing an access plan you can stand behind.
+  Cognitive access asks you to slow down and check yourself as much as the client. Many of these habits make therapy clearer for everyone. The next and last module of Part 4 takes up clients whose capacity changes from day to day.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group.
   questions:
-    - When have you read a client's cancellations as avoidance? What else might have been going on?
-    - How do you feel when a client says they can't do something you've suggested?
-    - Which of your usual approaches assume a steady body?
-    - What would you want in your own flare plan?
-    - How do you hold hope with a client whose condition may not improve?
+    - When have you called something resistance that might have been a barrier?
+    - How do you react when a client forgets something you discussed? What do you notice in yourself?
+    - What happened when you tried teach-back?
+    - Which of your homework assignments would be hardest with a memory problem?
+    - How do you decide whether a client can consent? What would you want to do differently?

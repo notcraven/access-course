@@ -1,38 +1,36 @@
-## Getting It Wrong
+## Chairs for a Sitting Job
 
 !!! keypoints "Key points"
-    - Everyone gets access wrong sometimes.
-    - What matters is how you respond when you notice.
-    - Repair is a familiar clinical skill.
+    - Therapy is almost entirely sitting, often for hours at a time.
+    - A chair that's fine for one session can hurt by the fifth.
+    - Let clinicians choose and adjust their own seating.
 
-You'll get some of this wrong. You'll forget the lights. You'll say "suffers from" after reading Module 3. You'll schedule a back-to-back afternoon for a client who told you mornings were better.
+Therapists sit for a living. Six or seven sessions a day can mean five or more hours in the same chair, holding still and leaning forward to listen. For a clinician with back pain, hypermobility, arthritis, fibromyalgia, or a body that just isn't shaped like the chair, that adds up.
 
-You already know how to repair a rupture. Notice it, name it, take responsibility, and ask what would help. "Last week I forgot to turn the lights down, and I'm sorry. I've put a note where I'll see it." **A good repair can leave the relationship stronger than it was.**
+Let clinicians choose their own chair, and budget for it. Adjustable height, seat depth, lumbar support, and armrests help. So do footrests, cushions, and a place to put their feet up. The Job Accommodation Network lists ergonomic and adjustable office chairs, stand-lean stools, and adjustable workstations among accommodation ideas for fibromyalgia (JAN, n.d.-b). **A good chair costs less than a clinician's sick days, and much less than replacing them.**
 
-Avoid long explanations or asking the client to reassure you. The apology is for them.
+Some clinicians work better standing for part of a session, or alternating. A stand-lean stool or a higher chair can make that possible without looming over clients.
 
-### When a Client Raises It
-
-!!! keypoints "Key points"
-    - A client who tells you about a barrier is giving you a chance.
-    - Thank them, even if it stings.
-    - Fix it, and say what you changed.
-
-Sometimes a client will tell you before you notice. "Your new intake form doesn't work with my screen reader." "You keep talking to my interpreter instead of me."
-
-It can sting. Thank them anyway. Then fix what you can and tell them what you changed. **When a client sees their feedback change something, they learn it's safe to tell you.**
-
-### Your Homework
+### Schedules That Bend
 
 !!! keypoints "Key points"
-    - Write your own check-in script.
-    - Make a place in your notes for access arrangements.
-    - Practice a repair out loud.
+    - Back-to-back sessions leave no time to move, eat, or recover.
+    - Modified schedules and breaks are recognized accommodations.
+    - Fluctuating conditions need flexibility week to week.
 
-This week:
+Many group practices fill every hour. For clinicians with fluctuating conditions, that's often the hardest part of the job.
 
-1. Write a short access check-in in your own words, with examples, and use it with three clients.
-2. Add a spot at the top of your notes or schedule for each client's access arrangements.
-3. Think of a time you got access wrong. Practice, out loud, what you'd say to repair it.
+The EEOC lists modified schedules, including adjusted arrival and departure times and periodic breaks, as possible reasonable accommodations (U.S. Equal Employment Opportunity Commission [EEOC], 2002). JAN lists flexible schedules, rest breaks, and modified break schedules for fatigue and pain (JAN, n.d.-b).
 
-**Then notice how the next request feels to you, and how you respond.**
+In practice, that might mean a 15-minute gap after every two sessions, a later start, a lighter day after a heavy one, or a cap on sessions per day. **Module 16's advice for clients applies here too: plan for bad days on a good one.** A clinician who knows they can move a day to telehealth during a flare is less likely to cancel it.
+
+### Telehealth Days
+
+!!! keypoints "Key points"
+    - Telework can be a reasonable accommodation.
+    - Telehealth days let clinicians work through flares without commuting.
+    - Make sure the telehealth setup is accessible for clinicians, too.
+
+The EEOC says an employer must modify its policy on where work is done if that change is needed as an accommodation, unless it would be an undue hardship and as long as it's effective (EEOC, 2002). For many therapists, that means telehealth from home on some days.
+
+Telehealth from home removes the commute, the office environment, and the energy cost of being in the building. **Your platform also needs to work for the clinician,** including screen readers, captions, and keyboard access, as Module 14 covered for clients.

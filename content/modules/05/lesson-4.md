@@ -22,4 +22,4 @@ If your only contact option is a phone number, Deaf clients and many autistic cl
 
 **Offer at least two ways to reach you, and put them where people can find them.** An email address in plain text, next to a short form, covers a lot of people.
 
-If you use a client portal like SimplePractice or TherapyNotes, test it the same way you tested your site: tab through the intake forms with just the keyboard. If you get stuck, your clients will too, and the vendor needs to hear about it. Module 9 covers forms, PDFs, and intake in depth.
+If you use a client portal like SimplePractice or TherapyNotes, test it the same way you tested your site: tab through the intake forms with just the keyboard. If you get stuck, your clients will too, and the vendor needs to hear about it. Module 10 covers forms, PDFs, and intake in depth.

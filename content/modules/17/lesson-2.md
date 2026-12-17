@@ -1,31 +1,25 @@
-## Asking About Access
+## A Different Part of the ADA
 
 !!! keypoints "Key points"
-    - Ask everyone, at more than one point.
-    - Ask what would help. Leave diagnoses out of it.
-    - Make it easy to say "nothing right now" and come back later.
+    - Clients fall under Title III of the ADA. Employees fall under Title I.
+    - Title I covers employers with 15 or more employees, and state laws may reach smaller practices.
+    - Independent contractors usually aren't covered as employees, and the label alone doesn't decide it.
 
-Module 3 introduced a sample intake question. **Asking once, on a form, isn't enough.** Needs change, and trust builds over time. Here's one rhythm that works:
+I'm not a lawyer, and this is general information. Employment law has many details, and an employment attorney can tell you what applies to your practice.
 
-- At intake: a written question about anything that would make sessions easier, with examples
-- In the first session: a spoken version, briefly: "Is there anything about the room, the time, or how we talk that I can adjust?"
-- Around the third or fourth session: "Now that we've met a few times, is there anything you'd like to be different?"
-- When something changes: a new diagnosis, a move to telehealth, a hard season
+Modules 2, 11, and 12 covered Title III, which protects clients as members of the public. Your clinicians and staff are protected by a different part of the ADA, Title I, which covers employment. The U.S. Equal Employment Opportunity Commission (EEOC) enforces it.
 
-### Wording That Works
+Title I covers employers with 15 or more employees (U.S. Equal Employment Opportunity Commission [EEOC], n.d.-a). The count requires 15 or more employees for each working day in 20 or more calendar weeks in the current or previous year, and those weeks don't have to be consecutive (EEOC, n.d.-b). **State laws can reach much smaller practices.** Michigan's disability civil rights law, for example, defines an employer as anyone with one or more employees (Mich. Comp. Laws § 37.1201(b)).
+
+### Employees and Contractors
 
 !!! keypoints "Key points"
-    - Offer examples so clients know what's possible.
-    - Keep it brief and matter-of-fact.
-    - Treat any answer, including none, as fine.
+    - Many group practices pay clinicians as 1099 contractors.
+    - Under federal EEO law, protection usually depends on being an employee.
+    - Whether someone is an employee depends on the facts, especially who controls the work.
 
-Examples help. Many clients don't know what they're allowed to ask for. A list makes it concrete and signals that these requests are normal:
+Many group practices pay some or all clinicians as independent contractors. That matters here. The EEOC's guidance says that in most circumstances, a person is protected only if they're an employee, and not an independent contractor or partner (EEOC, n.d.-b).
 
-!!! script "Sample check-in"
-    **Therapist:** I check in with everyone about this every so often. Is there anything that would make our sessions easier? Some people like the lights lower, a different chair, breaks, written notes afterward, or switching to video or phone on hard days.
+What you call the arrangement doesn't settle it. The EEOC looks at all the circumstances, especially whether the employer "controls the means and manner of the worker's work performance" (EEOC, n.d.-b). A "contractor" whose schedule, caseload, and methods you set may be an employee in the eyes of the law.
 
-    **Client:** I don't know. Maybe the light? It's a lot.
-
-    **Therapist:** Let's try it lower. Tell me if that's better or worse.
-
-**Keep your tone light and practical, the way you'd ask whether the room is too warm.** If the client says nothing comes to mind, say, "That's fine. The offer stands anytime."
+**Ask an employment attorney how your arrangements are likely to be treated.** And whatever the answer, the practices in this module are good management for everyone who works with you.

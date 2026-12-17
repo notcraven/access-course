@@ -1,34 +1,34 @@
-## Homework That Fits
+## Phone Sessions
 
 !!! keypoints "Key points"
-    - Design homework around the client's memory and energy.
-    - Smaller steps and fewer tasks work better than ambitious plans.
-    - Choose the format with the client.
+    - Phone sessions can be the most accessible option for some clients.
+    - HHS and DOJ give the example of a patient with a visual disability asking for a phone consultation.
+    - Coverage for audio-only sessions depends on the payer, so check yours.
 
-Between-session work can be useful. It can also become one more thing a client fails at, which is the opposite of what you want.
+Video isn't always the most accessible option. For some blind clients, clients with migraine or photosensitivity, and clients on a poor connection, a phone call works better. The 2022 guidance gives the example of a patient with a visual disability who asks for a phone consultation instead of video (HHS & DOJ, 2022).
 
-Start small. One task is better than three. A task linked to something the client already does every day, like "after you brush your teeth," is easier to remember than one that needs its own reminder. **Ask the client what they think they can actually do, and believe the answer.**
+**Offer phone as an option, and treat it as a full session.** Whether insurance covers audio-only therapy depends on the payer and on current rules, which can change. Check with each payer you bill.
 
-Choose the format together. A paper worksheet works for some clients. Others do better with a phone reminder, a voice memo, a photo, or a single sentence typed into their notes app.
-
-### Reviewing Without Shame
+### Camera Off and Text
 
 !!! keypoints "Key points"
-    - Ask about homework with curiosity.
-    - Treat an undone task as information about the task.
-    - Adjust, and try again.
+    - Being on camera takes energy, and some clients have less of it on some days.
+    - Camera-off sessions can help clients with fatigue, pain, or sensory overload.
+    - Secure chat can help clients who communicate better in writing.
 
-When homework doesn't happen, how you respond matters. "Did you do the worksheet?" can feel like a test. "How did the week go with what we planned?" leaves room for anything.
+Being on camera takes effort. You're watching yourself, holding your face still, and managing what's behind you. For a client in pain, in a flare, or overwhelmed by visual input, turning the camera off can make a session possible.
 
-If the task didn't get done, treat that as information about the task, and redesign it together. Was it too big? Did the client forget it existed? Did a flare take their energy? **The goal is a task that works for this client, and it may take a few tries to find it.**
+Talk about it openly. "If you'd rather have your camera off today, that's fine. Just let me know how you're doing now and then." **Some clients will need permission before they'll ask.**
 
-### Chart Language
+For clients who communicate better in writing, including some autistic clients and some AAC users, a secure chat feature can carry part or all of a session. Check that your platform's chat is covered by your business associate agreement before you use it for clinical content.
+
+### The Client's Space
 
 !!! keypoints "Key points"
-    - Describe what happened, and leave out interpretations you haven't checked.
-    - Words like "noncompliant" and "resistant" can follow a client for years.
-    - Clients may read your notes.
+    - Clients may not have a private, quiet place to talk.
+    - Disabled clients may live with caregivers or in group settings.
+    - Plan for privacy together.
 
-Module 3 covered language in chart notes. It matters especially here. A note that says "client noncompliant with homework, resistant to treatment" can follow a client with a brain injury into every future record.
+A client in a group home, a client who lives with a caregiver, or a client in a small apartment may not have a private room. That affects what they can safely say.
 
-Describe what happened instead: "Client did not complete the thought record. Reports difficulty remembering tasks since injury. Agreed to try a phone reminder." **That note is more accurate and more useful, and the client may read it someday.**
+Ask early: "Is there a place you can talk where you won't be overheard?" If not, problem-solve together. Headphones, chat, a session from a parked car, or a phone call during a time the house is empty can all help. **Privacy is an access need, too.**

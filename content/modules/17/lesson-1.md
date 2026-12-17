@@ -1,23 +1,25 @@
-## Why It Feels Hard
+## The Therapist in the Other Chair
 
 !!! keypoints "Key points"
-    - Clients risk being doubted, refused, or seen differently when they ask.
-    - Therapists worry about saying the wrong thing, promising too much, or what the request means clinically.
-    - Naming the awkwardness helps both people.
+    - Some of the clinicians in your practice are disabled, whether or not they've told you.
+    - The barriers in Module 12 affect the people who work in your office all day.
+    - Accessibility covers your staff as well as your clients.
 
-Most of this course has been about removing barriers before anyone has to ask. Some requests will still come, and some needs can only be met by talking. This module is about those conversations.
+Most of this course has looked at your practice from the client's side. This module turns the chair around.
 
-They're harder than they look. For the client, asking can mean disclosing something they've been dismissed for before, as Module 3 covered. For you, a request can bring up worry about doing it wrong, about cost, or about what it means for the treatment frame. **Both people walk in braced.**
+If you run a group practice, some of your clinicians are probably disabled or chronically ill. Some have told you. Others haven't, for the same reasons Module 3 described for clients: past dismissal, worry about being seen as less capable, and the risk of telling someone who has power over them. **In a practice, that someone is you.**
 
-You can lower the tension by saying it out loud: "I want to make this work for you, and I may not get it right the first time. Will you tell me if something isn't working?"
+The scented candle a client notices for an hour, a clinician breathes for a whole workday. The low couch a client sits on for 50 minutes, a clinician sits on for six or seven sessions in a row. The barriers are the same ones. The exposure is much longer.
 
-### Requests Aren't Resistance
+### What Hiding Costs
 
 !!! keypoints "Key points"
-    - An access request is information about what the client needs to do the work.
-    - Treating it as a clinical symptom first can feel like doubt.
-    - You can explore meaning later, once the need is met.
+    - Clinicians who hide a disability often push through until something gives.
+    - The cost shows up as fatigue, sick days, turnover, and burnout.
+    - A practice that makes asking safe keeps good clinicians.
 
-Therapists are trained to wonder what things mean. When a client asks to keep the lights off, sit by the door, or type instead of talk, it's tempting to explore it first.
+When a clinician doesn't feel safe asking for what they need, they usually don't stop needing it. They push through back-to-back sessions, sit in chairs that hurt, and take headache medicine for the air freshener. Then they get sicker, cut their caseload, or leave.
 
-Meet the need first. "Sure, let's turn them off" takes two seconds and tells the client you believe them. **If there's meaning worth exploring, it'll still be there next week, and the client will trust you more by then.** Asking "What does it mean that you need the lights off?" before you've turned them off can feel like a test the client has to pass.
+Research on hidden identities helps explain the choice. People who expect stigma for a concealable identity report more psychological distress, and how others respond to a first disclosure shapes whether disclosing helps or harms (Chaudoir & Fisher, 2010; Quinn & Chaudoir, 2009). **How you respond the first time a clinician asks for something sets the tone for everyone who's watching.**
+
+The rest of this module covers what the law asks of you as an employer, how to handle a request, and the workspace changes that come up most often.

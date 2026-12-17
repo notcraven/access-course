@@ -1,23 +1,25 @@
-## What Video Opens Up
+## Who Comes Through the Door
 
 !!! keypoints "Key points"
-    - Telehealth removes some of the biggest barriers: travel, parking, stairs, and a sensory office.
-    - It adds new ones: platforms, devices, connections, and screens.
-    - The same laws apply online.
+    - Deaf, hard of hearing, late-deafened, and DeafBlind clients communicate in different ways.
+    - Some people approach deafness as a medical condition, and others as a culture.
+    - ASL is a complete language with its own grammar.
 
-For many disabled clients, telehealth changed what therapy could be. No drive, no parking lot, no heavy door, no fluorescent waiting room. A client in a flare can attend lying down. A client who uses a wheelchair doesn't have to find out whether your building has an elevator.
+Communication access starts with knowing that clients who don't hear well aren't one group. The National Association of the Deaf welcomes "Deaf, deaf, hard of hearing, late-deafened, and DeafBlind Americans," and notes that people can choose an audiological or a cultural perspective (National Association of the Deaf [NAD], n.d.).
 
-Telehealth also brings its own barriers. A platform that doesn't work with a screen reader shuts out blind clients. Video without captions shuts out many hard-of-hearing clients. A join process with five steps and a timeout can stop a client with a brain injury before they start. **Moving a session online moves the access questions with it.**
+Many culturally Deaf people use American Sign Language. ASL is "a complete, natural language," with grammar that differs from English (National Institute on Deafness and Other Communication Disorders [NIDCD], 2021). **For a Deaf client whose first language is ASL, written English may be a second language.** A notepad can work for setting an appointment. It's a poor substitute for therapy.
 
-### The Law Online
+Other clients lost hearing later in life and speak English, read lips, or use hearing aids, cochlear implants, or captions. DeafBlind clients may use tactile signing or braille. The only way to know what works is to ask.
+
+### Asking Well
 
 !!! keypoints "Key points"
-    - HHS and DOJ have said the ADA, Section 504, and Section 1557 apply to telehealth.
-    - Communication aids must be provided at no cost, unless that would be an undue burden.
-    - Refusing telehealth to a whole group of disabled clients is discrimination.
+    - Ask how the client prefers to communicate, as early as possible.
+    - Ask about the specific situation, since needs can differ by setting.
+    - Treat the answer as expertise.
 
-I'm not a lawyer, and this is general information.
+A simple question works: "How do you prefer to communicate, and what would help in our sessions?" Put a version of it on your intake form and contact page, alongside the access question from Module 3.
 
-In 2022, HHS and DOJ issued joint guidance on telehealth. It says the ADA, Section 504, and Section 1557, among other laws, apply to telehealth. It gives examples: a blind patient needs a platform that works with a screen reader, a hard-of-hearing patient may need real-time captioning, and a Deaf patient's interpreter must be able to join the call (U.S. Department of Health and Human Services [HHS] & U.S. Department of Justice [DOJ], 2022).
+Needs can change with the situation. A hard-of-hearing client may do fine one-on-one in a quiet room and need captions in a group or on video. **Ask about each setting, and assume the client knows what works for them.**
 
-The guidance also says that a blanket policy refusing telehealth to patients with intellectual disabilities would violate the law, and that reasonable modifications can include extra time, longer appointments, and letting a support person join (HHS & DOJ, 2022). **The rules from Modules 2, 10, and 12 come with you onto the screen.**
+Under the HHS Section 504 rule, practices that receive HHS funding must "give primary consideration to the requests of individuals with disabilities" when choosing an aid (45 C.F.R. § 84.77(b)(2)). The ADA says to consult with the person whenever possible (28 C.F.R. § 36.303(c)(1)(ii)). I'm not a lawyer, and either way, asking is the place to start.

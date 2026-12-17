@@ -1,25 +1,17 @@
-American Counseling Association. (2014). *ACA code of ethics*. https://www.counseling.org/docs/default-source/default-document-library/ethics/2014-aca-code-of-ethics.pdf
+Christopher J. (2023, July 17). *Happy World Emoji Day!* Defra Digital, Data and Technology. https://defradigital.blog.gov.uk/2023/07/17/happy-world-emoji-day/
 
-American Counseling Association. (2027). *2027 ACA code of ethics*. https://manifold.counseling.org/projects/aca-code-of-ethics
+Oregon Health Authority. (n.d.). *Accessible social media guide*. https://www.oregon.gov/oha/digital-accessibility/pages/accessible-social-media-guide.aspx
 
-Adobe. (2026). *Create and verify PDF accessibility (Acrobat Pro)*. https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html
+Stanford University. (2026a). *Instagram*. Stanford University IT Accessibility. https://uit.stanford.edu/accessibility/accessible-social-media/instagram
 
-Auxiliary aids and services, 28 C.F.R. § 36.303 (2026). https://www.law.cornell.edu/cfr/text/28/36.303
+Stanford University. (2026b). *Facebook*. Stanford University IT Accessibility. https://uit.stanford.edu/accessibility/accessible-social-media/facebook
 
-Exceptions, 45 C.F.R. § 84.85 (2026). https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I
+Tuke, H. (2021, October 25). *Accessibility: Screen readers, special characters and Unicode symbols*. Scope for Business. https://business.scope.org.uk/accessibility-screen-readers-special-characters-and-unicode-symbols/
 
-General (charges), 28 C.F.R. § 36.301 (2026). https://www.law.cornell.edu/cfr/text/28/36.301
+W3C Web Accessibility Initiative. (2024a). *Captions/subtitles* (S. L. Henry, Ed.). https://www.w3.org/WAI/media/av/captions/
 
-Jotform. (2026, December 2). *How to receive the BAA for my HIPAA account*. https://www.jotform.com/help/501-how-to-receive-the-baa-for-my-hipaa-account/
+W3C Web Accessibility Initiative. (2024b). *Transcripts* (S. L. Henry, Ed.). https://www.w3.org/WAI/media/av/transcripts/
 
-PDF Association. (n.d.). *ISO 14289 (PDF/UA)*. https://pdfa.org/resource/iso-14289-pdfua/
+World Wide Web Consortium. (n.d.-a). *Understanding Success Criterion 1.2.2: Captions (prerecorded)*. In *Understanding WCAG 2.2*. https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded
 
-PDF Association. (2025, October 23). *PDF Accessibility Checker (PAC)*. https://pdfa.org/pdf-accessibility-checker-pac/
-
-Requirements for web and mobile accessibility, 45 C.F.R. § 84.84 (2026). https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-84/subpart-I
-
-U.S. Department of Health and Human Services. (2026). *Business associates*. https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html
-
-World Wide Web Consortium. (2024). *Web Content Accessibility Guidelines (WCAG) 2.2* (W3C Recommendation, December 12, 2024). https://www.w3.org/TR/WCAG22/
-
-World Wide Web Consortium. (2026). *Forms tutorial*. Web Accessibility Initiative. https://www.w3.org/WAI/tutorials/forms/
+World Wide Web Consortium. (n.d.-b). *Understanding Success Criterion 2.3.1: Three flashes or below threshold*. In *Understanding WCAG 2.2*. https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold

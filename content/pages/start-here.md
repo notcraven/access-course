@@ -16,7 +16,7 @@ I'm a counselor. Some modules explain laws that affect therapy practices, and Mo
 
 ## How It Works
 
-The course has 19 modules in five parts: Foundations, Your Website, Getting in the Door, In the Session, and Keeping It Going. All 19 are ready now. Each module has:
+The course has 20 modules in five parts: Foundations, Your Website, Getting in the Door, In the Session, and Keeping It Going. All 20 are ready now. Each module has:
 
 - **An opening case** you'll come back to at the end.
 - **Five short lessons,** each with a quick check.

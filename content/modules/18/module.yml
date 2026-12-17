@@ -1,245 +1,245 @@
 number: 18
 part: 5
-title: Vendors, Overlays, and Audits
-subtitle: What to buy, what to skip, and what to ask.
+title: Talking About Accommodations
+subtitle: Asking well, and answering well.
 time: About 45 to 65 minutes (15 to 20 reading, 30 to 45 practice and reflection)
 updated: 2026-12-16
 legal: true
 
 objectives:
-  - Explain why overlay products can't make a website accessible, including the privacy concern for therapy practices.
-  - Distinguish automated testing, manual review, and testing with disabled users, and what each can and can't show.
-  - Describe the five steps of a careful WCAG evaluation and what a useful audit report contains.
-  - Check an accessibility professional's credentials and ask six questions before hiring.
-  - Recognize red flags in accessibility sales pitches.
-  - Respond to a demand letter by calling an attorney and checking the barriers it describes.
+  - Explain why access conversations feel risky for clients and for therapists.
+  - Respond to an access request by meeting the need before exploring its meaning.
+  - Ask every client about access needs at several points in treatment, with concrete examples.
+  - Use a five-step sequence to answer a request and follow through.
+  - Respond honestly when a request isn't possible yet, or isn't possible at all, and offer alternatives.
+  - Repair an access mistake using the same skills you use for any rupture.
 
 opening: |
-  Renee, from Module 2, has fixed her contact form and added alt text to her photos. Now she wants someone to check the rest.
+  Kai is 29 and autistic, and has been seeing Mark for three sessions. At the end of the third, Kai says, quickly and without looking up, “Could we keep the overhead light off next time? And sometimes it would be easier if I could type instead of talk. On my phone, in a chat.”
 
-  She has two quotes. The first is $4,000 for an “ADA audit.” It promises a scan of her whole site within 48 hours, a “Certified ADA Compliant” badge for her footer, and a guarantee that she'll be “lawsuit-proof.” The offer expires Friday.
+  Mark hesitates. He's never had a client type in session. He wonders whether it would make the work less real, whether it's avoidance, and whether he should ask what it means.
 
-  The second is from a consultant who wants to know which pages clients use most, asks whether her intake forms come from her portal, and says the report will list each problem with a suggested fix. The consultant works with two blind screen reader users who test every site. She can't start until next month.
+  He says, “Let's talk about that next week.” Kai nods. The next week, Kai cancels.
 
 lessons:
   - slug: lesson-1
-    title: The pitch
-    summary: What overlays promise, why they can't deliver it, and a privacy concern that matters for therapists.
+    title: Why it feels hard
+    summary: What asking risks for clients, what it stirs up for therapists, and why meeting the need comes before exploring it.
     check:
-      prompt: What does the Overlay Fact Sheet say about overlays?
+      prompt: What would have helped most in Mark's first response to Kai?
       options:
-        - text: Full compliance can't be achieved with one
-          feedback: Right. More than a thousand accessibility professionals and organizations have signed it.
+        - text: “Sure. Let's try both next week, and you tell me how it goes.”
+          feedback: Right. Saying yes right away tells Kai the request was safe to make.
           correct: true
-        - text: They're fine for small sites
-          feedback: The statement doesn't make an exception for small sites.
-        - text: They work if you pay for the premium plan
-          feedback: The problem is where overlays sit, on top of the code. Price doesn't change that.
+        - text: “What do you think it means that you'd rather type?”
+          feedback: That can feel like a test Kai has to pass before getting what helps.
+        - text: “Let's talk about that next week.”
+          feedback: Delay with no answer can sound like no.
   - slug: lesson-2
-    title: What an audit is
-    summary: Automated tools, manual review, and user testing; the W3C's evaluation method; and what a good report contains.
+    title: Asking about access
+    summary: When to ask every client about access needs, and wording that makes it easy to answer.
     check:
-      prompt: What does the W3C say automated evaluation tools can do?
+      prompt: Why include examples when you ask about access needs?
       options:
-        - text: Assist in evaluating accessibility, with human judgment still required
-          feedback: Right. Tools can't determine accessibility on their own.
+        - text: Many clients don't know what they're allowed to ask for
+          feedback: Right. Examples show what's possible and signal that requests are normal.
           correct: true
-        - text: Determine whether a site is accessible
-          feedback: The W3C says tools can only assist.
-        - text: Replace testing with disabled users
-          feedback: User testing finds problems that tools and conformance checks miss.
+        - text: So clients pick from a fixed list
+          feedback: Examples open the door. The client can ask for anything.
+        - text: To screen for diagnoses
+          feedback: Ask what would help. Diagnoses aren't the point.
   - slug: lesson-3
-    title: Who to hire
-    summary: Credentials you can check, six questions to ask, and red flags in a sales pitch.
+    title: When a client asks
+    summary: A five-step sequence for answering requests, writing arrangements down, and the law in the background.
     check:
-      prompt: Which is a red flag in Renee's first quote?
+      prompt: Which step in the sequence builds the most trust?
       options:
-        - text: The promise that she'll be “lawsuit-proof”
-          feedback: Right. No audit can guarantee that.
+        - text: Following through next session without being reminded
+          feedback: Right. A client who has to ask twice learns that asking doesn't work.
           correct: true
-        - text: That it names a price
-          feedback: A clear price is fine.
-        - text: That it includes her whole site
-          feedback: Testing the whole site is good. The guarantee and the deadline are the problems.
+        - text: Asking for documentation
+          feedback: That isn't one of the steps, and it's rarely needed for small requests.
+        - text: Explaining your policies
+          feedback: Policies can bend. Following through is what clients remember.
   - slug: lesson-4
-    title: Demand letters and other tools
-    summary: What to do if a demand letter arrives, and how to vet the other tools your clients use.
+    title: When you can't say yes
+    summary: Honest refusals with alternatives, requests that take time, and referrals that help.
     check:
-      prompt: A demand letter says your site's contact form can't be used with a keyboard. What's the best first step?
+      prompt: A client asks for evening sessions, and you don't work evenings. What's the best response?
       options:
-        - text: Call an attorney, and test the form with a keyboard yourself
-          feedback: Right. Get legal advice, and check the barrier, because it matters to clients either way.
+        - text: Say you can't do evenings, explain briefly, and offer another option, like a late-afternoon video session
+          feedback: Right. A “no” followed by an alternative keeps the relationship.
           correct: true
-        - text: Install an overlay right away
-          feedback: An overlay leaves the barrier in the form.
-        - text: Ignore it
-          feedback: Take it to an attorney before you decide anything.
+        - text: Say no and move on
+          feedback: A “no” followed by silence often ends the relationship.
+        - text: Say yes and cancel later if it doesn't work
+          feedback: A promise you can't keep is worse than an honest no.
   - slug: lesson-5
-    title: Keeping it up
-    summary: Checking after changes and on a schedule, keeping a log, and this module's homework.
+    title: Getting it wrong
+    summary: Repairing access mistakes, hearing feedback from clients, and this module's homework.
     check:
-      prompt: When should you rerun your accessibility checks?
+      prompt: You forgot a client's lighting arrangement last week. What's the best repair?
       options:
-        - text: After any change clients will see, and every three to six months
-          feedback: Right. Sites change, and barriers come back.
+        - text: Name it briefly, apologize, and say what you've changed so it won't happen again
+          feedback: Right. The apology is for the client, and the change shows you mean it.
           correct: true
-        - text: Once, after the first audit
-          feedback: A site that passed last year may not pass today.
-        - text: Only if someone complains
-          feedback: By then, someone has already hit the barrier.
+        - text: Explain at length how busy the week was
+          feedback: A long explanation shifts the focus to you.
+        - text: Say nothing and get it right this time
+          feedback: The client noticed. Naming it shows you did too.
 
 practice:
-  intro: Each scenario shows a decision about vendors or audits and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
+  intro: Each scenario shows a moment in a session and three possible responses. Choose one to see how it holds up. These show general principles, and they aren't legal advice.
   scenarios:
-    - title: Renee's two quotes
-      setup: Renee has the $4,000 “lawsuit-proof” audit offer and the consultant who can start next month.
+    - title: The lights
+      setup: A new client asks, partway through the first session, whether you could turn off the overhead light.
       options:
-        - text: Ask the consultant for a sample report and their credentials, and book them if those check out.
-          feedback: The second quote has none of the red flags, and she can check the rest.
+        - text: Turn it off now and ask whether that's better.
+          feedback: It takes two seconds and tells the client you believe them.
           best: true
-        - text: Take the first quote because it's faster.
-          feedback: Speed and a badge won't tell her what to fix.
-        - text: Skip both and run WAVE once.
-          feedback: WAVE is a good start, and it can't find everything.
-    - title: The Facebook group
-      setup: A colleague in a therapist Facebook group recommends an overlay. “I put it on my site and I haven't been sued.”
+        - text: Ask what it is about the light that bothers them.
+          feedback: You can learn more later. Right now, the light is still on.
+        - text: Explain that you need the light to see their face.
+          feedback: That puts your preference first. If you need some light, offer a lamp.
+    - title: The chat request
+      setup: A client asks whether they can type some of their answers in a chat during video sessions.
       options:
-        - text: Share what the FTC order and the Overlay Fact Sheet say, and suggest testing the site with the overlay off.
-          feedback: Not being sued doesn't mean the site works for disabled clients.
+        - text: Agree, set it up, and check in after a session or two about how it's working.
+          feedback: You meet the need and build in a check-in.
           best: true
-        - text: Install it too.
-          feedback: That adds a tool without fixing the barriers.
-        - text: Say nothing.
-          feedback: A short, kind reply could help everyone reading.
-    - title: The credential
-      setup: A consultant says they're IAAP certified.
+        - text: Say therapy needs to happen out loud.
+          feedback: Typed communication is still communication, and for some clients it's the clearest.
+        - text: Agree, but only for the last ten minutes.
+          feedback: That limit isn't based on what the client needs.
+    - title: The interpreter delay
+      setup: A Deaf client asks for an ASL interpreter. The agency can't send one until next week.
       options:
-        - text: Ask for the Credly badge link and check it.
-          feedback: IAAP issues its badges through Credly, so you can confirm it yourself.
+        - text: Tell the client the date, and offer to meet by video with captions this week or reschedule.
+          feedback: You say what's happening, by when, and offer something in the meantime.
           best: true
-        - text: Take their word for it.
-          feedback: Checking takes a minute.
-        - text: Ask for their exam scores.
-          feedback: The badge is enough.
-    - title: The demand letter
-      setup: A letter says your site violates the ADA and asks for $8,000 within 14 days.
+        - text: Suggest writing notes back and forth for now and leave it there.
+          feedback: Notes may work for a short exchange. Ask the client, and keep the interpreter booked.
+        - text: Ask whether a family member could interpret.
+          feedback: The ADA limits using companions as interpreters, and it compromises confidentiality.
+    - title: The mistake
+      setup: You realize you've been addressing a client's interpreter instead of the client for the last few sessions.
       options:
-        - text: Call an attorney today and test the barriers the letter names.
-          feedback: Legal advice first, and fixes either way.
+        - text: Name it, apologize briefly, and look at the client when you speak.
+          feedback: That's a clean repair.
           best: true
-        - text: Pay it to make it go away.
-          feedback: Talk to an attorney first.
-        - text: Buy an overlay and send proof.
-          feedback: An overlay leaves the barriers in place.
-    - title: The new booking tool
-      setup: You're about to switch to a new online booking tool.
+        - text: Say nothing and quietly change.
+          feedback: Changing helps. Naming it shows the client you noticed.
+        - text: Explain that you were taught to do it that way.
+          feedback: The client doesn't need your history. A short apology does more.
+    - title: The referral
+      setup: A client needs an office with an elevator, and your office is on the second floor of a walk-up.
       options:
-        - text: Ask for its Accessibility Conformance Report and test the client side with a keyboard during the free trial.
-          feedback: A free trial is a free accessibility test.
+        - text: Offer telehealth if they want it, and if they'd prefer in-person, call a colleague with an accessible office and help with the transition.
+          feedback: You offer what you can and help with the handoff.
           best: true
-        - text: Assume it's accessible because it's popular.
-          feedback: Popular tools can still have barriers.
-        - text: Switch and wait for complaints.
-          feedback: Clients who can't use it may simply leave.
+        - text: Give them a list of other therapists.
+          feedback: A list leaves all the work to the client.
+        - text: Suggest they try the stairs.
+          feedback: That ignores what they told you.
 
 quiz:
   pass: 80
   intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
   questions:
-    - prompt: Where does an overlay sit?
+    - prompt: When a client makes an access request, what should usually come first?
       options:
-        - {text: "On top of the site, leaving the code underneath unchanged", correct: true}
-        - {text: "Inside the site's code, fixing it"}
-        - {text: "On the visitor's computer"}
-        - {text: "In the site's hosting account"}
-      explanation: The unlabeled form underneath is still unlabeled.
-    - prompt: Why might an overlay raise a privacy concern for a therapy practice?
+        - {text: "Meeting the need", correct: true}
+        - {text: "Exploring what the request means"}
+        - {text: "Asking for documentation"}
+        - {text: "Checking your policies"}
+      explanation: If there's meaning worth exploring, it'll still be there next week.
+    - prompt: How often should you ask clients about access needs?
       options:
-        - {text: "Some try to detect assistive technology, which is disability information", correct: true}
-        - {text: "They share session notes"}
-        - {text: "They record phone calls"}
-        - {text: "They don't raise any concern"}
-      explanation: The Overlay Fact Sheet calls disability sensitive personal information.
-    - prompt: What can testing with disabled users do that a conformance check can't?
+        - {text: "At several points, including intake, early sessions, and when something changes", correct: true}
+        - {text: "Once, on the intake form"}
+        - {text: "Only when a client brings it up"}
+        - {text: "Only for clients with a known disability"}
+      explanation: Needs change, and trust builds over time.
+    - prompt: What makes an access check-in easier to answer?
       options:
-        - {text: "Find usability problems that a conformance check alone misses", correct: true}
-        - {text: "Prove the site conforms to WCAG"}
-        - {text: "Replace the need for any other testing"}
-        - {text: "Certify the site under the ADA"}
-      explanation: The W3C recommends combining user testing with conformance evaluation.
-    - prompt: What does the Department of Justice say about a clean automated report?
+        - {text: "Concrete examples of things people ask for", correct: true}
+        - {text: "Asking about diagnoses first"}
+        - {text: "Asking only once"}
+        - {text: "A formal written request form"}
+      explanation: Examples show what's possible.
+    - prompt: In the five-step sequence, what comes right after thanking the client?
       options:
-        - {text: "It doesn't necessarily mean everything is accessible", correct: true}
-        - {text: "It proves compliance"}
-        - {text: "It's required by law"}
-        - {text: "It must be filed with the Department"}
-      explanation: Pair manual checks with automated ones.
-    - prompt: What's the first step in the W3C's WCAG-EM method?
+        - {text: "Clarifying what would help, and when", correct: true}
+        - {text: "Checking in"}
+        - {text: "Following through"}
+        - {text: "Writing a policy"}
+      explanation: Thank, clarify, decide, follow through, check in.
+    - prompt: What should a note about access arrangements look like?
       options:
-        - {text: "Define the evaluation scope", correct: true}
-        - {text: "Report the findings"}
-        - {text: "Run an automated scan"}
-        - {text: "Install an overlay"}
-      explanation: Scope, explore, sample, evaluate, report.
-    - prompt: Does a small therapy website need to be sampled?
+        - {text: "Short and practical, where you'll see it before each session", correct: true}
+        - {text: "A full description of the client's diagnosis"}
+        - {text: "Kept only in your memory"}
+        - {text: "Shared with the front desk in detail"}
+      explanation: The goal is that the client never has to re-explain.
+    - prompt: For practices that receive HHS funding, whose choice of communication aid gets primary consideration?
       options:
-        - {text: "Usually not. Small sites can be tested in full", correct: true}
-        - {text: "Yes, always"}
-        - {text: "Only the home page needs testing"}
-        - {text: "Only pages with images"}
-      explanation: Include your forms and booking flow.
-    - prompt: Which IAAP credential goes to people who hold both CPACC and WAS?
+        - {text: "The client's", correct: true}
+        - {text: "The therapist's"}
+        - {text: "The insurer's"}
+        - {text: "The interpreter agency's"}
+      explanation: See 45 C.F.R. § 84.77(b)(2).
+    - prompt: You're inclined to refuse an interpreter request. What should you do first?
       options:
-        - {text: "CPWA", correct: true}
-        - {text: "CPACC"}
-        - {text: "VPAT"}
-        - {text: "WCAG"}
-      explanation: You can check IAAP badges on Credly.
-    - prompt: Which WCAG version and level does the HHS Section 504 rule name?
+        - {text: "Talk with an attorney", correct: true}
+        - {text: "Refuse and offer written notes"}
+        - {text: "Ask the client to bring a friend"}
+        - {text: "Wait to see if they ask again"}
+      explanation: The legal limits on refusing are narrower than many people assume.
+    - prompt: A request will take time to arrange. What should you tell the client?
       options:
-        - {text: "WCAG 2.1 Level AA", correct: true}
-        - {text: "WCAG 2.2 Level AAA"}
-        - {text: "WCAG 2.0 Level A"}
-        - {text: "It doesn't name one"}
-      explanation: See 45 C.F.R. § 84.84.
-    - prompt: Which is a red flag in an accessibility sales pitch?
+        - {text: "What you'll do, by when, and what you can offer in the meantime", correct: true}
+        - {text: "That you'll see what you can do"}
+        - {text: "Nothing until it's ready"}
+        - {text: "That they should find another provider"}
+      explanation: Then do it by when you said.
+    - prompt: Before you refer a client elsewhere because of an access need, what should you ask yourself?
       options:
-        - {text: "A guarantee that you'll be lawsuit-proof", correct: true}
-        - {text: "A sample report"}
-        - {text: "Testing by disabled people"}
-        - {text: "A clear list of pages to be tested"}
-      explanation: No audit can guarantee that.
-    - prompt: What's the best response to a demand letter?
+        - {text: "Whether the barrier is the request or my own discomfort", correct: true}
+        - {text: "Whether the client will complain"}
+        - {text: "Whether the referral pays"}
+        - {text: "Whether the other therapist is busy"}
+      explanation: Sometimes a referral is right. Sometimes it's avoidance.
+    - prompt: What belongs in a repair after an access mistake?
       options:
-        - {text: "Call an attorney and check the barriers it describes", correct: true}
-        - {text: "Install an overlay"}
-        - {text: "Ignore it"}
-        - {text: "Delete your website"}
-      explanation: The barriers matter to clients whatever happens with the letter.
+        - {text: "Naming it, a brief apology, and the change you made", correct: true}
+        - {text: "A long explanation of why it happened"}
+        - {text: "Asking the client to reassure you"}
+        - {text: "Saying nothing"}
+      explanation: The apology is for the client.
 
 case_return:
-  intro: Renee has two quotes, one fast and full of promises, one slower and full of questions.
+  intro: Kai asked for the light off and the option to type, and then canceled the next session.
   questions:
-    - Which red flags from Lesson 3 does the first quote show?
-    - What would Renee want to see before booking the consultant?
-    - What can Renee check herself while she waits a month?
+    - What might Kai have heard in “Let's talk about that next week”?
+    - What could Mark say if Kai comes back, or if he reaches out?
+    - What would have made it easier for Kai to ask sooner?
 
 takeaways:
-  - Overlays sit on top of a site and leave its barriers in place. Some raise privacy concerns too.
-  - A good audit combines automated tools, manual review, and testing with disabled people.
-  - Look for a report that names the standard, version, and level, and lists each problem with a fix.
-  - Check credentials, ask for a sample report, and get the standard in writing.
-  - Treat guarantees, badges, and deadlines as red flags.
-  - If a demand letter arrives, call an attorney and check the barriers it names. Then keep checking on a schedule.
+  - Access conversations can feel risky to both people. Saying so out loud helps.
+  - Meet the need first. You can explore meaning later.
+  - Ask every client about access at several points, with concrete examples.
+  - Thank, clarify, decide, follow through, and check in. Write arrangements where you'll see them.
+  - When you can't say yes, be honest and offer another way. When it takes time, say by when.
+  - You'll get some of it wrong. Repair it the way you'd repair any rupture.
 
 closing: |
-  You don't need to become an auditor. You need to know enough to spot a bad pitch, ask good questions, and keep your site from slipping. The last module brings everything in this course together into a written access plan and an accessibility statement you can stand behind.
+  Most of what makes a practice accessible happens before anyone asks. The rest happens in conversations like these, one request at a time. The next module turns to the people who'll try to sell you accessibility: vendors, overlay products, and auditors.
 
 reflection:
   intro: These questions are for your own reflection or for discussion with a supervisor or consultation group. Take questions about your own legal duties to an attorney.
   questions:
-    - What made the last accessibility sales email you got feel convincing, or not?
-    - How do you usually decide whether to trust an expert outside your field?
-    - Which parts of your site have never been tested with a screen reader?
-    - Who do you know who could help test, and how would you pay them for their time?
-    - What would it take to make accessibility checks a routine part of running your practice?
+    - When has a request from a client made you uncomfortable? What was underneath that?
+    - Have you ever had to ask for something you needed? How did the answer feel?
+    - Which of your policies would you find hardest to bend, and why?
+    - What would your access check-in sound like in your own words?
+    - How do you usually repair a rupture? What would change for an access mistake?

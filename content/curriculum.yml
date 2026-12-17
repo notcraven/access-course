@@ -15,33 +15,34 @@ parts:
       - {number: 3, title: "Language, Bias, and the Lens You Bring", subtitle: "How we talk about disability, and what it tells clients", live: true}
   - number: 2
     title: Your Website
-    blurb: The front door most clients reach first, in plain language and without code.
+    blurb: Your website, and the profiles and posts clients see before it, in plain language and without code.
     modules:
       - {number: 4, title: WCAG Without Wanting to Cry, subtitle: "Four principles that make the guidelines usable", live: true}
       - {number: 5, title: The Barriers Clients Hit First, subtitle: "Common mistakes on therapy websites, and how to fix them", live: true}
       - {number: 6, title: "Alt Text, Images, and Who Gets Pictured", subtitle: "Describing people with care and consistency", live: true}
       - {number: 7, title: "Fixing Your Site, Platform by Platform", subtitle: "WordPress, Squarespace, and Wix", live: true}
       - {number: 8, title: Writing People Can Use, subtitle: "Plain language, structure, and less to wade through", live: true}
+      - {number: 9, title: "Social Media, Directories, and Marketing", subtitle: "Where clients meet you before your website", live: true}
   - number: 3
     title: Getting in the Door
     blurb: Everything between finding you and sitting down with you.
     modules:
-      - {number: 9, title: "Forms, PDFs, and Intake", subtitle: "Paperwork that people can finish", live: true}
-      - {number: 10, title: "Scheduling, Policies, and Fees", subtitle: "Cancellation rules for bodies that don't run on schedule", live: true}
-      - {number: 11, title: The Physical and Sensory Office, subtitle: "Parking, doors, light, sound, and scent", live: true}
+      - {number: 10, title: "Forms, PDFs, and Intake", subtitle: "Paperwork that people can finish", live: true}
+      - {number: 11, title: "Scheduling, Policies, and Fees", subtitle: "Cancellation rules for bodies that don't run on schedule", live: true}
+      - {number: 12, title: The Physical and Sensory Office, subtitle: "Parking, doors, light, sound, and scent", live: true}
   - number: 4
     title: In the Session
     blurb: Adapting the hour itself to how a client communicates, thinks, and feels that day.
     modules:
-      - {number: 12, title: Communication Access, subtitle: "Interpreters, captions, and AAC", live: true}
-      - {number: 13, title: Accessible Telehealth, subtitle: "What video opens up, and who it leaves out", live: true}
-      - {number: 14, title: Cognitive Access, subtitle: "Pacing, memory, and homework", live: true}
-      - {number: 15, title: Fluctuating Capacity, subtitle: "Pain, fatigue, and chronic illness", live: true}
+      - {number: 13, title: Communication Access, subtitle: "Interpreters, captions, and AAC", live: true}
+      - {number: 14, title: Accessible Telehealth, subtitle: "What video opens up, and who it leaves out", live: true}
+      - {number: 15, title: Cognitive Access, subtitle: "Pacing, memory, and homework", live: true}
+      - {number: 16, title: Fluctuating Capacity, subtitle: "Pain, fatigue, and chronic illness", live: true}
   - number: 5
     title: Keeping It Going
     blurb: Disabled colleagues, conversations, vendors, and a plan that lasts longer than one good week.
     modules:
-      - {number: 16, title: "When the Therapist Is Disabled", subtitle: "Accommodating clinicians in a group practice", live: true}
-      - {number: 17, title: Talking About Accommodations, subtitle: "Asking well, and answering well", live: true}
-      - {number: 18, title: "Vendors, Overlays, and Audits", subtitle: "What to buy, what to skip, and what to ask", live: true}
-      - {number: 19, title: Your Access Plan, subtitle: "An accessibility statement you can stand behind", live: true}
+      - {number: 17, title: "When the Therapist Is Disabled", subtitle: "Accommodating clinicians in a group practice", live: true}
+      - {number: 18, title: Talking About Accommodations, subtitle: "Asking well, and answering well", live: true}
+      - {number: 19, title: "Vendors, Overlays, and Audits", subtitle: "What to buy, what to skip, and what to ask", live: true}
+      - {number: 20, title: Your Access Plan, subtitle: "An accessibility statement you can stand behind", live: true}

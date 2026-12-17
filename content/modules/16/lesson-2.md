@@ -1,25 +1,23 @@
-## A Different Part of the ADA
+## Shaping the Session
 
 !!! keypoints "Key points"
-    - Clients fall under Title III of the ADA. Employees fall under Title I.
-    - Title I covers employers with 15 or more employees, and state laws may reach smaller practices.
-    - Independent contractors usually aren't covered as employees, and the label alone doesn't decide it.
+    - Shorter or split sessions can work better than a full hour.
+    - Let clients sit, recline, lie down, move, or turn the camera off.
+    - Check energy at the start, and end before the client is depleted.
 
-I'm not a lawyer, and this is general information. Employment law has many details, and an employment attorney can tell you what applies to your practice.
+The 50-minute hour is a convention. For some clients, 30 minutes is what's possible, or two short sessions a week work better than one long one. Check what your payers allow, and then ask the client what fits.
 
-Modules 2, 10, and 11 covered Title III, which protects clients as members of the public. Your clinicians and staff are protected by a different part of the ADA, Title I, which covers employment. The U.S. Equal Employment Opportunity Commission (EEOC) enforces it.
+Position matters too. Let clients sit, recline, lie down, stand, or move around. On video, camera-off sessions can save energy, as Module 14 covered. **The client's comfort is part of the clinical setup, and it deserves the same attention as the room's privacy.**
 
-Title I covers employers with 15 or more employees (U.S. Equal Employment Opportunity Commission [EEOC], n.d.-a). The count requires 15 or more employees for each working day in 20 or more calendar weeks in the current or previous year, and those weeks don't have to be consecutive (EEOC, n.d.-b). **State laws can reach much smaller practices.** Michigan's disability civil rights law, for example, defines an employer as anyone with one or more employees (Mich. Comp. Laws § 37.1201(b)).
+Start with a quick check: "Where's your energy today, on a scale from 1 to 10?" Adjust the plan to the answer. If the client has a 3, it may be a day for support and grounding, with new material saved for later. Watch the clock and stop before the client is drained, even if you're in the middle of something.
 
-### Employees and Contractors
+### Careful With "Do a Little More"
 
 !!! keypoints "Key points"
-    - Many group practices pay clinicians as 1099 contractors.
-    - Under federal EEO law, protection usually depends on being an employee.
-    - Whether someone is an employee depends on the facts, especially who controls the work.
+    - Approaches that ask clients to steadily increase activity can backfire with PEM.
+    - Pacing means staying within an energy limit.
+    - Work with the client's medical team when activity is part of the plan.
 
-Many group practices pay some or all clinicians as independent contractors. That matters here. The EEOC's guidance says that in most circumstances, a person is protected only if they're an employee, and not an independent contractor or partner (EEOC, n.d.-b).
+Many therapy approaches encourage clients to do a little more each week. For depression, that can help. For a client with PEM, pushing past their energy limit can make symptoms worse (CDC, 2024).
 
-What you call the arrangement doesn't settle it. The EEOC looks at all the circumstances, especially whether the employer "controls the means and manner of the worker's work performance" (EEOC, n.d.-b). A "contractor" whose schedule, caseload, and methods you set may be an employee in the eyes of the law.
-
-**Ask an employment attorney how your arrangements are likely to be treated.** And whatever the answer, the practices in this module are good management for everyone who works with you.
+For these clients, the goal may be staying within the energy they have, a practice often called pacing. **Ask before you assign activity, and treat the client's report of their limits as data.** If activity changes are part of the plan, coordinate with the client's medical team.
