@@ -193,10 +193,13 @@ HIDE_FROM_SEARCH = True
 # that page describes him as an LLPC.
 SHOW_AUTHOR_LINK = False
 AUTHOR_URL = "https://creativemodecounseling.com/about.html"
+CAPSTONE_MINUTES = (45, 60)  # keep in step with the time line in content/pages/capstone.md
 
 PAGE_DESCRIPTIONS = {
     "start-here.html": "What Access Is Ethical covers, who it's for, how it handles law and evidence, and how to use the modules, reading settings, and saved progress.",
     "index.html": "A self-paced course for therapists on building a practice disabled clients can find, enter, and use.",
+    "capstone.html": "A capstone case for therapists: one client, Marcus, followed from finding a practice's website through months of therapy, with questions at each stage and sample responses drawn from the course.",
+    "final-assessment.html": "The Access Is Ethical final assessment: 38 questions across all 19 modules on building an accessible therapy practice.",
     "accessibility.html": "How Access Is Ethical is built and tested for accessibility, its known limitations, and how to report a barrier.",
     "which-laws-apply.html": "A plain-language worksheet for therapists: how the ADA, Section 504, and Section 1557 apply to a private practice, with current compliance dates.",
     "website-first-steps.html": "First accessibility fixes for therapy websites on WordPress, Squarespace, and Wix, with a ten-minute keyboard and contrast check.",
@@ -340,7 +343,7 @@ def build():
         f = CONTENT / name
         return f if f.exists() else None
     def course_hours():
-        lo, hi = 0, 0
+        lo, hi = CAPSTONE_MINUTES if opt("pages/capstone.md") else (0, 0)
         for f in sorted((CONTENT / "modules").glob("*/module.yml")):
             nums = [int(x) for x in re.findall(r"\d+", yaml.safe_load(f.read_text(encoding="utf-8"))["time"])[:2]]
             lo, hi = lo + nums[0], hi + nums[1]
@@ -356,6 +359,18 @@ def build():
         if opt(f"pages/{name}.md"):
             render("page.html", f"{name}.html", title=title, kicker=kicker,
                    body=md(opt(f"pages/{name}.md").read_text(encoding="utf-8"), root=""), page_id=pid)
+    if opt("pages/capstone.md"):
+        render("page.html", "capstone.html", title="Capstone: Marcus’s Case", kicker="Capstone",
+               body=md(opt("pages/capstone.md").read_text(encoding="utf-8"), root=""), page_id="capstone",
+               next_link={"href": "final-assessment.html", "label": "Final assessment"})
+    # End-of-course assessment: two new questions per module, options shuffled like the module quizzes
+    if opt("final-assessment.yml"):
+        final = smarten(yaml.safe_load(opt("final-assessment.yml").read_text(encoding="utf-8")))
+        for q in final["questions"]:
+            assert sum(1 for o in q["options"] if o.get("correct")) == 1, q["prompt"]
+            random.Random("aie:" + q["prompt"]).shuffle(q["options"])
+        render("final.html", "final-assessment.html", a=final, page_id="final",
+               titles={m["number"]: m["title"] for p in cur["parts"] for m in p["modules"]})
     for part in cur["parts"]:
         p = CONTENT / f"pages/part-{part['number']}.md"
         part["has_intro"] = p.exists()
@@ -440,7 +455,8 @@ def build():
             nm = modules[later[0]]
             steps[-1]["next"] = {"slug": f"../{nm['slug']}/index", "title": f"Module {nm['number']}: {nm['title']}"}
         else:
-            steps[-1]["next"] = {"slug": "../../progress", "title": "See your progress"}
+            steps[-1]["next"] = ({"slug": "../../capstone", "title": "Capstone: Marcus’s Case"} if (CONTENT / "pages/capstone.md").exists()
+                                 else {"slug": "../../progress", "title": "See your progress"})
         refs = (mdir / "references.md").read_text(encoding="utf-8") if (mdir / "references.md").exists() else ""
         for entry in [x.strip() for x in refs.split("\n\n") if x.strip()]:
             doi = re.search(r"doi\.org/(\S+)", entry)
